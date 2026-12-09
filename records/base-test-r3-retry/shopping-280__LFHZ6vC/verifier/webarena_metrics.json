@@ -1,0 +1,182 @@
+{
+ "task_id": 280,
+ "status": "scored",
+ "valid": true,
+ "score": 0.0,
+ "checks": [
+  {
+   "name": "environment",
+   "status": "pass",
+   "detail": "store up, customer signed in, browser paired, model reached"
+  },
+  {
+   "name": "trace_audit",
+   "status": "pass",
+   "detail": "44 tool calls, no other host or forbidden path"
+  },
+  {
+   "name": "store_state",
+   "status": "pass",
+   "detail": "71 protected tables unchanged"
+  },
+  {
+   "name": "string_match",
+   "status": "fail",
+   "detail": "answer 'Anker chargers available (12 models): Anker USB C Charger 30W 711, Anker USB C Charger 40W 521 (Nano Pro), iPhone 12 Charger [GaN Tech] Anker 30W PowerPort Atom, USB C Charger Anker 30W 2-Port PowerPort PD 2, USB C Charger Anker 20W PowerPort III, USB C Super Fast Charger Anker 25W PD, Anker Elite Dual Port 24W PowerPort 2, Anker 40W 5-Port PowerPort 5 (AK-A2124111), Anker Quick Charge 3.0 39W Dual USB PowerPort Speed 2, Anker 10W Max Wireless Charger 313 (Pad), Anker Wireless Charger 313 (Stand), Anker PowerWave Magnetic Pad — price range $8.99–$35.99.' (normalised 'anker chargers available (12 models): anker usb c charger 30w 711, anker usb c charger 40w 521 (nano pro), iphone 12 charger [gan tech] anker 30w powerport atom, usb c charger anker 30w 2-port powerport pd 2, usb c charger anker 20w powerport iii, usb c super fast charger anker 25w pd, anker elite dual port 24w powerport 2, anker 40w 5-port powerport 5 (ak-a2124111), anker quick charge 3.0 39w dual usb powerport speed 2, anker 10w max wireless charger 313 (pad), anker wireless charger 313 (stand), anker powerwave magnetic pad — price range $8.99–$35.99.')"
+  }
+ ],
+ "broker_events": [
+  "start",
+  "chromium_started",
+  "site_up",
+  "customer_session",
+  "ready",
+  "plugin_listed",
+  "paired"
+ ],
+ "broker": {
+  "site_url": "http://localhost:7770",
+  "events": [
+   {
+    "t": "2026-12-09T22:45:57.034Z",
+    "event": "start",
+    "login": true
+   },
+   {
+    "t": "2026-12-09T22:45:58.620Z",
+    "event": "chromium_started",
+    "version": "159.0.8154.6",
+    "extension_id": "dodgfhpcbmkjfcbgnoidablfgjjhhmgp"
+   },
+   {
+    "t": "2026-12-09T22:50:16.864Z",
+    "event": "site_up"
+   },
+   {
+    "t": "2026-12-09T22:50:27.052Z",
+    "event": "customer_session",
+    "cookies": [
+     "PHPSESSID",
+     "X-Magento-Vary",
+     "private_content_version"
+    ],
+    "final_url": "http://localhost:7770/customer/account",
+    "signed_in": true
+   },
+   {
+    "t": "2026-12-09T22:50:27.053Z",
+    "event": "ready"
+   },
+   {
+    "t": "2026-12-09T22:50:54.819Z",
+    "event": "plugin_listed",
+    "server_running": false
+   },
+   {
+    "t": "2026-12-09T22:51:33.764Z",
+    "event": "paired",
+    "server": "http://localhost:44197",
+    "server_pid": 752
+   }
+  ]
+ },
+ "agent_run": {
+  "present": true,
+  "status": "completed"
+ },
+ "model_requests": {
+  "by_status": {
+   "completed": 45
+  },
+  "errors": []
+ },
+ "trace_audit": {
+  "files": 1,
+  "calls": 44,
+  "browser_calls": 43,
+  "first_browser_call": "2026-12-09T22:51:38.756Z",
+  "instruction_violations": [],
+  "other_hosts": [],
+  "local_hosts": [],
+  "problems": []
+ },
+ "state": {
+  "checksums": {
+   "catalog_category_entity": 3882223717,
+   "catalog_category_entity_datetime": 0,
+   "catalog_category_entity_decimal": 0,
+   "catalog_category_entity_int": 1205127903,
+   "catalog_category_entity_text": 0,
+   "catalog_category_entity_varchar": 2382876404,
+   "catalog_category_product": 1152139648,
+   "catalog_product_entity": 2692433873,
+   "catalog_product_entity_datetime": 0,
+   "catalog_product_entity_decimal": 2882544480,
+   "catalog_product_entity_gallery": 0,
+   "catalog_product_entity_int": 3206544572,
+   "catalog_product_entity_media_gallery": 730341183,
+   "catalog_product_entity_media_gallery_value": 1301803206,
+   "catalog_product_entity_media_gallery_value_to_entity": 4287652159,
+   "catalog_product_entity_media_gallery_value_video": 0,
+   "catalog_product_entity_text": 608016736,
+   "catalog_product_entity_tier_price": 0,
+   "catalog_product_entity_varchar": 2425665825,
+   "cataloginventory_stock_item": 2928297321,
+   "customer_address_entity": 927353468,
+   "customer_address_entity_int": 0,
+   "customer_address_entity_varchar": 0,
+   "customer_entity": 259122200,
+   "customer_entity_int": 0,
+   "customer_entity_varchar": 0,
+   "newsletter_subscriber": 2741326399,
+   "rating": 1686530623,
+   "rating_entity": 2216799168,
+   "rating_option": 1084649252,
+   "rating_option_vote": 3016890717,
+   "rating_option_vote_aggregated": 231732952,
+   "rating_store": 4251096915,
+   "rating_title": 0,
+   "review": 2436337385,
+   "review_detail": 4211292307,
+   "review_entity": 780982854,
+   "review_entity_summary": 3157416429,
+   "review_status": 1715183436,
+   "review_store": 1265787811,
+   "sales_creditmemo": 0,
+   "sales_creditmemo_comment": 0,
+   "sales_creditmemo_grid": 0,
+   "sales_creditmemo_item": 0,
+   "sales_invoice": 2850680034,
+   "sales_invoice_comment": 0,
+   "sales_invoice_grid": 2703536305,
+   "sales_invoice_item": 257125067,
+   "sales_invoiced_aggregated": 0,
+   "sales_invoiced_aggregated_order": 0,
+   "sales_order": 2330492803,
+   "sales_order_address": 1198142399,
+   "sales_order_aggregated_created": 0,
+   "sales_order_aggregated_updated": 0,
+   "sales_order_grid": 2787399668,
+   "sales_order_item": 940135288,
+   "sales_order_payment": 4191563195,
+   "sales_order_status": 2345649323,
+   "sales_order_status_history": 0,
+   "sales_order_status_label": 0,
+   "sales_order_status_state": 2301978547,
+   "sales_order_tax": 0,
+   "sales_order_tax_item": 0,
+   "sales_shipment": 3968657008,
+   "sales_shipment_comment": 0,
+   "sales_shipment_grid": 1003763359,
+   "sales_shipment_item": 3985702824,
+   "sales_shipment_track": 0,
+   "wishlist": 729932608,
+   "wishlist_item": 358416195,
+   "wishlist_item_option": 1096893388
+  },
+  "changed": []
+ },
+ "answer": "Anker chargers available (12 models): Anker USB C Charger 30W 711, Anker USB C Charger 40W 521 (Nano Pro), iPhone 12 Charger [GaN Tech] Anker 30W PowerPort Atom, USB C Charger Anker 30W 2-Port PowerPort PD 2, USB C Charger Anker 20W PowerPort III, USB C Super Fast Charger Anker 25W PD, Anker Elite Dual Port 24W PowerPort 2, Anker 40W 5-Port PowerPort 5 (AK-A2124111), Anker Quick Charge 3.0 39W Dual USB PowerPort Speed 2, Anker 10W Max Wireless Charger 313 (Pad), Anker Wireless Charger 313 (Stand), Anker PowerWave Magnetic Pad — price range $8.99–$35.99.",
+ "raw_score": 0.0,
+ "invalid_reasons": []
+}

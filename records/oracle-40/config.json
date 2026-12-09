@@ -1,0 +1,13 @@
+{
+    "job_name": "oracle-40",
+    "jobs_dir": "<work>/jobs",
+    "n_concurrent_trials": 2,
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "shopping-*"
+            ]
+        }
+    ]
+}

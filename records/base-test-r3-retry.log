@@ -1,0 +1,25 @@
+job base-test-r3-retry agent penguin tasks shopping-227 shopping-260 shopping-280 start 2026-12-09T22:45:49Z
+  3/3 Mean: 0.667 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:19:53 0:00:00
+tasks • penguin • deepseek-flash
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      3 │          0 │ 0.667 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     2 │
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 19m 53s
+Results written to <work>/jobs/base-test-r3-retry/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload 
+<work>/jobs/base-test-r3-retry`
+
+job base-test-r3-retry end 2026-12-09T23:05:47Z seconds 1198
+base-test-r3-retry done

@@ -1,0 +1,58 @@
+Traceback (most recent call last):
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 415, in run
+    await self._prepare()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 453, in _prepare
+    await self._setup_agent_environment()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1542, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1548, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1007, in start
+    await self._run_docker_compose_command(["up", *runtime.up_args])
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 704, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment shopping-384. Command: docker compose --project-name shopping-384__dcwurmf__env --project-directory <work>/repo/tasks/shopping-384/environment -f /tmp/tmpf6ks2b08/shopping-384__DCWurMf__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-384/environment/docker-compose.yaml -f /tmp/tmpu3ojmbx7/docker-compose-environment.json -f /tmp/tmpigd0lxiz/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpit8q6b1e/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-384__dcwurmf__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f3303d2da76ff43ab4ed791282f1f8a71c986b64ff13269faf33491d0c73d296 done
+#6 exporting config sha256:a7016cd720a47ceb391cbc973c75fd6297fe02c76fc8705d81dfc3554b95a87a done
+#6 exporting attestation manifest sha256:30aff443c75c7d1f8e7b16f5c402bd77ac80fcc618b713a744fbaed68c542b62 0.0s done
+#6 exporting manifest list sha256:4f041ccd5a94ac18b086b1f0b2eea94f283f9ef23607a3f2937eeeef86304722 0.0s done
+#6 naming to docker.io/library/shopping-384__dcwurmf__env-main:latest done
+#6 unpacking to docker.io/library/shopping-384__dcwurmf__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-384__dcwurmf__env-main Built 
+ Network shopping-384__dcwurmf__env_default Creating 
+ Volume shopping-384__dcwurmf__env_handoff Creating 
+ Network shopping-384__dcwurmf__env_default failed to create network shopping-384__dcwurmf__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-384__dcwurmf__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 

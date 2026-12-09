@@ -1,0 +1,7 @@
+{
+ "task_id": 319,
+ "status": "evaluation_error",
+ "valid": null,
+ "score": null,
+ "error": "the Agent's model was never reached: no request completed"
+}

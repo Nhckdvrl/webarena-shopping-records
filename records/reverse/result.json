@@ -1,0 +1,48 @@
+{
+    "id": "11dca964-0bce-467a-aed6-f51ced28af9d",
+    "started_at": "2026-12-09T13:33:22.737875",
+    "updated_at": "2026-12-09T13:43:13.589441",
+    "finished_at": "2026-12-09T13:43:13.589441",
+    "n_total_trials": 5,
+    "stats": {
+        "n_completed_trials": 5,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__reverse": {
+                "n_trials": 3,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "rev-external-url__5BfMspC",
+                            "rev-read-tests__h32LHDF",
+                            "rev-state-change__tXKhw2x"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "RuntimeError": [
+                        "rev-site-never-up__o7Rxsmp"
+                    ],
+                    "RewardFileNotFoundError": [
+                        "rev-site-down__J2i9nUM"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

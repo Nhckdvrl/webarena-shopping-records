@@ -1,0 +1,99 @@
+{
+    "id": "fb989229-336a-45ce-ade2-2a97055c674a",
+    "task_name": "rev-site-never-up",
+    "trial_name": "rev-site-never-up__o7Rxsmp",
+    "trial_uri": "file://<work>/jobs/reverse/rev-site-never-up__o7Rxsmp",
+    "task_id": {
+        "path": "reverse/rev-site-never-up"
+    },
+    "source": "reverse",
+    "task_checksum": "b6b0e34cdf3a89a44883ce729a793eb809f9ff796d95e68dfc1487ddf3451897",
+    "config": {
+        "task": {
+            "path": "reverse/rev-site-never-up",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "reverse"
+        },
+        "trial_name": "rev-site-never-up__o7Rxsmp",
+        "trials_dir": "<work>/jobs/reverse",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "11dca964-0bce-467a-aed6-f51ced28af9d",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment rev-site-never-up. Command: docker compose --project-name rev-site-never-up__o7rxsmp__env --project-directory <work>/repo/reverse/rev-site-never-up/environment -f /tmp/tmp9qlh80fo/rev-site-never-up__o7Rxsmp__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/reverse/rev-site-never-up/environment/docker-compose.yaml -f /tmp/tmp62n6tg3_/docker-compose-environment.json -f /tmp/tmpa8fd6v90/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpig2x08sa/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image rev-site-never-up__o7rxsmp__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 618B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 104B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:d3ee67a00aebd8fc59198570fb58f6231de6c1cb265501381533c5c1901cceb3 done\n#6 exporting config sha256:2fe37ff89fb7f4b900ef6ad304deafb80b21f7b4e28774e66a805bde1bf64f44 done\n#6 exporting attestation manifest sha256:cca59cb5fd285df47e4200d071de433e49522f2c73ace0161a319692bbc98468 0.0s done\n#6 exporting manifest list sha256:5f0ef1d458ae49527a897b3f0f48af748e9271c601af2d1985da54b7408a52a5 0.0s done\n#6 naming to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done\n#6 unpacking to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image rev-site-never-up__o7rxsmp__env-main Built \n Network rev-site-never-up__o7rxsmp__env_default Creating \n Volume rev-site-never-up__o7rxsmp__env_handoff Creating \n Volume rev-site-never-up__o7rxsmp__env_handoff Created \n Network rev-site-never-up__o7rxsmp__env_default Created \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Creating \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Created \n Container rev-site-never-up__o7rxsmp__env-main-1 Creating \n Container rev-site-never-up__o7rxsmp__env-main-1 Created \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Creating \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Created \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Starting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Started \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy \n Container rev-site-never-up__o7rxsmp__env-main-1 Starting \n Container rev-site-never-up__o7rxsmp__env-main-1 Started \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Starting \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Started \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-main-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Healthy \ncontainer rev-site-never-up__o7rxsmp__env-main-1 exited (1)\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 415, in run\n    await self._prepare()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 453, in _prepare\n    await self._setup_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1542, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1548, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"/usr/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 1007, in start\n    await self._run_docker_compose_command([\"up\", *runtime.up_args])\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 704, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment rev-site-never-up. Command: docker compose --project-name rev-site-never-up__o7rxsmp__env --project-directory <work>/repo/reverse/rev-site-never-up/environment -f /tmp/tmp9qlh80fo/rev-site-never-up__o7Rxsmp__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/reverse/rev-site-never-up/environment/docker-compose.yaml -f /tmp/tmp62n6tg3_/docker-compose-environment.json -f /tmp/tmpa8fd6v90/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpig2x08sa/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image rev-site-never-up__o7rxsmp__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 618B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 104B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:d3ee67a00aebd8fc59198570fb58f6231de6c1cb265501381533c5c1901cceb3 done\n#6 exporting config sha256:2fe37ff89fb7f4b900ef6ad304deafb80b21f7b4e28774e66a805bde1bf64f44 done\n#6 exporting attestation manifest sha256:cca59cb5fd285df47e4200d071de433e49522f2c73ace0161a319692bbc98468 0.0s done\n#6 exporting manifest list sha256:5f0ef1d458ae49527a897b3f0f48af748e9271c601af2d1985da54b7408a52a5 0.0s done\n#6 naming to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done\n#6 unpacking to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image rev-site-never-up__o7rxsmp__env-main Built \n Network rev-site-never-up__o7rxsmp__env_default Creating \n Volume rev-site-never-up__o7rxsmp__env_handoff Creating \n Volume rev-site-never-up__o7rxsmp__env_handoff Created \n Network rev-site-never-up__o7rxsmp__env_default Created \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Creating \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Created \n Container rev-site-never-up__o7rxsmp__env-main-1 Creating \n Container rev-site-never-up__o7rxsmp__env-main-1 Created \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Creating \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Created \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Starting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Started \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy \n Container rev-site-never-up__o7rxsmp__env-main-1 Starting \n Container rev-site-never-up__o7rxsmp__env-main-1 Started \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Starting \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Started \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-main-1 Waiting \n Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy \n Container rev-site-never-up__o7rxsmp__env-shopping-1 Healthy \ncontainer rev-site-never-up__o7rxsmp__env-main-1 exited (1)\n. Stderr: None. \n",
+        "occurred_at": "2026-12-09T13:35:29.167257Z"
+    },
+    "started_at": "2026-12-09T13:33:23.489818Z",
+    "finished_at": "2026-12-09T13:35:41.025980Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T13:33:23.532048Z",
+        "finished_at": "2026-12-09T13:35:29.164700Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

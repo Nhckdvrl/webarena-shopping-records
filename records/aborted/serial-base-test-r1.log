@@ -1,0 +1,136 @@
+job base-test-r1 agent penguin tasks shopping-021 shopping-023 shopping-124 shopping-125 shopping-141 shopping-142 shopping-146 shopping-147 shopping-158 shopping-159 shopping-163 shopping-164 shopping-188 shopping-189 shopping-226 shopping-227 shopping-231 shopping-232 shopping-238 shopping-239 shopping-260 shopping-261 shopping-269 shopping-270 shopping-274 shopping-275 shopping-279 shopping-280 shopping-284 shopping-285 start 2026-12-09T14:18:59Z
+⠋  2/30 Mean: 0.500 ━━╸                                      0:06:41 -:--:--Task exception was never retrieved
+future: <Task finished name='Task-1' coro=<_execute_job.<locals>._run_job() done, defined at <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/jobs.py:2065> exception=KeyboardInterrupt()>
+Traceback (most recent call last):
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/typer/core.py", line 332, in _main
+    rv = self.invoke(ctx)
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/typer/core.py", line 1227, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/typer/_click/core.py", line 748, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/typer/_click/core.py", line 490, in invoke
+    return callback(*args, **kwargs)
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/typer/main.py", line 1445, in wrapper
+    return callback(**use_params)
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/jobs.py", line 1926, in start
+    return _execute_job(
+        config,
+    ...<25 lines>...
+        export_verifier_metadata=options.arguments["export_verifier_metadata"],
+    )
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/jobs.py", line 2149, in _execute_job
+    job, job_result = run_async(_run_job())
+                      ~~~~~~~~~^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/utils.py", line 108, in run_async
+    return asyncio.run(coro)
+           ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 194, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 62, in __exit__
+    self.close()
+    ~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 70, in close
+    _cancel_all_tasks(loop)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 206, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 2042, in _run_once
+    handle._run()
+    ~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/jobs.py", line 2106, in _run_job
+    job_result = await job.run()
+                 ^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/job.py", line 1052, in run
+    trial_results = await self._run_trials_with_queue(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        loading_progress, progress_task, running_progress
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/job.py", line 1202, in _run_trials_with_queue
+    async with asyncio.TaskGroup() as tg:
+               ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/taskgroups.py", line 71, in __aexit__
+    return await self._aexit(et, exc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/taskgroups.py", line 140, in _aexit
+    raise self._base_error
+  File "/usr/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 2042, in _run_once
+    handle._run()
+    ~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/asyncio/events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/queue.py", line 242, in _run_trial
+    return await self._execute_trial_with_retries(trial_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/queue.py", line 203, in _execute_trial_with_retries
+    result = await trial.run()
+             ^^^^^^^^^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 415, in run
+    await self._prepare()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 459, in _prepare
+    await self._setup_agent()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1574, in _setup_agent
+    await asyncio.wait_for(
+    ...<2 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 1050, in setup
+    await self.install(environment)
+  File "<work>/adapter/agents/penguin_agent/agent.py", line 564, in install
+    await self._install_from_bundle(environment, Path(opts.install_bundle).expanduser())
+  File "<work>/adapter/agents/penguin_agent/agent.py", line 667, in _install_from_bundle
+    member = tar.extractfile("penguin-bench/bundle.json")
+  File "/usr/lib/python3.13/tarfile.py", line 2527, in extractfile
+    tarinfo = self.getmember(member)
+  File "/usr/lib/python3.13/tarfile.py", line 2088, in getmember
+    tarinfo = self._getmember(name.rstrip('/'))
+  File "/usr/lib/python3.13/tarfile.py", line 2856, in _getmember
+    members = self.getmembers()
+  File "/usr/lib/python3.13/tarfile.py", line 2099, in getmembers
+    self._load()        # all members, we first have to
+    ~~~~~~~~~~^^
+  File "/usr/lib/python3.13/tarfile.py", line 2896, in _load
+    while self.next() is not None:
+          ~~~~~~~~~^^
+  File "/usr/lib/python3.13/tarfile.py", line 2799, in next
+    self.fileobj.seek(self.offset - 1)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/gzip.py", line 440, in seek
+    return self._buffer.seek(offset, whence)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/_compression.py", line 153, in seek
+    data = self.read(min(io.DEFAULT_BUFFER_SIZE, offset))
+  File "/usr/lib/python3.13/gzip.py", line 556, in read
+    uncompress = self._decompressor.decompress(b"", size)
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/cli/jobs.py", line 408, in _handle_sigterm
+    raise KeyboardInterrupt
+KeyboardInterrupt

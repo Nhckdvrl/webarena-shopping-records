@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__eb26afbdc792a92721c5d9c1f45a4292: docker inspect returned 1
+Collecting main service artifacts
+Trial rev-site-down__J2i9nUM failed: No reward file found at <work>/jobs/reverse/rev-site-down__J2i9nUM/verifier/reward.txt or <work>/jobs/reverse/rev-site-down__J2i9nUM/verifier/reward.json

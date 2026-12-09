@@ -1,0 +1,59 @@
+Traceback (most recent call last):
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 415, in run
+    await self._prepare()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 453, in _prepare
+    await self._setup_agent_environment()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1542, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1548, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1007, in start
+    await self._run_docker_compose_command(["up", *runtime.up_args])
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 704, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment shopping-227. Command: docker compose --project-name shopping-227__qvxxdz5__env --project-directory <work>/repo/tasks/shopping-227/environment -f /tmp/tmp192tkqxr/shopping-227__QVxxDz5__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-227/environment/docker-compose.yaml -f /tmp/tmp9wx80ol5/docker-compose-environment.json -f /tmp/tmp39x120ds/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpsw6kl7m1/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-227__qvxxdz5__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:56dfae164ba20d6c206c8efae0c35521ae98174f6c8480533b0bf331fe2bbaa4 done
+#6 exporting config sha256:8e773206c357084d81adeb33513df37a2feebdee1408b2ed1faea2687bd4e776 done
+#6 exporting attestation manifest sha256:f4dfe54392cd49192c058b9fa0dc4e2ee7d350fde3f68b7d7b4b445376214227 0.0s done
+#6 exporting manifest list sha256:84f732713bb29283f9bb1ddb8125ad84a6598f850c38d13cd3c7893d3a185aa8
+#6 exporting manifest list sha256:84f732713bb29283f9bb1ddb8125ad84a6598f850c38d13cd3c7893d3a185aa8 0.0s done
+#6 naming to docker.io/library/shopping-227__qvxxdz5__env-main:latest done
+#6 unpacking to docker.io/library/shopping-227__qvxxdz5__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-227__qvxxdz5__env-main Built 
+ Network shopping-227__qvxxdz5__env_default Creating 
+ Volume shopping-227__qvxxdz5__env_handoff Creating 
+ Network shopping-227__qvxxdz5__env_default failed to create network shopping-227__qvxxdz5__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-227__qvxxdz5__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 

@@ -1,0 +1,23 @@
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Running command: mkdir -p /opt && rm -rf /opt/penguin-bench
+Command outputs captured
+Running command: tar -xzf /opt/penguin-bench-bundle.tar.gz -C /opt --no-same-owner && rm -f /opt/penguin-bench-bundle.tar.gz && chmod 755 /opt/penguin-bench && /opt/penguin-bench/bin/penguin --version
+Command outputs captured
+Running command: mkdir -p /opt/penguin-bench/bin && chmod 755 /opt/penguin-bench
+Command outputs captured
+Running command: chmod 755 /opt/penguin-bench/node_install.sh /opt/penguin-bench/run.sh && chmod 644 /opt/penguin-bench/helper.mjs /opt/penguin-bench/deadline.mjs
+Command outputs captured
+Running command: id -u && id -g
+Command outputs captured
+Running command: rm -rf /opt/penguin-bench/home && mkdir -p /opt/penguin-bench/home/projects/default_project && ln -s projects/default_project /opt/penguin-bench/home/default_project
+Command outputs captured
+Running command: chown -R 0:0 /opt/penguin-bench/home && chmod 700 /opt/penguin-bench/home && chmod 600 /opt/penguin-bench/home/projects/default_project/.project_config.toml
+Command outputs captured
+Running command: mkdir -p /logs/agent && /opt/penguin-bench/bin/penguin config model list --root /opt/penguin-bench/home --project-id default_project | sed -E 's/api_key=[*][^ ]*/api_key=<configured>/' > /logs/agent/penguin-model-list.txt && printf '%s\n' '{"package": "@prismshadow/penguin-cli", "penguin_version": "0.2.21", "node_version": "24.18.0", "prefix": "/opt/penguin-bench", "data_root": "/opt/penguin-bench/home", "project_id": "default_project", "agent_id": "default_agent", "agent_state": "stock", "install": "bundle", "bundle_sha256": "da9d2198824261815d00491ebeffb5984badd92c03d08243c36306c86a679cec", "model_config": {"shape": "groups", "host_config": "providers", "client_type": "mmsp", "sources": {"base_url": "model", "client_type": "model", "api_key": "model"}}}' > /logs/agent/penguin-install.json
+Command outputs captured
+Running command: chmod 644 /opt/penguin-bench/instruction.md
+Command outputs captured
+Running command: bash /opt/penguin-bench/run.sh
+Command outputs captured
+Collecting main service artifacts
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1

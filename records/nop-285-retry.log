@@ -1,0 +1,23 @@
+job nop-285-retry agent nop tasks shopping-285 start 2026-12-09T13:29:54Z
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:03:22 0:00:00
+tasks • nop
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 3m 22s
+Results written to <work>/jobs/nop-285-retry/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/nop-285-retry`
+
+job nop-285-retry end 2026-12-09T13:33:21Z seconds 207
+nop-285-retry done

@@ -1,0 +1,30 @@
+job base-test-r1 agent penguin tasks shopping-021 shopping-023 shopping-124 shopping-125 shopping-141 shopping-142 shopping-146 shopping-147 shopping-158 shopping-159 shopping-163 shopping-164 shopping-188 shopping-189 shopping-226 shopping-227 shopping-231 shopping-232 shopping-238 shopping-239 shopping-260 shopping-261 shopping-269 shopping-270 shopping-274 shopping-275 shopping-279 shopping-280 shopping-284 shopping-285 start 2026-12-09T14:28:54Z
+  30/30 Mean: 0.567 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7:06:21 0:00:00
+tasks • penguin • deepseek-flash
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│     29 │          1 │ 0.567 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │    17 │
+│ 0.0    │    12 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception                 ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ NonZeroAgentExitCodeError │     1 │
+└───────────────────────────┴───────┘
+
+Job Info
+Total runtime: 7h 6m 21s
+Results written to <work>/jobs/base-test-r1/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/base-test-r1`
+
+job base-test-r1 end 2026-12-09T21:35:26Z seconds 25592
+base-test-r1 done

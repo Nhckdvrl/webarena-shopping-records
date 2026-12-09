@@ -1,0 +1,1 @@
+{"task_id": 21, "status": "scored", "valid": true, "score": 1.0, "answer": "Joseph Brzezinski ; Catso ; Dibbins ; Anglebert Dinkherhump ; Michelle Davis", "final_url": null, "error": null, "invalid_reasons": []}

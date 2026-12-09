@@ -1,0 +1,18 @@
+{
+    "job_name": "nop-40",
+    "jobs_dir": "<work>/jobs",
+    "n_concurrent_trials": 2,
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "shopping-*"
+            ]
+        }
+    ]
+}

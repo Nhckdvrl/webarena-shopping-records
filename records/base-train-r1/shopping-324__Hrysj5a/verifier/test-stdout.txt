@@ -1,0 +1,1 @@
+{"task_id": 324, "status": "scored", "valid": true, "score": 1.0, "answer": null, "final_url": "http://localhost:7770/catalogsearch/result/index/?product_list_order=price&q=chairs&product_list_dir=asc", "error": null, "invalid_reasons": []}

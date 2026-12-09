@@ -1,0 +1,40 @@
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-283__mGFVk7R failed: Docker compose command failed for environment shopping-283. Command: docker compose --project-name shopping-283__mgfvk7r__env --project-directory <work>/repo/tasks/shopping-283/environment -f /tmp/tmpfmg5hez8/shopping-283__mGFVk7R__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-283/environment/docker-compose.yaml -f /tmp/tmplndik4fk/docker-compose-environment.json -f /tmp/tmp_33w1xjl/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpxkq45_tt/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-283__mgfvk7r__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:935a0cb6577905f4009505609cbbf9d276b4bfbca9fbcb623cd0f9c4674a8d11 done
+#6 exporting config sha256:f27f6f2bf23631db4ff50679c0a82a78c273d3adacddde8752b7466d2072a7a6 done
+#6 exporting attestation manifest sha256:d35a3994988d5cb5ea35ef39c62d4e17bf74be4279879a74bedc264115622da4 0.0s done
+#6 exporting manifest list sha256:599b73da27be3a0c783774df10504d994b3fe9e449091ad68c1ff926fa87efa0 0.0s done
+#6 naming to docker.io/library/shopping-283__mgfvk7r__env-main:latest done
+#6 unpacking to docker.io/library/shopping-283__mgfvk7r__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-283__mgfvk7r__env-main Built 
+ Network shopping-283__mgfvk7r__env_default Creating 
+ Volume shopping-283__mgfvk7r__env_handoff Creating 
+ Network shopping-283__mgfvk7r__env_default failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts

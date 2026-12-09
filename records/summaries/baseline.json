@@ -1,0 +1,665 @@
+{
+ "test": {
+  "runs": [
+   "base-test-r1",
+   "base-test-r2",
+   "base-test-r3"
+  ],
+  "tasks": {
+   "shopping-021": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     true,
+     false
+    ]
+   },
+   "shopping-023": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-124": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     true,
+     false,
+     false
+    ]
+   },
+   "shopping-125": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-141": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-142": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-146": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-147": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-158": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-159": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-163": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-164": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-188": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-189": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-226": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-227": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     true
+    ]
+   },
+   "shopping-231": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     true,
+     false
+    ]
+   },
+   "shopping-232": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-238": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-239": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-260": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     true
+    ]
+   },
+   "shopping-261": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-269": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-270": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-274": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-275": {
+    "scores": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-279": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-280": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     true,
+     true
+    ]
+   },
+   "shopping-284": {
+    "scores": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": 0.0,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   },
+   "shopping-285": {
+    "scores": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mean": 0.3333,
+    "sd": 0.5774,
+    "retried": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  "run_means": {
+   "base-test-r1": {
+    "mean": 0.5667,
+    "scored": 30,
+    "slots": 30
+   },
+   "base-test-r2": {
+    "mean": 0.5667,
+    "scored": 30,
+    "slots": 30
+   },
+   "base-test-r3": {
+    "mean": 0.6,
+    "scored": 30,
+    "slots": 30
+   }
+  },
+  "mean_of_run_means": 0.5778,
+  "sd_of_run_means": 0.0192,
+  "trials": 97,
+  "evaluation_errors": [
+   {
+    "job": "base-test-r1",
+    "trial": "shopping-124__JzN8F9V",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r2",
+    "trial": "shopping-021__gyLWAb4",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r2",
+    "trial": "shopping-231__hCA5ke2",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r2",
+    "trial": "shopping-280__ynbQaKz",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r3",
+    "trial": "shopping-227__dfUeGEZ",
+    "error": "the Agent's model was never reached: no request completed",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r3",
+    "trial": "shopping-260__8hv9tHA",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-test-r3",
+    "trial": "shopping-280__JFxRanH",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   }
+  ],
+  "agent_status": {
+   "completed": 76,
+   "error": 1,
+   "running": 13,
+   "server_failed": 7
+  },
+  "tokens": {
+   "requests": 2876,
+   "cache_read": 68891776,
+   "uncached_input": 2450781,
+   "output": 1343711,
+   "total_tokens": 72686268
+  },
+  "cost_cny": 9.2035,
+  "cost_usd": 1.3148,
+  "agent_seconds": {
+   "sum": 29899.7,
+   "median": 109.5,
+   "max": 907.3
+  }
+ },
+ "train": {
+  "runs": [
+   "base-train-r1"
+  ],
+  "tasks": {
+   "shopping-283": {
+    "scores": [
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-298": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-319": {
+    "scores": [
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": null,
+    "retried": [
+     true
+    ]
+   },
+   "shopping-324": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-329": {
+    "scores": [
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-351": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     true
+    ]
+   },
+   "shopping-358": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-384": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-386": {
+    "scores": [
+     0.0
+    ],
+    "mean": 0.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   },
+   "shopping-387": {
+    "scores": [
+     1.0
+    ],
+    "mean": 1.0,
+    "sd": null,
+    "retried": [
+     false
+    ]
+   }
+  },
+  "run_means": {
+   "base-train-r1": {
+    "mean": 0.6,
+    "scored": 10,
+    "slots": 10
+   }
+  },
+  "mean_of_run_means": 0.6,
+  "sd_of_run_means": null,
+  "trials": 12,
+  "evaluation_errors": [
+   {
+    "job": "base-train-r1",
+    "trial": "shopping-319__jLNc8mw",
+    "error": "the Agent's model was never reached: no request completed",
+    "agent_status": "server_failed"
+   },
+   {
+    "job": "base-train-r1",
+    "trial": "shopping-351__Kk2CAJL",
+    "error": "the Agent ran but its browser was never paired with the PenguinHarness server",
+    "agent_status": "server_failed"
+   }
+  ],
+  "agent_status": {
+   "completed": 9,
+   "running": 1,
+   "server_failed": 2
+  },
+  "tokens": {
+   "requests": 294,
+   "cache_read": 6046592,
+   "uncached_input": 242334,
+   "output": 168077,
+   "total_tokens": 6457003
+  },
+  "cost_cny": 1.0356,
+  "cost_usd": 0.1479,
+  "agent_seconds": {
+   "sum": 3095.4,
+   "median": 217.4,
+   "max": 902.8
+  }
+ }
+}

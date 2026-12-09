@@ -1,0 +1,5 @@
+environment_setup  n=109 median=177s mean=205s max=441s sum=6.20h
+agent_setup        n=109 median=19s mean=20s max=34s sum=0.60h
+agent_execution    n=109 median=136s mean=342s max=962s sum=10.36h
+verifier           n=109 median=148s mean=211s max=758s sum=6.39h
+total              n=109 median=755s mean=817s max=1998s sum=24.74h

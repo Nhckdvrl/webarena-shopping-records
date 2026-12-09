@@ -1,0 +1,81 @@
+{
+    "id": "aff0fc47-84e9-4950-9734-238029b26fdb",
+    "started_at": "2026-12-09T10:52:44.095914",
+    "updated_at": "2026-12-09T12:59:37.607543",
+    "finished_at": "2026-12-09T12:59:37.607543",
+    "n_total_trials": 40,
+    "stats": {
+        "n_completed_trials": 40,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__tasks": {
+                "n_trials": 39,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "shopping-270__2dHrPw4",
+                            "shopping-147__rxkVWCG",
+                            "shopping-159__qe5aPvS",
+                            "shopping-231__rjUT42z",
+                            "shopping-227__pxgGK4u",
+                            "shopping-329__i4wRoFr",
+                            "shopping-358__ggtMruJ",
+                            "shopping-239__nTUFKUd",
+                            "shopping-283__pWdL4Kz",
+                            "shopping-284__YeSZMEP",
+                            "shopping-141__KVnxCQA",
+                            "shopping-023__2icJiFh",
+                            "shopping-189__94cWoo7",
+                            "shopping-275__THZ9FLJ",
+                            "shopping-279__kU6mZwE",
+                            "shopping-269__v6sU9n5",
+                            "shopping-298__LrDJeVT",
+                            "shopping-163__DFcks6B",
+                            "shopping-125__4wbnUck",
+                            "shopping-387__oeX9uaw",
+                            "shopping-158__c7sCmKj",
+                            "shopping-238__UqYhVNs",
+                            "shopping-384__uzyzGGo",
+                            "shopping-021__cHaK5MW",
+                            "shopping-261__88LFrvr",
+                            "shopping-188__u9pjAsz",
+                            "shopping-351__JXxjGWu",
+                            "shopping-124__uM7Qj3U",
+                            "shopping-280__ZmWX7Aa",
+                            "shopping-226__PiaAUaY",
+                            "shopping-142__6pmBGEA",
+                            "shopping-319__5sTRYci",
+                            "shopping-232__VfC9nb2",
+                            "shopping-274__dWQYKyb",
+                            "shopping-146__Gas4Gay",
+                            "shopping-324__sxtKH8n",
+                            "shopping-260__KcmBmHr",
+                            "shopping-386__4iBd6VJ",
+                            "shopping-164__BTU7tDy"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "VerifierTimeoutError": [
+                        "shopping-285__n7QhyoJ"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

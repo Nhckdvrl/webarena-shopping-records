@@ -1,0 +1,99 @@
+{
+    "id": "0d41a2fd-e7dd-4ba4-84b1-7f17d9111b3b",
+    "task_name": "shopping-279",
+    "trial_name": "shopping-279__XtxCVEQ",
+    "trial_uri": "file://<work>/jobs/oracle-all/shopping-279__XtxCVEQ",
+    "task_id": {
+        "path": "tasks/shopping-279"
+    },
+    "source": "tasks",
+    "task_checksum": "93a8027c9b0ee63c422861cf3bf4b1452f13f66319f798ef734d6e7f76fc965d",
+    "config": {
+        "task": {
+            "path": "tasks/shopping-279",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "shopping-279__XtxCVEQ",
+        "trials_dir": "<work>/jobs/oracle-all",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8526cbcf-ee25-4bcd-8fbc-54bf1a5b1236",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment shopping-279. Command: docker compose --project-name shopping-279__xtxcveq__env --project-directory <work>/repo/tasks/shopping-279/environment -f /tmp/tmp6rnnlm1t/shopping-279__XtxCVEQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-279/environment/docker-compose.yaml -f /tmp/tmpcl0jfoa1/docker-compose-environment.json -f /tmp/tmpq1ghug59/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpwio3a9su/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-279__xtxcveq__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 594B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 74B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:462fb26cc5f32bf489455089bff1f9b6c251ef4b37a8fa8cc48e9c8abde423fa done\n#6 exporting config sha256:b70627df2051bd05ee9aa11e854efb3503d6888c9e06e269eb536d69c895ca2e done\n#6 exporting attestation manifest sha256:42e8367ff30b87822549b93e41080881c66a467e6cab20047444a7b96c7c4a0e 0.0s done\n#6 exporting manifest list sha256:99d16c2fb768e6f867cd9a09ef548ed128b086e52f0d3c43efafa62769113854 0.0s done\n#6 naming to docker.io/library/shopping-279__xtxcveq__env-main:latest done\n#6 unpacking to docker.io/library/shopping-279__xtxcveq__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image shopping-279__xtxcveq__env-main Built \n Network shopping-279__xtxcveq__env_default Creating \n Volume shopping-279__xtxcveq__env_handoff Creating \n Network shopping-279__xtxcveq__env_default failed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted \nfailed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 415, in run\n    await self._prepare()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 453, in _prepare\n    await self._setup_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1542, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1548, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"/usr/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 1007, in start\n    await self._run_docker_compose_command([\"up\", *runtime.up_args])\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 704, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment shopping-279. Command: docker compose --project-name shopping-279__xtxcveq__env --project-directory <work>/repo/tasks/shopping-279/environment -f /tmp/tmp6rnnlm1t/shopping-279__XtxCVEQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-279/environment/docker-compose.yaml -f /tmp/tmpcl0jfoa1/docker-compose-environment.json -f /tmp/tmpq1ghug59/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpwio3a9su/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-279__xtxcveq__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 594B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 74B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:462fb26cc5f32bf489455089bff1f9b6c251ef4b37a8fa8cc48e9c8abde423fa done\n#6 exporting config sha256:b70627df2051bd05ee9aa11e854efb3503d6888c9e06e269eb536d69c895ca2e done\n#6 exporting attestation manifest sha256:42e8367ff30b87822549b93e41080881c66a467e6cab20047444a7b96c7c4a0e 0.0s done\n#6 exporting manifest list sha256:99d16c2fb768e6f867cd9a09ef548ed128b086e52f0d3c43efafa62769113854 0.0s done\n#6 naming to docker.io/library/shopping-279__xtxcveq__env-main:latest done\n#6 unpacking to docker.io/library/shopping-279__xtxcveq__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image shopping-279__xtxcveq__env-main Built \n Network shopping-279__xtxcveq__env_default Creating \n Volume shopping-279__xtxcveq__env_handoff Creating \n Network shopping-279__xtxcveq__env_default failed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted \nfailed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted\n. Stderr: None. \n",
+        "occurred_at": "2026-12-09T08:52:04.164037Z"
+    },
+    "started_at": "2026-12-09T08:52:02.816415Z",
+    "finished_at": "2026-12-09T08:52:05.308333Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T08:52:02.818407Z",
+        "finished_at": "2026-12-09T08:52:04.162583Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

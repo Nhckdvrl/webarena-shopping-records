@@ -1,0 +1,2 @@
+oracle opened http://localhost:7770/video-games/playstation-4/accessories.html?product_list_order=price
+oracle answer written

@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/shopping-232",
+        "source": "tasks"
+    },
+    "trial_name": "shopping-232__VfC9nb2",
+    "trials_dir": "<work>/jobs/nop-40",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "aff0fc47-84e9-4950-9734-238029b26fdb"
+}

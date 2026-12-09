@@ -1,0 +1,13 @@
+{
+    "job_name": "reverse",
+    "jobs_dir": "<work>/jobs",
+    "n_concurrent_trials": 2,
+    "datasets": [
+        {
+            "path": "reverse",
+            "task_names": [
+                "rev-*"
+            ]
+        }
+    ]
+}

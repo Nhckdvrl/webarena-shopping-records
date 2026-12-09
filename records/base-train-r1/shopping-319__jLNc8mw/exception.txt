@@ -1,0 +1,46 @@
+Traceback (most recent call last):
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+    ...<5 lines>...
+    )
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 554, in _run_agent_phase
+    await asyncio.wait_for(
+    ...<6 lines>...
+    )
+  File "/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 186, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/adapter/agents/penguin_agent/agent.py", line 772, in run
+    await run
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 995, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py", line 962, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 3): bash /opt/penguin-bench/run.sh
+stdout: penguin run exited with status 3 (server_failed); last lines of its stderr:
+penguin-server started: http://localhost:36623
+Data root: /opt/penguin-bench/home
+SQLite: /opt/penguin-bench/home/web.db
+Web dist: /opt/penguin-bench/npm/lib/node_modules/@pr ... [501 chars truncated] ... ce for a Project created before it)
+[plugins] module @penguinharness/task-manager: listed for default_project (preinstalled, once for a Project created before it)
+[plugins] module @penguinharness/agent-state-git: listed for default_project (preinstalled)
+[agent-state-git] git 2.56.1 from bundled linux-x64
+[agent-state] agent-state-git: git 2.56.1 (dugite) records Agent State versions
+POST /api/auth/login 200 53ms
+POST /api/auth/login 200 71ms
+POST /api/builtin-browser/extension/pairings 200 3ms
+POST /api/builtin-browser/extension/pairings 200 7ms
+POST /api/builtin-browser/extension/pair 200 5ms
+POST /api/builtin-browser/extension/pair 200 6ms
+Received SIGTERM, shutting down…
+{"ok":false,"status":0,"elapsed_ms":62484,"error":"fetch failed"}
+
+stderr: None

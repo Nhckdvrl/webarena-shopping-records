@@ -1,0 +1,29 @@
+job nop-40 agent nop tasks shopping-* start 2026-12-09T10:52:43Z
+  40/40 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2:06:53 0:00:00
+tasks • nop
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│     39 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │    39 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception            ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ VerifierTimeoutError │     1 │
+└──────────────────────┴───────┘
+
+Job Info
+Total runtime: 2h 6m 53s
+Results written to <work>/jobs/nop-40/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/nop-40`
+
+job nop-40 end 2026-12-09T12:59:43Z seconds 7620
+nop-40 done

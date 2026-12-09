@@ -1,0 +1,3 @@
+baseline start 2026-12-09T14:18:59Z balance_cny 266.85153784 limit_cny 63
+base-test-r1 start 2026-12-09T14:18:59Z balance_cny 266.85153784
+guard 2026-12-09T14:23:59Z balance_cny 266.82401248 spent_cny 0.0275

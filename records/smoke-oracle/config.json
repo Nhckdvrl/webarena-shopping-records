@@ -1,0 +1,14 @@
+{
+    "job_name": "smoke-oracle",
+    "jobs_dir": "<work>/jobs",
+    "n_concurrent_trials": 1,
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "shopping-141",
+                "shopping-260"
+            ]
+        }
+    ]
+}

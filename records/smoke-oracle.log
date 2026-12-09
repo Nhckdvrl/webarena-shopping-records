@@ -1,0 +1,23 @@
+job smoke-oracle agent oracle tasks shopping-141 shopping-260 start 2026-12-09T08:39:47Z
+  2/2 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:08:02 0:00:00
+tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      2 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     2 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 8m 2s
+Results written to <work>/jobs/smoke-oracle/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/smoke-oracle`
+
+job smoke-oracle end 2026-12-09T08:47:59Z seconds 492
+smoke-oracle done

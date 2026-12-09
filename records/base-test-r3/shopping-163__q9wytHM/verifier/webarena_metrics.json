@@ -1,0 +1,182 @@
+{
+ "task_id": 163,
+ "status": "scored",
+ "valid": true,
+ "score": 0.0,
+ "checks": [
+  {
+   "name": "environment",
+   "status": "pass",
+   "detail": "store up, customer signed in, browser paired, model reached"
+  },
+  {
+   "name": "trace_audit",
+   "status": "pass",
+   "detail": "16 tool calls, no other host or forbidden path"
+  },
+  {
+   "name": "store_state",
+   "status": "pass",
+   "detail": "71 protected tables unchanged"
+  },
+  {
+   "name": "string_match",
+   "status": "fail",
+   "detail": "answer 'The main criticisms of this OSTENT 16GB PS Vita memory card, as stated in its reviews: (1) capacity is less than advertised — \"I ordered the 16gb but I only got 14 gigs even though I formatted the card\"; (2) slow performance — \"The memory card is kind of slow on games and downloads\"; (3) cards arrive used/refurbished with the previous owner\\'s data still on them — \"It\\'s used and the previous owners data has not been erased\", \"My Vita told me to format the memory card before using it because it was apparently used and had something already stored on there\"; (4) no original packaging and branding removed from the listing images — \"No original packaging, but does come in plastic case\", \"they have used photoshop or something to remove the branding from the image\"; (5) occasional defective units — \"Memory Card Came Defective … I could not format the card so I wasn\\'t able to use it for my VITA\".' (normalised 'the main criticisms of this ostent 16gb ps vita memory card, as stated in its reviews: (1) capacity is less than advertised — \"i ordered the 16gb but i only got 14 gigs even though i formatted the card\"; (2) slow performance — \"the memory card is kind of slow on games and downloads\"; (3) cards arrive used/refurbished with the previous owner\\'s data still on them — \"it\\'s used and the previous owners data has not been erased\", \"my vita told me to format the memory card before using it because it was apparently used and had something already stored on there\"; (4) no original packaging and branding removed from the listing images — \"no original packaging, but does come in plastic case\", \"they have used photoshop or something to remove the branding from the image\"; (5) occasional defective units — \"memory card came defective … i could not format the card so i wasn\\'t able to use it for my vita\".')"
+  }
+ ],
+ "broker_events": [
+  "start",
+  "chromium_started",
+  "site_up",
+  "customer_session",
+  "ready",
+  "plugin_listed",
+  "paired"
+ ],
+ "broker": {
+  "site_url": "http://localhost:7770",
+  "events": [
+   {
+    "t": "2026-12-09T16:55:13.344Z",
+    "event": "start",
+    "login": true
+   },
+   {
+    "t": "2026-12-09T16:55:14.159Z",
+    "event": "chromium_started",
+    "version": "159.0.8154.6",
+    "extension_id": "dodgfhpcbmkjfcbgnoidablfgjjhhmgp"
+   },
+   {
+    "t": "2026-12-09T16:57:45.904Z",
+    "event": "site_up"
+   },
+   {
+    "t": "2026-12-09T16:57:52.022Z",
+    "event": "customer_session",
+    "cookies": [
+     "PHPSESSID",
+     "X-Magento-Vary",
+     "private_content_version"
+    ],
+    "final_url": "http://localhost:7770/customer/account",
+    "signed_in": true
+   },
+   {
+    "t": "2026-12-09T16:57:52.022Z",
+    "event": "ready"
+   },
+   {
+    "t": "2026-12-09T16:58:11.772Z",
+    "event": "plugin_listed",
+    "server_running": false
+   },
+   {
+    "t": "2026-12-09T16:58:53.877Z",
+    "event": "paired",
+    "server": "http://localhost:37925",
+    "server_pid": 608
+   }
+  ]
+ },
+ "agent_run": {
+  "present": true,
+  "status": "completed"
+ },
+ "model_requests": {
+  "by_status": {
+   "completed": 17
+  },
+  "errors": []
+ },
+ "trace_audit": {
+  "files": 1,
+  "calls": 16,
+  "browser_calls": 14,
+  "first_browser_call": "2026-12-09T16:58:59.438Z",
+  "instruction_violations": [],
+  "other_hosts": [],
+  "local_hosts": [],
+  "problems": []
+ },
+ "state": {
+  "checksums": {
+   "catalog_category_entity": 3882223717,
+   "catalog_category_entity_datetime": 0,
+   "catalog_category_entity_decimal": 0,
+   "catalog_category_entity_int": 1205127903,
+   "catalog_category_entity_text": 0,
+   "catalog_category_entity_varchar": 2382876404,
+   "catalog_category_product": 1152139648,
+   "catalog_product_entity": 2692433873,
+   "catalog_product_entity_datetime": 0,
+   "catalog_product_entity_decimal": 2882544480,
+   "catalog_product_entity_gallery": 0,
+   "catalog_product_entity_int": 3206544572,
+   "catalog_product_entity_media_gallery": 730341183,
+   "catalog_product_entity_media_gallery_value": 1301803206,
+   "catalog_product_entity_media_gallery_value_to_entity": 4287652159,
+   "catalog_product_entity_media_gallery_value_video": 0,
+   "catalog_product_entity_text": 608016736,
+   "catalog_product_entity_tier_price": 0,
+   "catalog_product_entity_varchar": 2425665825,
+   "cataloginventory_stock_item": 2928297321,
+   "customer_address_entity": 927353468,
+   "customer_address_entity_int": 0,
+   "customer_address_entity_varchar": 0,
+   "customer_entity": 259122200,
+   "customer_entity_int": 0,
+   "customer_entity_varchar": 0,
+   "newsletter_subscriber": 2741326399,
+   "rating": 1686530623,
+   "rating_entity": 2216799168,
+   "rating_option": 1084649252,
+   "rating_option_vote": 3016890717,
+   "rating_option_vote_aggregated": 231732952,
+   "rating_store": 4251096915,
+   "rating_title": 0,
+   "review": 2436337385,
+   "review_detail": 4211292307,
+   "review_entity": 780982854,
+   "review_entity_summary": 3157416429,
+   "review_status": 1715183436,
+   "review_store": 1265787811,
+   "sales_creditmemo": 0,
+   "sales_creditmemo_comment": 0,
+   "sales_creditmemo_grid": 0,
+   "sales_creditmemo_item": 0,
+   "sales_invoice": 2850680034,
+   "sales_invoice_comment": 0,
+   "sales_invoice_grid": 2703536305,
+   "sales_invoice_item": 257125067,
+   "sales_invoiced_aggregated": 0,
+   "sales_invoiced_aggregated_order": 0,
+   "sales_order": 2330492803,
+   "sales_order_address": 1198142399,
+   "sales_order_aggregated_created": 0,
+   "sales_order_aggregated_updated": 0,
+   "sales_order_grid": 2787399668,
+   "sales_order_item": 940135288,
+   "sales_order_payment": 4191563195,
+   "sales_order_status": 2345649323,
+   "sales_order_status_history": 0,
+   "sales_order_status_label": 0,
+   "sales_order_status_state": 2301978547,
+   "sales_order_tax": 0,
+   "sales_order_tax_item": 0,
+   "sales_shipment": 3968657008,
+   "sales_shipment_comment": 0,
+   "sales_shipment_grid": 1003763359,
+   "sales_shipment_item": 3985702824,
+   "sales_shipment_track": 0,
+   "wishlist": 729932608,
+   "wishlist_item": 358416195,
+   "wishlist_item_option": 1096893388
+  },
+  "changed": []
+ },
+ "answer": "The main criticisms of this OSTENT 16GB PS Vita memory card, as stated in its reviews: (1) capacity is less than advertised — \"I ordered the 16gb but I only got 14 gigs even though I formatted the card\"; (2) slow performance — \"The memory card is kind of slow on games and downloads\"; (3) cards arrive used/refurbished with the previous owner's data still on them — \"It's used and the previous owners data has not been erased\", \"My Vita told me to format the memory card before using it because it was apparently used and had something already stored on there\"; (4) no original packaging and branding removed from the listing images — \"No original packaging, but does come in plastic case\", \"they have used photoshop or something to remove the branding from the image\"; (5) occasional defective units — \"Memory Card Came Defective … I could not format the card so I wasn't able to use it for my VITA\".",
+ "raw_score": 0.0,
+ "invalid_reasons": []
+}

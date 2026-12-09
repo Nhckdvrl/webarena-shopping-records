@@ -1,0 +1,106 @@
+baseline start 2026-12-09T14:28:54Z balance_cny 266.82401248 limit_cny 63 streams 3
+base-test-r1 start 2026-12-09T14:28:54Z balance_cny 266.82401248
+base-test-r2 start 2026-12-09T14:29:54Z balance_cny 266.82401248
+base-test-r3 start 2026-12-09T14:30:54Z balance_cny 266.82401248
+guard 2026-12-09T14:33:54Z balance_cny 266.75092244 spent_cny 0.0731
+guard 2026-12-09T14:38:54Z balance_cny 266.69971508 spent_cny 0.1243
+guard 2026-12-09T14:43:55Z balance_cny 266.58442092 spent_cny 0.2396
+guard 2026-12-09T14:48:55Z balance_cny 266.205378 spent_cny 0.6186
+guard 2026-12-09T14:53:55Z balance_cny 265.99623064 spent_cny 0.8278
+guard 2026-12-09T14:58:55Z balance_cny 265.84724304 spent_cny 0.9768
+guard 2026-12-09T15:03:55Z balance_cny 265.66695332 spent_cny 1.1571
+guard 2026-12-09T15:08:55Z balance_cny 265.59898552 spent_cny 1.225
+guard 2026-12-09T15:13:55Z balance_cny 265.51448256 spent_cny 1.3095
+guard 2026-12-09T15:18:55Z balance_cny 265.45651328 spent_cny 1.3675
+guard 2026-12-09T15:23:55Z balance_cny 265.41428348 spent_cny 1.4097
+guard 2026-12-09T15:28:55Z balance_cny 265.14307 spent_cny 1.6809
+guard 2026-12-09T15:33:56Z balance_cny 264.84843316 spent_cny 1.9756
+guard 2026-12-09T15:38:56Z balance_cny 264.68087108 spent_cny 2.1431
+guard 2026-12-09T15:43:56Z balance_cny 264.59043372 spent_cny 2.2336
+guard 2026-12-09T15:48:56Z balance_cny 264.41538588 spent_cny 2.4086
+guard 2026-12-09T15:53:56Z balance_cny 264.04642544 spent_cny 2.7776
+guard 2026-12-09T15:58:56Z balance_cny 263.81947084 spent_cny 3.0045
+guard 2026-12-09T16:03:56Z balance_cny 263.75524148 spent_cny 3.0688
+guard 2026-12-09T16:08:56Z balance_cny 263.63733184 spent_cny 3.1867
+guard 2026-12-09T16:13:57Z balance_cny 263.47421324 spent_cny 3.3498
+guard 2026-12-09T16:18:57Z balance_cny 263.45455608 spent_cny 3.3695
+guard 2026-12-09T16:23:57Z balance_cny 263.35615228 spent_cny 3.4679
+guard 2026-12-09T16:28:57Z balance_cny 263.16868036 spent_cny 3.6553
+guard 2026-12-09T16:33:57Z balance_cny 263.00947972 spent_cny 3.8145
+guard 2026-12-09T16:38:57Z balance_cny 262.6655402 spent_cny 4.1585
+guard 2026-12-09T16:43:58Z balance_cny 262.36048516 spent_cny 4.4635
+guard 2026-12-09T16:48:58Z balance_cny 261.94118464 spent_cny 4.8828
+note 2026-12-09T16:51:47Z train run held back on purpose (baseline.STOP set by hand, not by the guard): it runs after the three test runs with N=3, so the concurrency stays at 3
+guard 2026-12-09T16:53:58Z balance_cny 261.6575934 spent_cny 5.1664
+guard 2026-12-09T16:58:58Z balance_cny 261.62009648 spent_cny 5.2039
+guard 2026-12-09T17:03:58Z balance_cny 261.54025188 spent_cny 5.2838
+guard 2026-12-09T17:08:58Z balance_cny 261.52417092 spent_cny 5.2998
+guard 2026-12-09T17:13:58Z balance_cny 261.42788116 spent_cny 5.3961
+guard 2026-12-09T17:18:59Z balance_cny 261.2088058 spent_cny 5.6152
+guard 2026-12-09T17:23:59Z balance_cny 261.04369392 spent_cny 5.7803
+guard 2026-12-09T17:28:59Z balance_cny 260.93127604 spent_cny 5.8927
+guard 2026-12-09T17:33:59Z balance_cny 260.81992204 spent_cny 6.0041
+guard 2026-12-09T17:38:59Z balance_cny 260.75880492 spent_cny 6.0652
+guard 2026-12-09T17:43:59Z balance_cny 260.70218524 spent_cny 6.1218
+guard 2026-12-09T17:49:00Z balance_cny 260.478843 spent_cny 6.3452
+guard 2026-12-09T17:54:00Z balance_cny 260.06551464 spent_cny 6.7585
+guard 2026-12-09T17:59:00Z balance_cny 259.59555228 spent_cny 7.2285
+guard 2026-12-09T18:04:00Z balance_cny 259.17374184 spent_cny 7.6503
+guard 2026-12-09T18:09:00Z balance_cny 258.85224472 spent_cny 7.9718
+guard 2026-12-09T18:14:00Z balance_cny 258.3830866 spent_cny 8.4409
+guard 2026-12-09T18:19:00Z balance_cny 257.7550834 spent_cny 9.0689
+guard 2026-12-09T18:24:00Z balance_cny 257.03670192 spent_cny 9.7873
+guard 2026-12-09T18:29:00Z balance_cny 256.383088 spent_cny 10.4409
+guard 2026-12-09T18:34:00Z balance_cny 255.95284148 spent_cny 10.8712
+guard 2026-12-09T18:39:01Z balance_cny 255.42282952 spent_cny 11.4012
+guard 2026-12-09T18:44:01Z balance_cny 255.11255828 spent_cny 11.7115
+guard 2026-12-09T18:49:01Z balance_cny 254.76678544 spent_cny 12.0572
+guard 2026-12-09T18:54:01Z balance_cny 254.41211856 spent_cny 12.4119
+guard 2026-12-09T18:59:01Z balance_cny 254.11340724 spent_cny 12.7106
+guard 2026-12-09T19:04:02Z balance_cny 253.88771756 spent_cny 12.9363
+guard 2026-12-09T19:09:02Z balance_cny 253.54968284 spent_cny 13.2743
+guard 2026-12-09T19:14:02Z balance_cny 253.34184004 spent_cny 13.4822
+guard 2026-12-09T19:19:02Z balance_cny 252.99216112 spent_cny 13.8319
+guard 2026-12-09T19:24:02Z balance_cny 252.71254008 spent_cny 14.1115
+guard 2026-12-09T19:29:02Z balance_cny 252.41723916 spent_cny 14.4068
+guard 2026-12-09T19:34:02Z balance_cny 252.08015604 spent_cny 14.7439
+guard 2026-12-09T19:39:03Z balance_cny 251.79840972 spent_cny 15.0256
+guard 2026-12-09T19:44:03Z balance_cny 251.62027008 spent_cny 15.2037
+guard 2026-12-09T19:49:03Z balance_cny 251.36940292 spent_cny 15.4546
+guard 2026-12-09T19:54:03Z balance_cny 250.98619968 spent_cny 15.8378
+guard 2026-12-09T19:59:03Z balance_cny 250.37137152 spent_cny 16.4526
+guard 2026-12-09T20:04:03Z balance_cny 249.95143972 spent_cny 16.8726
+guard 2026-12-09T20:09:04Z balance_cny 249.64500692 spent_cny 17.179
+guard 2026-12-09T20:14:04Z balance_cny 249.26618812 spent_cny 17.5578
+guard 2026-12-09T20:19:04Z balance_cny 248.76633656 spent_cny 18.0577
+guard 2026-12-09T20:24:04Z balance_cny 248.21416408 spent_cny 18.6098
+guard 2026-12-09T20:29:04Z balance_cny 247.63998796 spent_cny 19.184
+guard 2026-12-09T20:34:04Z balance_cny 247.32258972 spent_cny 19.5014
+guard 2026-12-09T20:39:07Z balance_cny 246.77832992 spent_cny 20.0457
+guard 2026-12-09T20:44:07Z balance_cny 246.47001596 spent_cny 20.354
+guard 2026-12-09T20:49:07Z balance_cny 246.10887252 spent_cny 20.7151
+guard 2026-12-09T20:54:07Z balance_cny 245.88038356 spent_cny 20.9436
+guard 2026-12-09T20:59:07Z balance_cny 245.51793848 spent_cny 21.3061
+guard 2026-12-09T21:04:08Z balance_cny 245.23904504 spent_cny 21.585
+guard 2026-12-09T21:09:08Z balance_cny 245.17908636 spent_cny 21.6449
+guard 2026-12-09T21:14:08Z balance_cny 245.09261436 spent_cny 21.7314
+guard 2026-12-09T21:19:08Z balance_cny 245.0686234 spent_cny 21.7554
+guard 2026-12-09T21:24:08Z balance_cny 245.01389084 spent_cny 21.8101
+base-test-r3 end 2026-12-09T21:27:06Z balance_cny 245.00427404
+base-test-r2 end 2026-12-09T21:27:06Z balance_cny 245.00427404
+guard 2026-12-09T21:29:08Z balance_cny 244.99391644 spent_cny 21.8301
+guard 2026-12-09T21:34:09Z balance_cny 244.971564 spent_cny 21.8524
+base-test-r1 end 2026-12-09T21:35:26Z balance_cny 244.971564
+baseline end 2026-12-09T21:35:26Z balance_cny 244.971564
+baseline done
+base-train-r1 start 2026-12-09T21:35:37Z balance_cny 244.971564 N 3
+base-train-r1 end 2026-12-09T22:18:29Z balance_cny 244.23506124
+base-test-r1-retry start 2026-12-09T22:18:30Z balance_cny 244.23506124 tasks shopping-124
+base-test-r1-retry end 2026-12-09T22:30:41Z balance_cny 244.1186196
+base-test-r2-retry start 2026-12-09T22:30:43Z balance_cny 244.1186196 tasks shopping-021 shopping-231 shopping-280
+base-test-r2-retry end 2026-12-09T22:45:47Z balance_cny 243.9288546
+base-test-r3-retry start 2026-12-09T22:45:49Z balance_cny 243.9288546 tasks shopping-227 shopping-260 shopping-280
+base-test-r3-retry end 2026-12-09T23:05:47Z balance_cny 243.49399168
+base-train-r1-retry start 2026-12-09T23:05:48Z balance_cny 243.49399168 tasks shopping-319 shopping-351
+base-train-r1-retry end 2026-12-09T23:25:36Z balance_cny 243.1949206
+followup done 2026-12-09T23:25:37Z balance_cny 243.1949206

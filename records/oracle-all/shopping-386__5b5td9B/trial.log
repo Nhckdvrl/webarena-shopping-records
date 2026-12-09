@@ -1,0 +1,40 @@
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-386__5b5td9B failed: Docker compose command failed for environment shopping-386. Command: docker compose --project-name shopping-386__5b5td9b__env --project-directory <work>/repo/tasks/shopping-386/environment -f /tmp/tmp3zaa8hsa/shopping-386__5b5td9B__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-386/environment/docker-compose.yaml -f /tmp/tmpqh7f5o_z/docker-compose-environment.json -f /tmp/tmpirdg98np/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpi322dbb8/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-386__5b5td9b__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:51c7a25f10fb9014b93b5eba7100bf6ccf13ba26fffca325b5b9352675fea727 done
+#6 exporting config sha256:0f4fbc02ba628cfc1bc306736d3c2b64d58235973ce072fc2e3358e4afee97c2 done
+#6 exporting attestation manifest sha256:52720ffea43b9da27c88ee540eec0a0bb088b47231bf72b58dd537e2b5d4f3e9 0.0s done
+#6 exporting manifest list sha256:ddf51222436d5b09ea1adaa59056c68af97ad3acdfdf65ccede2790dd7b1a4a2 0.0s done
+#6 naming to docker.io/library/shopping-386__5b5td9b__env-main:latest done
+#6 unpacking to docker.io/library/shopping-386__5b5td9b__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-386__5b5td9b__env-main Built 
+ Network shopping-386__5b5td9b__env_default Creating 
+ Volume shopping-386__5b5td9b__env_handoff Creating 
+ Network shopping-386__5b5td9b__env_default failed to create network shopping-386__5b5td9b__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-386__5b5td9b__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts

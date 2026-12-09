@@ -1,0 +1,1 @@
+{"task_id": 386, "status": "scored", "valid": true, "score": 1.0, "answer": "65 |OR| 3", "final_url": null, "error": null, "invalid_reasons": []}

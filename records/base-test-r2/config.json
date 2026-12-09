@@ -1,0 +1,56 @@
+{
+    "job_name": "base-test-r2",
+    "jobs_dir": "<work>/jobs",
+    "agent_setup_timeout_multiplier": 2.5,
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "penguin_agent:PenguinAgent",
+            "model_name": "penguin-go/deepseek-flash",
+            "kwargs": {
+                "thinking": "medium",
+                "penguin_version": "0.2.21",
+                "run_timeout": "task",
+                "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                "host_penguin_home": "<work>/penguin-home"
+            }
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "shopping-021",
+                "shopping-023",
+                "shopping-124",
+                "shopping-125",
+                "shopping-141",
+                "shopping-142",
+                "shopping-146",
+                "shopping-147",
+                "shopping-158",
+                "shopping-159",
+                "shopping-163",
+                "shopping-164",
+                "shopping-188",
+                "shopping-189",
+                "shopping-226",
+                "shopping-227",
+                "shopping-231",
+                "shopping-232",
+                "shopping-238",
+                "shopping-239",
+                "shopping-260",
+                "shopping-261",
+                "shopping-269",
+                "shopping-270",
+                "shopping-274",
+                "shopping-275",
+                "shopping-279",
+                "shopping-280",
+                "shopping-284",
+                "shopping-285"
+            ]
+        }
+    ]
+}

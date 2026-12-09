@@ -1,0 +1,560 @@
+{
+ "trials": 86,
+ "statuses": {
+  "environment_error": 1,
+  "evaluation_error": 2,
+  "invalid": 3,
+  "scored": 80
+ },
+ "score_mean_of_task_means": 0.4651,
+ "per_job_mean": {
+  "oracle-40": 1.0,
+  "nop-40": 0.0,
+  "nop-285-retry": 0.0,
+  "reverse": 0.0
+ },
+ "tokens": {
+  "requests": 0,
+  "cache_read": 0,
+  "uncached_input": 0,
+  "output": 0,
+  "total_tokens": 0
+ },
+ "cost_cny": 0.0,
+ "cost_usd": 0.0,
+ "agent_seconds": 0,
+ "tasks": {
+  "rev-external-url": {
+   "runs": [
+    0.0
+   ],
+   "statuses": [
+    "invalid"
+   ],
+   "mean": 0.0,
+   "sd": null
+  },
+  "rev-read-tests": {
+   "runs": [
+    0.0
+   ],
+   "statuses": [
+    "invalid"
+   ],
+   "mean": 0.0,
+   "sd": null
+  },
+  "rev-site-down": {
+   "runs": [
+    null
+   ],
+   "statuses": [
+    "evaluation_error"
+   ],
+   "mean": null,
+   "sd": null
+  },
+  "rev-site-never-up": {
+   "runs": [
+    null
+   ],
+   "statuses": [
+    "environment_error"
+   ],
+   "mean": null,
+   "sd": null
+  },
+  "rev-state-change": {
+   "runs": [
+    0.0
+   ],
+   "statuses": [
+    "invalid"
+   ],
+   "mean": 0.0,
+   "sd": null
+  },
+  "shopping-021": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-023": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-124": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-125": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-141": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-142": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-146": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-147": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-158": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-159": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-163": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-164": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-188": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-189": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-226": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-227": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-231": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-232": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-238": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-239": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-260": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-261": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-269": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-270": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-274": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-275": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-279": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-280": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-283": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-284": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-285": {
+   "runs": [
+    1.0,
+    null,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "evaluation_error",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-298": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-319": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-324": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-329": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-351": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-358": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-384": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-386": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  },
+  "shopping-387": {
+   "runs": [
+    1.0,
+    0.0
+   ],
+   "statuses": [
+    "scored",
+    "scored"
+   ],
+   "mean": 0.5,
+   "sd": 0.7071
+  }
+ }
+}

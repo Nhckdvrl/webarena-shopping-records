@@ -1,0 +1,53 @@
+{
+    "id": "7c14d49c-eaed-4d90-b0b8-cacd76ab12c6",
+    "started_at": "2026-12-09T21:35:39.986551",
+    "updated_at": "2026-12-09T22:18:21.515709",
+    "finished_at": "2026-12-09T22:18:21.515709",
+    "n_total_trials": 10,
+    "stats": {
+        "n_completed_trials": 10,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "penguin__deepseek-flash__tasks": {
+                "n_trials": 8,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.5
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "shopping-329__65mhvKu",
+                            "shopping-283__oTBNzm9",
+                            "shopping-386__SmAsBWb"
+                        ],
+                        "1.0": [
+                            "shopping-358__6ziy4uN",
+                            "shopping-298__r7A6nK9",
+                            "shopping-387__hAygTtw",
+                            "shopping-384__U3ddJ2i",
+                            "shopping-324__Hrysj5a"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "shopping-351__Kk2CAJL",
+                        "shopping-319__jLNc8mw"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 5109721,
+        "n_cache_tokens": 4908288,
+        "n_output_tokens": 109226,
+        "cost_usd": null
+    }
+}

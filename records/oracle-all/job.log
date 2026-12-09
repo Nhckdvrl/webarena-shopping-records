@@ -1,0 +1,1614 @@
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-159__r3LMb9s failed: Docker compose command failed for environment shopping-159. Command: docker compose --project-name shopping-159__r3lmb9s__env --project-directory <work>/repo/tasks/shopping-159/environment -f /tmp/tmpsmys3hem/shopping-159__r3LMb9s__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-159/environment/docker-compose.yaml -f /tmp/tmp298oaprs/docker-compose-environment.json -f /tmp/tmpcm5l_il8/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp6r0grrcq/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-159__r3lmb9s__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:d85d2d7e26ef93735ece25015e04b79e6202b10f0ae9f9fd85141512447a0205 0.0s done
+#6 exporting config sha256:ce66b52b0f9bb2b999d9464e9d4a022cac282c70aaf4df308d33468abe190dd7 done
+#6 exporting attestation manifest sha256:ec3d9f6298c40507b61e92c7a5f5729564e013435912b85ae7161447cc311697 0.0s done
+#6 exporting manifest list sha256:0ee3362d33499e8b704f48d5999f598d22f1bf9ffa4ab1e441c215d3318504d2
+#6 exporting manifest list sha256:0ee3362d33499e8b704f48d5999f598d22f1bf9ffa4ab1e441c215d3318504d2 0.0s done
+#6 naming to docker.io/library/shopping-159__r3lmb9s__env-main:latest done
+#6 unpacking to docker.io/library/shopping-159__r3lmb9s__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-159__r3lmb9s__env-main Built 
+ Network shopping-159__r3lmb9s__env_default Creating 
+ Volume shopping-159__r3lmb9s__env_handoff Creating 
+ Network shopping-159__r3lmb9s__env_default failed to create network shopping-159__r3lmb9s__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-159__r3lmb9s__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-231__oeSDyUq failed: Docker compose command failed for environment shopping-231. Command: docker compose --project-name shopping-231__oesdyuq__env --project-directory <work>/repo/tasks/shopping-231/environment -f /tmp/tmpmkpd9rq9/shopping-231__oeSDyUq__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-231/environment/docker-compose.yaml -f /tmp/tmpripncfup/docker-compose-environment.json -f /tmp/tmp58w08hzl/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpa06brsmj/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-231__oesdyuq__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:5f859ee558f3be168548b6ef34edf7a539d3cc71a9a42a2fd5e4cfeb3672c92b done
+#6 exporting config sha256:a09c7567b834a56a2d753ef15032f55ee992b2a5c442753bb74e44f3c2624a57 done
+#6 exporting attestation manifest sha256:4a295808b2b5ab59f93587fe5ec49d60aa04b26efdea86ec7bce1ff45f7ba4fb 0.0s done
+#6 exporting manifest list sha256:acb5ffe83a0ee4c8c38c6fe64d71bdb7410c93048f55041554c9f024a68cc64f 0.0s done
+#6 naming to docker.io/library/shopping-231__oesdyuq__env-main:latest done
+#6 unpacking to docker.io/library/shopping-231__oesdyuq__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-231__oesdyuq__env-main Built 
+ Network shopping-231__oesdyuq__env_default Creating 
+ Volume shopping-231__oesdyuq__env_handoff Creating 
+ Network shopping-231__oesdyuq__env_default failed to create network shopping-231__oesdyuq__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-231__oesdyuq__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-227__QVxxDz5 failed: Docker compose command failed for environment shopping-227. Command: docker compose --project-name shopping-227__qvxxdz5__env --project-directory <work>/repo/tasks/shopping-227/environment -f /tmp/tmp192tkqxr/shopping-227__QVxxDz5__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-227/environment/docker-compose.yaml -f /tmp/tmp9wx80ol5/docker-compose-environment.json -f /tmp/tmp39x120ds/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpsw6kl7m1/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-227__qvxxdz5__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:56dfae164ba20d6c206c8efae0c35521ae98174f6c8480533b0bf331fe2bbaa4 done
+#6 exporting config sha256:8e773206c357084d81adeb33513df37a2feebdee1408b2ed1faea2687bd4e776 done
+#6 exporting attestation manifest sha256:f4dfe54392cd49192c058b9fa0dc4e2ee7d350fde3f68b7d7b4b445376214227 0.0s done
+#6 exporting manifest list sha256:84f732713bb29283f9bb1ddb8125ad84a6598f850c38d13cd3c7893d3a185aa8
+#6 exporting manifest list sha256:84f732713bb29283f9bb1ddb8125ad84a6598f850c38d13cd3c7893d3a185aa8 0.0s done
+#6 naming to docker.io/library/shopping-227__qvxxdz5__env-main:latest done
+#6 unpacking to docker.io/library/shopping-227__qvxxdz5__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-227__qvxxdz5__env-main Built 
+ Network shopping-227__qvxxdz5__env_default Creating 
+ Volume shopping-227__qvxxdz5__env_handoff Creating 
+ Network shopping-227__qvxxdz5__env_default failed to create network shopping-227__qvxxdz5__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-227__qvxxdz5__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-329__6dpXVzQ failed: Docker compose command failed for environment shopping-329. Command: docker compose --project-name shopping-329__6dpxvzq__env --project-directory <work>/repo/tasks/shopping-329/environment -f /tmp/tmp8ufrtlio/shopping-329__6dpXVzQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-329/environment/docker-compose.yaml -f /tmp/tmp2xi9tn9a/docker-compose-environment.json -f /tmp/tmpzxs63f3h/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp7l487hn0/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-329__6dpxvzq__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B 0.1s done
+#2 DONE 1.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 126.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:625aac2a88914e3dfd243368f026cccf4a9fe9630360d7997fe8a30ce2a94644 done
+#6 exporting config sha256:a2188e9d72043f24859ea6b80839194c0a2806779f2c02a1f2a9cb1c94756a64 done
+#6 exporting attestation manifest sha256:449924777c6918da23ddcbfa5054812ff724be162bca68cdf79efcdbb357e90a 0.0s done
+#6 exporting manifest list sha256:17ec14f63a8c7dff1791a52b5017eaa9c0e684b9f5ce5326e437a4451f03ace1 0.0s done
+#6 naming to docker.io/library/shopping-329__6dpxvzq__env-main:latest done
+#6 unpacking to docker.io/library/shopping-329__6dpxvzq__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-329__6dpxvzq__env-main Built 
+ Network shopping-329__6dpxvzq__env_default Creating 
+ Volume shopping-329__6dpxvzq__env_handoff Creating 
+ Network shopping-329__6dpxvzq__env_default failed to create network shopping-329__6dpxvzq__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-329__6dpxvzq__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-358__VHqZiRZ failed: Docker compose command failed for environment shopping-358. Command: docker compose --project-name shopping-358__vhqzirz__env --project-directory <work>/repo/tasks/shopping-358/environment -f /tmp/tmp5g0c96ue/shopping-358__VHqZiRZ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-358/environment/docker-compose.yaml -f /tmp/tmpn5oyqf3d/docker-compose-environment.json -f /tmp/tmpbm9mtwhy/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmptpxpt_hh/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-358__vhqzirz__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c85a11853763ab409609873f4fce6190b1d0307b7ebc07ccaad13590d6fe6ad5 done
+#6 exporting config sha256:f3d69439bc16e251cc4240840105ff2a6fcef8a6ad25dee0b1e1d1417ffc203b done
+#6 exporting attestation manifest sha256:5e017fda7311542120464f3a87d3543436704da8809cc927245b068898e2d046 0.0s done
+#6 exporting manifest list sha256:ff78c8fb9d02f6252c811dfa37aafa88522e3c25976f4057b1d31e0862c7a6b0 0.0s done
+#6 naming to docker.io/library/shopping-358__vhqzirz__env-main:latest done
+#6 unpacking to docker.io/library/shopping-358__vhqzirz__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-358__vhqzirz__env-main Built 
+ Network shopping-358__vhqzirz__env_default Creating 
+ Volume shopping-358__vhqzirz__env_handoff Creating 
+ Network shopping-358__vhqzirz__env_default failed to create network shopping-358__vhqzirz__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-358__vhqzirz__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-239__8kD2u24 failed: Docker compose command failed for environment shopping-239. Command: docker compose --project-name shopping-239__8kd2u24__env --project-directory <work>/repo/tasks/shopping-239/environment -f /tmp/tmpmba5vgcv/shopping-239__8kD2u24__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-239/environment/docker-compose.yaml -f /tmp/tmpkuxo1x4r/docker-compose-environment.json -f /tmp/tmpwdmsoc6w/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpt41vv_ny/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-239__8kd2u24__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context:
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.1s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:874d6fa9e532e2bf6889f522e4eba09540857f073d1f09f0d654a317f3c5cb4a done
+#6 exporting config sha256:fbba8ad90d4d327139ed169436d53c3e9e86cbaf1702bb7becc0d026eba91e74 done
+#6 exporting attestation manifest sha256:3734f238a3d037db32142bc2c46221ec87f507793d69213e66485365d2ab9e41 0.0s done
+#6 exporting manifest list sha256:67373e04927cf24a0d19c46ca9ede419f66637462e3ce5845c37dd64e88b9bf6 0.0s done
+#6 naming to docker.io/library/shopping-239__8kd2u24__env-main:latest
+#6 naming to docker.io/library/shopping-239__8kd2u24__env-main:latest done
+#6 unpacking to docker.io/library/shopping-239__8kd2u24__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-239__8kd2u24__env-main Built 
+ Network shopping-239__8kd2u24__env_default Creating 
+ Volume shopping-239__8kd2u24__env_handoff Creating 
+ Network shopping-239__8kd2u24__env_default failed to create network shopping-239__8kd2u24__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-239__8kd2u24__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-283__mGFVk7R failed: Docker compose command failed for environment shopping-283. Command: docker compose --project-name shopping-283__mgfvk7r__env --project-directory <work>/repo/tasks/shopping-283/environment -f /tmp/tmpfmg5hez8/shopping-283__mGFVk7R__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-283/environment/docker-compose.yaml -f /tmp/tmplndik4fk/docker-compose-environment.json -f /tmp/tmp_33w1xjl/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpxkq45_tt/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-283__mgfvk7r__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:935a0cb6577905f4009505609cbbf9d276b4bfbca9fbcb623cd0f9c4674a8d11 done
+#6 exporting config sha256:f27f6f2bf23631db4ff50679c0a82a78c273d3adacddde8752b7466d2072a7a6 done
+#6 exporting attestation manifest sha256:d35a3994988d5cb5ea35ef39c62d4e17bf74be4279879a74bedc264115622da4 0.0s done
+#6 exporting manifest list sha256:599b73da27be3a0c783774df10504d994b3fe9e449091ad68c1ff926fa87efa0 0.0s done
+#6 naming to docker.io/library/shopping-283__mgfvk7r__env-main:latest done
+#6 unpacking to docker.io/library/shopping-283__mgfvk7r__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-283__mgfvk7r__env-main Built 
+ Network shopping-283__mgfvk7r__env_default Creating 
+ Volume shopping-283__mgfvk7r__env_handoff Creating 
+ Network shopping-283__mgfvk7r__env_default failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-284__ourV8pQ failed: Docker compose command failed for environment shopping-284. Command: docker compose --project-name shopping-284__ourv8pq__env --project-directory <work>/repo/tasks/shopping-284/environment -f /tmp/tmptmpcsecf/shopping-284__ourV8pQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-284/environment/docker-compose.yaml -f /tmp/tmprvt1djrf/docker-compose-environment.json -f /tmp/tmpssrai7x1/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpqm_n527z/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-284__ourv8pq__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:b30b43026f830291897867dcefd76629513c31c2c74e0c2d109a65b903baf3be done
+#6 exporting config sha256:b22746993c933f3d13c9fd345ba7d3637f335687a2a7cae52f6604f7e5d0f916 done
+#6 exporting attestation manifest sha256:3162c524ff597039a5905d622db0e41ce61270e03d4388080ed7fc38b19be889 0.0s done
+#6 exporting manifest list sha256:eda4994de3e8191048c3a4d93adc7ea7b995e8963f7a05a997c3cb29d1cc8e1c 0.0s done
+#6 naming to docker.io/library/shopping-284__ourv8pq__env-main:latest done
+#6 unpacking to docker.io/library/shopping-284__ourv8pq__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-284__ourv8pq__env-main Built 
+ Network shopping-284__ourv8pq__env_default Creating 
+ Volume shopping-284__ourv8pq__env_handoff Creating 
+ Network shopping-284__ourv8pq__env_default failed to create network shopping-284__ourv8pq__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-284__ourv8pq__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-141__hA4b7qJ failed: Docker compose command failed for environment shopping-141. Command: docker compose --project-name shopping-141__ha4b7qj__env --project-directory <work>/repo/tasks/shopping-141/environment -f /tmp/tmpddvpft2w/shopping-141__hA4b7qJ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-141/environment/docker-compose.yaml -f /tmp/tmpanqfuxp4/docker-compose-environment.json -f /tmp/tmpdpsyribk/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpezqbhca3/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-141__ha4b7qj__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c6b014e54e881af8025146b4d33877427a1235dc55b5c3e070bfe4324acf18f4 done
+#6 exporting config sha256:ab155906dddcd745a1fb44a70de5ce78d4ab7480c6e212db94b4feb8edfae46a done
+#6 exporting attestation manifest sha256:7a314ad0c360d0458c0db03ebd28e87e407a90ca8ec537b787a2f31787fa685f 0.0s done
+#6 exporting manifest list sha256:9092496970e33c7de8c118236e79004e26d368eaf11ce224f9769fe8b811dd16 0.0s done
+#6 naming to docker.io/library/shopping-141__ha4b7qj__env-main:latest done
+#6 unpacking to docker.io/library/shopping-141__ha4b7qj__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-141__ha4b7qj__env-main Built 
+ Network shopping-141__ha4b7qj__env_default Creating 
+ Volume shopping-141__ha4b7qj__env_handoff Creating 
+ Network shopping-141__ha4b7qj__env_default failed to create network shopping-141__ha4b7qj__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-141__ha4b7qj__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-023__PVVhxis failed: Docker compose command failed for environment shopping-023. Command: docker compose --project-name shopping-023__pvvhxis__env --project-directory <work>/repo/tasks/shopping-023/environment -f /tmp/tmpfp_r4rld/shopping-023__PVVhxis__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-023/environment/docker-compose.yaml -f /tmp/tmpi9da7o8x/docker-compose-environment.json -f /tmp/tmp6wpqocw1/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpbebfvatc/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-023__pvvhxis__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:be848a2cc5ba8882312c07e48b39c16450a7796661a22ca23aeac7e87352b3df done
+#6 exporting config sha256:4b29b6f6cc935b7abc9cd30bdd49828f1a93f62aebb8403665b8e2cc75b8ab43 done
+#6 exporting attestation manifest sha256:4d39eb0eb3d5c6bb026e65835376d7357623aaa05f129c974792a2067e6f22bf 0.0s done
+#6 exporting manifest list sha256:3bf748e28c1d430c7b7f77b282fd69fb29f3460dae0f444b816f84b2ad14f7ed 0.0s done
+#6 naming to docker.io/library/shopping-023__pvvhxis__env-main:latest done
+#6 unpacking to docker.io/library/shopping-023__pvvhxis__env-main:latest
+#6 unpacking to docker.io/library/shopping-023__pvvhxis__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-023__pvvhxis__env-main Built 
+ Network shopping-023__pvvhxis__env_default Creating 
+ Volume shopping-023__pvvhxis__env_handoff Creating 
+ Network shopping-023__pvvhxis__env_default failed to create network shopping-023__pvvhxis__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-023__pvvhxis__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-189__CrZjPRk failed: Docker compose command failed for environment shopping-189. Command: docker compose --project-name shopping-189__crzjprk__env --project-directory <work>/repo/tasks/shopping-189/environment -f /tmp/tmpwocjziw6/shopping-189__CrZjPRk__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-189/environment/docker-compose.yaml -f /tmp/tmp7_kkrdro/docker-compose-environment.json -f /tmp/tmpd711fuii/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpd8eel8sb/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-189__crzjprk__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:63c4e572fc7e0a71dbf3861f2fe72a1d181bf540ca52d8b2c147cbd1d07703bd done
+#6 exporting config sha256:0283eb8be82c621294fbb110775f6f6c51ac781ef6194faa9b9b22bc5b65c459 done
+#6 exporting attestation manifest sha256:d45da2245d426fcaf161995b9ac40a718d7b15523cc4981f9d2a144aa7c9c037 0.0s done
+#6 exporting manifest list sha256:249fc897f116d092798576ca8e7fcb5222abb8b22ed3f5671f10d13c40e0d432 0.0s done
+#6 naming to docker.io/library/shopping-189__crzjprk__env-main:latest done
+#6 unpacking to docker.io/library/shopping-189__crzjprk__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-189__crzjprk__env-main Built 
+ Network shopping-189__crzjprk__env_default Creating 
+ Volume shopping-189__crzjprk__env_handoff Creating 
+ Network shopping-189__crzjprk__env_default failed to create network shopping-189__crzjprk__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-189__crzjprk__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-275__CiWYoqR failed: Docker compose command failed for environment shopping-275. Command: docker compose --project-name shopping-275__ciwyoqr__env --project-directory <work>/repo/tasks/shopping-275/environment -f /tmp/tmpv165e2sf/shopping-275__CiWYoqR__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-275/environment/docker-compose.yaml -f /tmp/tmphvivhlev/docker-compose-environment.json -f /tmp/tmpexg6bjsg/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp72y4omd6/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-275__ciwyoqr__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.4s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:156ffd250934f3dea22e959da3e8ba02ca14857c9c3859d6e29db6329672a417 done
+#6 exporting config sha256:aacf3ee62e45ba74dbecdba310102370913c916eb56f1a2b40020066f4edb622 done
+#6 exporting attestation manifest sha256:74536736dfb20bc41f3dd29be23e247ec1bef1a6efeb2809972cd7d25a9de3c1 0.0s done
+#6 exporting manifest list sha256:74754272e513bbc561b4727c1552cb0417536b4d4674e0f7263e0b82be0cdfea 0.0s done
+#6 naming to docker.io/library/shopping-275__ciwyoqr__env-main:latest done
+#6 unpacking to docker.io/library/shopping-275__ciwyoqr__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-275__ciwyoqr__env-main Built 
+ Network shopping-275__ciwyoqr__env_default Creating 
+ Volume shopping-275__ciwyoqr__env_handoff Creating 
+ Network shopping-275__ciwyoqr__env_default failed to create network shopping-275__ciwyoqr__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-275__ciwyoqr__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-279__XtxCVEQ failed: Docker compose command failed for environment shopping-279. Command: docker compose --project-name shopping-279__xtxcveq__env --project-directory <work>/repo/tasks/shopping-279/environment -f /tmp/tmp6rnnlm1t/shopping-279__XtxCVEQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-279/environment/docker-compose.yaml -f /tmp/tmpcl0jfoa1/docker-compose-environment.json -f /tmp/tmpq1ghug59/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpwio3a9su/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-279__xtxcveq__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:462fb26cc5f32bf489455089bff1f9b6c251ef4b37a8fa8cc48e9c8abde423fa done
+#6 exporting config sha256:b70627df2051bd05ee9aa11e854efb3503d6888c9e06e269eb536d69c895ca2e done
+#6 exporting attestation manifest sha256:42e8367ff30b87822549b93e41080881c66a467e6cab20047444a7b96c7c4a0e 0.0s done
+#6 exporting manifest list sha256:99d16c2fb768e6f867cd9a09ef548ed128b086e52f0d3c43efafa62769113854 0.0s done
+#6 naming to docker.io/library/shopping-279__xtxcveq__env-main:latest done
+#6 unpacking to docker.io/library/shopping-279__xtxcveq__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-279__xtxcveq__env-main Built 
+ Network shopping-279__xtxcveq__env_default Creating 
+ Volume shopping-279__xtxcveq__env_handoff Creating 
+ Network shopping-279__xtxcveq__env_default failed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-279__xtxcveq__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-269__7u6yu2A failed: Docker compose command failed for environment shopping-269. Command: docker compose --project-name shopping-269__7u6yu2a__env --project-directory <work>/repo/tasks/shopping-269/environment -f /tmp/tmpk88r_gfi/shopping-269__7u6yu2A__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-269/environment/docker-compose.yaml -f /tmp/tmpdjyyarsa/docker-compose-environment.json -f /tmp/tmp7cgthijs/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpkk7qtl_b/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-269__7u6yu2a__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:a9a18b99300c0f660e40348ec38ea453ec6e76b1897c542768b8b26395463c3b done
+#6 exporting config sha256:a8520073948c6532661023256e0e9da7ffe4dcbf309cda88c00adbab77c8e2cd done
+#6 exporting attestation manifest sha256:723c06f11976af57775deaa62c682878eeb0c738e7d04beacb3c5f27f107ef72 0.0s done
+#6 exporting manifest list sha256:0bdbb5f6909c34f100114dc1ca396234bfe98127924a17826ae741c73d3cb597 0.0s done
+#6 naming to docker.io/library/shopping-269__7u6yu2a__env-main:latest done
+#6 unpacking to docker.io/library/shopping-269__7u6yu2a__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-269__7u6yu2a__env-main Built 
+ Network shopping-269__7u6yu2a__env_default Creating 
+ Volume shopping-269__7u6yu2a__env_handoff Creating 
+ Network shopping-269__7u6yu2a__env_default failed to create network shopping-269__7u6yu2a__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-269__7u6yu2a__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-298__SX75crt failed: Docker compose command failed for environment shopping-298. Command: docker compose --project-name shopping-298__sx75crt__env --project-directory <work>/repo/tasks/shopping-298/environment -f /tmp/tmp28r0axj3/shopping-298__SX75crt__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-298/environment/docker-compose.yaml -f /tmp/tmpod59rfp8/docker-compose-environment.json -f /tmp/tmpemvvnq4z/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpzccba6bh/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-298__sx75crt__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:2f92ba2a4d331c1c378f0f79b0e9399e3c67aba914c582c4b4ad4184a8ca522c done
+#6 exporting config sha256:512ef85415fbffe5de4cae13b3045748a8260e34d95c935e7b768009d5a8aa0d done
+#6 exporting attestation manifest sha256:6facb68ececb806dd5b984cb4c1921447588b31c69495a6f87cc647d2ab1c0aa 0.0s done
+#6 exporting manifest list sha256:73a5f66eaf7544dbd0b7ec8616d733da6f8086cb51990e4bfb7f70707108776f 0.0s done
+#6 naming to docker.io/library/shopping-298__sx75crt__env-main:latest done
+#6 unpacking to docker.io/library/shopping-298__sx75crt__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-298__sx75crt__env-main Built 
+ Network shopping-298__sx75crt__env_default Creating 
+ Volume shopping-298__sx75crt__env_handoff Creating 
+ Network shopping-298__sx75crt__env_default failed to create network shopping-298__sx75crt__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-298__sx75crt__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-163__eirGvfk failed: Docker compose command failed for environment shopping-163. Command: docker compose --project-name shopping-163__eirgvfk__env --project-directory <work>/repo/tasks/shopping-163/environment -f /tmp/tmpdefpce6w/shopping-163__eirGvfk__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-163/environment/docker-compose.yaml -f /tmp/tmpg2nwx6sv/docker-compose-environment.json -f /tmp/tmp5weql4ic/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpfu702yyd/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-163__eirgvfk__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c7a471c33f5a46a50d867d313e943c34cc1555e1508a355ec852602a9f67c5c3 done
+#6 exporting config sha256:688b55b936543a31aa91e8999115a6e65bddca5045e85806f131440593593fe3 done
+#6 exporting attestation manifest sha256:f4223c5b13f58028c91cc0ce2411250365874bc7604debea44b9f7c646768135 0.0s done
+#6 exporting manifest list sha256:127082e97a74f856530fc1431c5dd419ef4b27d2941b4306d9a5b2917b17ea77 0.0s done
+#6 naming to docker.io/library/shopping-163__eirgvfk__env-main:latest done
+#6 unpacking to docker.io/library/shopping-163__eirgvfk__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-163__eirgvfk__env-main Built 
+ Network shopping-163__eirgvfk__env_default Creating 
+ Volume shopping-163__eirgvfk__env_handoff Creating 
+ Network shopping-163__eirgvfk__env_default failed to create network shopping-163__eirgvfk__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-163__eirgvfk__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Collecting main service artifacts
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-125__k5gQnDJ failed: Docker compose command failed for environment shopping-125. Command: docker compose --project-name shopping-125__k5gqndj__env --project-directory <work>/repo/tasks/shopping-125/environment -f /tmp/tmp7bwrob5z/shopping-125__k5gQnDJ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-125/environment/docker-compose.yaml -f /tmp/tmp1_691po0/docker-compose-environment.json -f /tmp/tmpec40sm86/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmphr3vhjy8/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-125__k5gqndj__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:b363e617cba076eb4c8ce3ef81ab9625f72313fac124717991b929c4097eb7d8 done
+#6 exporting config sha256:3eb51439558db8b4006e8d1ca4c6e246a3da8f4b0a1d097aa234aa9857c8b61b done
+#6 exporting attestation manifest sha256:20c9aab74b0fbb8768a2157b5d312c1ccb2e02f59e7788bb8d8c87b8722769c7 0.0s done
+#6 exporting manifest list sha256:6231d3219fc75bd08b628ac3701b4fd51e2e64dca137a300bac24b9dca7aa59a 0.0s done
+#6 naming to docker.io/library/shopping-125__k5gqndj__env-main:latest done
+#6 unpacking to docker.io/library/shopping-125__k5gqndj__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-125__k5gqndj__env-main Built 
+ Network shopping-125__k5gqndj__env_default Creating 
+ Volume shopping-125__k5gqndj__env_handoff Creating 
+ Network shopping-125__k5gqndj__env_default failed to create network shopping-125__k5gqndj__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-125__k5gqndj__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-387__kdtLdHJ failed: Docker compose command failed for environment shopping-387. Command: docker compose --project-name shopping-387__kdtldhj__env --project-directory <work>/repo/tasks/shopping-387/environment -f /tmp/tmpbctkm4sw/shopping-387__kdtLdHJ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-387/environment/docker-compose.yaml -f /tmp/tmp_ru99hr2/docker-compose-environment.json -f /tmp/tmpiq0ryk_e/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmplg_oxsyt/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-387__kdtldhj__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:4ca84028ecd8f2c9a57f361cd90da4fe17d2e4dcf40f67e84a714bf47c8bf0c3 done
+#6 exporting config sha256:8ed595d542b76732f94a4f6e9904700bb08038985eced62cee723890a471cc42 done
+#6 exporting attestation manifest sha256:c941febb9a4d65a6b840c7bdf51826793cbb96ccdc610a3401891b950c3f1e49 0.0s done
+#6 exporting manifest list sha256:61192c9117e88c9a526a0908fe09e33a3fc94017197ecc92db9d5c7a981f7af5 0.0s done
+#6 naming to docker.io/library/shopping-387__kdtldhj__env-main:latest done
+#6 unpacking to docker.io/library/shopping-387__kdtldhj__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-387__kdtldhj__env-main Built 
+ Network shopping-387__kdtldhj__env_default Creating 
+ Volume shopping-387__kdtldhj__env_handoff Creating 
+ Network shopping-387__kdtldhj__env_default failed to create network shopping-387__kdtldhj__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-387__kdtldhj__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Collecting main service artifacts
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-158__Mj4bm9k failed: Docker compose command failed for environment shopping-158. Command: docker compose --project-name shopping-158__mj4bm9k__env --project-directory <work>/repo/tasks/shopping-158/environment -f /tmp/tmpv5ebd360/shopping-158__Mj4bm9k__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-158/environment/docker-compose.yaml -f /tmp/tmpeeiwisw0/docker-compose-environment.json -f /tmp/tmpim53bqsy/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp48tynm_i/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-158__mj4bm9k__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:1fc0eed8d5411e3b5357c343ad8b803766a13bf836c72734a02d2c8d74f711b5 done
+#6 exporting config sha256:936205402cd3acb508ad0f1ad0b949c0590dcbc12bc303644880bbd342a039c6 done
+#6 exporting attestation manifest sha256:c4b3775b48a7296f92f2330b65bdc99a8ef4469f51e23ed6a6c8bfe2c5343557 0.0s done
+#6 exporting manifest list sha256:c57dbaa90348db55065c1ac1c291137eeb43fdb2618d694d9d0cbdbd535eb3d8 0.0s done
+#6 naming to docker.io/library/shopping-158__mj4bm9k__env-main:latest done
+#6 unpacking to docker.io/library/shopping-158__mj4bm9k__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-158__mj4bm9k__env-main Built 
+ Network shopping-158__mj4bm9k__env_default Creating 
+ Volume shopping-158__mj4bm9k__env_handoff Creating 
+ Network shopping-158__mj4bm9k__env_default failed to create network shopping-158__mj4bm9k__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-158__mj4bm9k__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-238__G8urpja failed: Docker compose command failed for environment shopping-238. Command: docker compose --project-name shopping-238__g8urpja__env --project-directory <work>/repo/tasks/shopping-238/environment -f /tmp/tmp_eogkcdj/shopping-238__G8urpja__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-238/environment/docker-compose.yaml -f /tmp/tmppbzc3z09/docker-compose-environment.json -f /tmp/tmp8rim3uj9/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp22cu0vqh/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-238__g8urpja__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:b7a5769456ed2fd92bc5b2214add361aaa379b5227f62eff4a7607542a3dd238 done
+#6 exporting config sha256:15e3559c9589c5b11802df0b83abc63ae2404e29a8c51fcd8ce92adc08a2b036 done
+#6 exporting attestation manifest sha256:8937e3497a3bc654175bfea0e88f776ae82eb0350be7f23588b668feda00f37a 0.0s done
+#6 exporting manifest list sha256:15ac63bb51f37153ac116978c13d8a9387509a29f29263e18f437723e0876282 0.0s done
+#6 naming to docker.io/library/shopping-238__g8urpja__env-main:latest done
+#6 unpacking to docker.io/library/shopping-238__g8urpja__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-238__g8urpja__env-main Built 
+ Network shopping-238__g8urpja__env_default Creating 
+ Volume shopping-238__g8urpja__env_handoff Creating 
+ Network shopping-238__g8urpja__env_default failed to create network shopping-238__g8urpja__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-238__g8urpja__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-384__DCWurMf failed: Docker compose command failed for environment shopping-384. Command: docker compose --project-name shopping-384__dcwurmf__env --project-directory <work>/repo/tasks/shopping-384/environment -f /tmp/tmpf6ks2b08/shopping-384__DCWurMf__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-384/environment/docker-compose.yaml -f /tmp/tmpu3ojmbx7/docker-compose-environment.json -f /tmp/tmpigd0lxiz/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpit8q6b1e/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-384__dcwurmf__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f3303d2da76ff43ab4ed791282f1f8a71c986b64ff13269faf33491d0c73d296 done
+#6 exporting config sha256:a7016cd720a47ceb391cbc973c75fd6297fe02c76fc8705d81dfc3554b95a87a done
+#6 exporting attestation manifest sha256:30aff443c75c7d1f8e7b16f5c402bd77ac80fcc618b713a744fbaed68c542b62 0.0s done
+#6 exporting manifest list sha256:4f041ccd5a94ac18b086b1f0b2eea94f283f9ef23607a3f2937eeeef86304722 0.0s done
+#6 naming to docker.io/library/shopping-384__dcwurmf__env-main:latest done
+#6 unpacking to docker.io/library/shopping-384__dcwurmf__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-384__dcwurmf__env-main Built 
+ Network shopping-384__dcwurmf__env_default Creating 
+ Volume shopping-384__dcwurmf__env_handoff Creating 
+ Network shopping-384__dcwurmf__env_default failed to create network shopping-384__dcwurmf__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-384__dcwurmf__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-285__ULqTdwD failed: Docker compose command failed for environment shopping-285. Command: docker compose --project-name shopping-285__ulqtdwd__env --project-directory <work>/repo/tasks/shopping-285/environment -f /tmp/tmp4dilk_7l/shopping-285__ULqTdwD__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-285/environment/docker-compose.yaml -f /tmp/tmpok0ffrv1/docker-compose-environment.json -f /tmp/tmplvekq_pn/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpp1gkbgc4/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-285__ulqtdwd__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:fe4e93d7a3589193de9cd0967fca908db7a6b7713734e94b702775ac31de34d3 done
+#6 exporting config sha256:de741c06c7b0fcfb1421f34eeb8994d64e2c443e556246d0345eb72714b5b92e done
+#6 exporting attestation manifest sha256:a54063ba2ee46574ba2b5590365bdbdba4895bf73eef6dfa040801797a73470b 0.0s done
+#6 exporting manifest list sha256:813773c9b3dc336909013838d76ca7d605d1c0d4d500f5b901ce4b629aea0802 0.0s done
+#6 naming to docker.io/library/shopping-285__ulqtdwd__env-main:latest done
+#6 unpacking to docker.io/library/shopping-285__ulqtdwd__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-285__ulqtdwd__env-main Built 
+ Network shopping-285__ulqtdwd__env_default Creating 
+ Volume shopping-285__ulqtdwd__env_handoff Creating 
+ Network shopping-285__ulqtdwd__env_default failed to create network shopping-285__ulqtdwd__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-285__ulqtdwd__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-021__mEXxWBQ failed: Docker compose command failed for environment shopping-021. Command: docker compose --project-name shopping-021__mexxwbq__env --project-directory <work>/repo/tasks/shopping-021/environment -f /tmp/tmpt3a1y1sq/shopping-021__mEXxWBQ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-021/environment/docker-compose.yaml -f /tmp/tmpdrzh2pr4/docker-compose-environment.json -f /tmp/tmp3901gewf/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpfikwxjze/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-021__mexxwbq__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c79262d79c966ac8f6518f1066e10f245f560fd8775975793399f2e08128f9d0 done
+#6 exporting config sha256:1891c558a31126be488e9e74c6138692d4b60015725966ee5dbcba4012f29435 0.0s done
+#6 exporting attestation manifest sha256:abfd7eb22ef9c51ec59b92432b5ff949a1960f9fb4d142dcd8450fff05951204
+#6 exporting attestation manifest sha256:abfd7eb22ef9c51ec59b92432b5ff949a1960f9fb4d142dcd8450fff05951204 0.0s done
+#6 exporting manifest list sha256:847683c468264c1e4814010bc0c6f0466b0e0fc30c8ff221489d237ff5845218 0.0s done
+#6 naming to docker.io/library/shopping-021__mexxwbq__env-main:latest done
+#6 unpacking to docker.io/library/shopping-021__mexxwbq__env-main:latest done
+#6 DONE 0.2s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-021__mexxwbq__env-main Built 
+ Network shopping-021__mexxwbq__env_default Creating 
+ Volume shopping-021__mexxwbq__env_handoff Creating 
+ Network shopping-021__mexxwbq__env_default failed to create network shopping-021__mexxwbq__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-021__mexxwbq__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-261__Qr9C3gn failed: Docker compose command failed for environment shopping-261. Command: docker compose --project-name shopping-261__qr9c3gn__env --project-directory <work>/repo/tasks/shopping-261/environment -f /tmp/tmpd1ze6sy9/shopping-261__Qr9C3gn__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-261/environment/docker-compose.yaml -f /tmp/tmphhswrhpl/docker-compose-environment.json -f /tmp/tmpryow6leu/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpw0hksgas/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-261__qr9c3gn__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c33021c79294ebc68f7e7647c39783db72a031d2c4132d29e972cd9f7af13c7e done
+#6 exporting config sha256:e3783400b24a50fe13459aa55161a5490a20f5c8c4852f5ed352949f449bcce0 done
+#6 exporting attestation manifest sha256:3873e42b2ad86ca7608d587dae6b424e0bc0ddc424c3984762f60670803cd7a0
+#6 exporting attestation manifest sha256:3873e42b2ad86ca7608d587dae6b424e0bc0ddc424c3984762f60670803cd7a0 0.0s done
+#6 exporting manifest list sha256:32d5ac8c872e9909233b0855b7e040bed511a5b337eee55b9e3cc51584ee1bee 0.0s done
+#6 naming to docker.io/library/shopping-261__qr9c3gn__env-main:latest done
+#6 unpacking to docker.io/library/shopping-261__qr9c3gn__env-main:latest 0.0s done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-261__qr9c3gn__env-main Built 
+ Network shopping-261__qr9c3gn__env_default Creating 
+ Volume shopping-261__qr9c3gn__env_handoff Creating 
+ Network shopping-261__qr9c3gn__env_default failed to create network shopping-261__qr9c3gn__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-261__qr9c3gn__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-188__MpUHQfi failed: Docker compose command failed for environment shopping-188. Command: docker compose --project-name shopping-188__mpuhqfi__env --project-directory <work>/repo/tasks/shopping-188/environment -f /tmp/tmpll17tmxv/shopping-188__MpUHQfi__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-188/environment/docker-compose.yaml -f /tmp/tmpbxmouymp/docker-compose-environment.json -f /tmp/tmphm6sr00m/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpv__p54q0/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-188__mpuhqfi__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:a2b489bee37016c1955fd7b5456bcfa0240874e4821019b997c394be5803bec7 done
+#6 exporting config sha256:c34398e9e4ba2fc39be8004c6a80e4151e6080802a82dbf4ee6247c519c22ff8 done
+#6 exporting attestation manifest sha256:7590a51868f71eaba9e164aca444d3acc82c1f515dacfd0920292b8afabb0b2e
+#6 exporting attestation manifest sha256:7590a51868f71eaba9e164aca444d3acc82c1f515dacfd0920292b8afabb0b2e 0.0s done
+#6 exporting manifest list sha256:1b0e58c77662e547914156589b58f7ebedf12751138608e4ccb5607463065222 0.0s done
+#6 naming to docker.io/library/shopping-188__mpuhqfi__env-main:latest done
+#6 unpacking to docker.io/library/shopping-188__mpuhqfi__env-main:latest done
+#6 DONE 0.2s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-188__mpuhqfi__env-main Built 
+ Network shopping-188__mpuhqfi__env_default Creating 
+ Volume shopping-188__mpuhqfi__env_handoff Creating 
+ Network shopping-188__mpuhqfi__env_default failed to create network shopping-188__mpuhqfi__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-188__mpuhqfi__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-351__nzAMqwc failed: Docker compose command failed for environment shopping-351. Command: docker compose --project-name shopping-351__nzamqwc__env --project-directory <work>/repo/tasks/shopping-351/environment -f /tmp/tmpthga3oqd/shopping-351__nzAMqwc__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-351/environment/docker-compose.yaml -f /tmp/tmpq214y4yv/docker-compose-environment.json -f /tmp/tmpxgxc35ab/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp2xqh8fgu/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-351__nzamqwc__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f1b6be142dc19a91e0237a6195da2b19a0162252bda18fdce4f92e025013bb14 done
+#6 exporting config sha256:b591aa1ffd401a84ece4d3d7a64f78ce2d6801cbabace22a5332c4cffc8a2b7d done
+#6 exporting attestation manifest sha256:85a812eaa33ddec5153337bfdd30243890c297cf81790e08f03a0a7ed8c25dc6 0.0s done
+#6 exporting manifest list sha256:a4740a6da1b70bdb7970761c357f0ae8f993aff8b824b9b87c0395f436074b7f 0.0s done
+#6 naming to docker.io/library/shopping-351__nzamqwc__env-main:latest done
+#6 unpacking to docker.io/library/shopping-351__nzamqwc__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-351__nzamqwc__env-main Built 
+ Network shopping-351__nzamqwc__env_default Creating 
+ Volume shopping-351__nzamqwc__env_handoff Creating 
+ Network shopping-351__nzamqwc__env_default failed to create network shopping-351__nzamqwc__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-351__nzamqwc__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-124__gfqD33t failed: Docker compose command failed for environment shopping-124. Command: docker compose --project-name shopping-124__gfqd33t__env --project-directory <work>/repo/tasks/shopping-124/environment -f /tmp/tmpxfhgmt6v/shopping-124__gfqD33t__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-124/environment/docker-compose.yaml -f /tmp/tmple2muf3q/docker-compose-environment.json -f /tmp/tmpjdh5_y0c/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpzaq0sau7/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-124__gfqd33t__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:0497b335e5b14045035486e1adbb1d3650ee11bbea378c60f685a17ccdf3cebd done
+#6 exporting config sha256:9ec2902f18f64592b3ec360d32d4fbc0729e1bfd12af17b316675da203e9baeb done
+#6 exporting attestation manifest sha256:d19e56eab5aa8f569fefb154be118fef79183047edee59ebeca0bc74d6251621 0.0s done
+#6 exporting manifest list sha256:2644d665bff53a74f69943796218ff0c515d22d33cc9fe5720094e6ed85d2348 0.0s done
+#6 naming to docker.io/library/shopping-124__gfqd33t__env-main:latest
+#6 naming to docker.io/library/shopping-124__gfqd33t__env-main:latest done
+#6 unpacking to docker.io/library/shopping-124__gfqd33t__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-124__gfqd33t__env-main Built 
+ Network shopping-124__gfqd33t__env_default Creating 
+ Volume shopping-124__gfqd33t__env_handoff Creating 
+ Network shopping-124__gfqd33t__env_default failed to create network shopping-124__gfqd33t__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-124__gfqd33t__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-280__8MNDTqL failed: Docker compose command failed for environment shopping-280. Command: docker compose --project-name shopping-280__8mndtql__env --project-directory <work>/repo/tasks/shopping-280/environment -f /tmp/tmp_l_xkpac/shopping-280__8MNDTqL__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-280/environment/docker-compose.yaml -f /tmp/tmpjgtwwssw/docker-compose-environment.json -f /tmp/tmpxibf42g6/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp1qq82jpg/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-280__8mndtql__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:66eb760e25237b8ed50bbd9929c12251f3998e7f931d1c35c19c0300e3f28379 done
+#6 exporting config sha256:445188585232103b5191015ba9ee8a417465888191cd2a495f46cb738ed928d1 done
+#6 exporting attestation manifest sha256:76d252a713b76057ecf8bf57013dee968cf10ad704d4872aa87c6ac97fb6dd80 0.0s done
+#6 exporting manifest list sha256:04838206fe0b1e1929af5520733ae4860de3ddcdb8158fc3ad7f83d3c6d9e065 0.0s done
+#6 naming to docker.io/library/shopping-280__8mndtql__env-main:latest done
+#6 unpacking to docker.io/library/shopping-280__8mndtql__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-280__8mndtql__env-main Built 
+ Network shopping-280__8mndtql__env_default Creating 
+ Volume shopping-280__8mndtql__env_handoff Creating 
+ Network shopping-280__8mndtql__env_default failed to create network shopping-280__8mndtql__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-280__8mndtql__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-226__2AWcDZS failed: Docker compose command failed for environment shopping-226. Command: docker compose --project-name shopping-226__2awcdzs__env --project-directory <work>/repo/tasks/shopping-226/environment -f /tmp/tmpvob3r_m4/shopping-226__2AWcDZS__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-226/environment/docker-compose.yaml -f /tmp/tmpozf5jkc1/docker-compose-environment.json -f /tmp/tmphuhcpo7s/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpa43tjwf2/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-226__2awcdzs__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f25cad1d08254c76375fbb477f1907ebfb870e468d9777305073f2a4f4038c3f done
+#6 exporting config sha256:260f43ec97a5de39bbbc274cca4f95c9bace8a414896867e81a1ceef426dbaaf done
+#6 exporting attestation manifest sha256:c31a5e1d6547f004061e665e4b58a40b20119438b09102fe2433f3b91268cf1e 0.0s done
+#6 exporting manifest list sha256:65e14ba99080246b217af3acb193c8857b1eadcaaa7fdf61048d93befa427167 0.0s done
+#6 naming to docker.io/library/shopping-226__2awcdzs__env-main:latest done
+#6 unpacking to docker.io/library/shopping-226__2awcdzs__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-226__2awcdzs__env-main Built 
+ Network shopping-226__2awcdzs__env_default Creating 
+ Volume shopping-226__2awcdzs__env_handoff Creating 
+ Network shopping-226__2awcdzs__env_default failed to create network shopping-226__2awcdzs__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-226__2awcdzs__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-142__Y5VQMfn failed: Docker compose command failed for environment shopping-142. Command: docker compose --project-name shopping-142__y5vqmfn__env --project-directory <work>/repo/tasks/shopping-142/environment -f /tmp/tmp54tfz522/shopping-142__Y5VQMfn__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-142/environment/docker-compose.yaml -f /tmp/tmps42yvavr/docker-compose-environment.json -f /tmp/tmpo623efkk/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp43torax0/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-142__y5vqmfn__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f902eb7da965e1aa79cfbb9f20b55466c9ee72e8d54e374ff44a498a649fa7c3 done
+#6 exporting config sha256:cf6e071f818c495029e663bd99ca8fd41657f41ecf21180e0d2b41c2dbd969d1 done
+#6 exporting attestation manifest sha256:d8b4200f49bf471f34f448ecad04ca53a9991a04823dba05f074dc4964590954 0.0s done
+#6 exporting manifest list sha256:b3c3557df0dd58df937bb298c1dae8b1839508f83371141de04cee0dcd4107e1 0.0s done
+#6 naming to docker.io/library/shopping-142__y5vqmfn__env-main:latest done
+#6 unpacking to docker.io/library/shopping-142__y5vqmfn__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-142__y5vqmfn__env-main Built 
+ Network shopping-142__y5vqmfn__env_default Creating 
+ Volume shopping-142__y5vqmfn__env_handoff Creating 
+ Network shopping-142__y5vqmfn__env_default failed to create network shopping-142__y5vqmfn__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-142__y5vqmfn__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-319__VoTbqv5 failed: Docker compose command failed for environment shopping-319. Command: docker compose --project-name shopping-319__votbqv5__env --project-directory <work>/repo/tasks/shopping-319/environment -f /tmp/tmpz3y394iy/shopping-319__VoTbqv5__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-319/environment/docker-compose.yaml -f /tmp/tmpwfpwd_l3/docker-compose-environment.json -f /tmp/tmpf_bgwew1/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp0bt5uo2o/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-319__votbqv5__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:5c04f55f41937dfaeae0633937f329ccde84b7fe6a02416876a43c7f96aff408 done
+#6 exporting config sha256:81ba54c48d0a5161dff20ca721a2c45e6a50aeb3058f772e22c952c6c4294a62 done
+#6 exporting attestation manifest sha256:3739e0363dedb597ca3f9aaf720968e18d31fabdee50cc93eb57974efe8fba9a 0.0s done
+#6 exporting manifest list sha256:952ab3f131485a36e8d694cdd2d1183cfab0c33f1e8a8c8def8656b74969282a 0.0s done
+#6 naming to docker.io/library/shopping-319__votbqv5__env-main:latest done
+#6 unpacking to docker.io/library/shopping-319__votbqv5__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-319__votbqv5__env-main Built 
+ Network shopping-319__votbqv5__env_default Creating 
+ Volume shopping-319__votbqv5__env_handoff Creating 
+ Network shopping-319__votbqv5__env_default failed to create network shopping-319__votbqv5__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-319__votbqv5__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-232__tQUkCeU failed: Docker compose command failed for environment shopping-232. Command: docker compose --project-name shopping-232__tqukceu__env --project-directory <work>/repo/tasks/shopping-232/environment -f /tmp/tmpgver28of/shopping-232__tQUkCeU__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-232/environment/docker-compose.yaml -f /tmp/tmpnl6qmh22/docker-compose-environment.json -f /tmp/tmprk7_uakj/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp0xcmbpwn/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-232__tqukceu__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers done
+#6 exporting manifest sha256:52662359ff843dbbcc14a2042718bad6512ac55c6a8d9f278f934c5d3bbd2f51 done
+#6 exporting config sha256:5c1f374637b08c6b645c674e1ceb8b2b125fce06c0046f6c44581fbf5690fd32 done
+#6 exporting attestation manifest sha256:e214c226f3f20a89830c845ace5a3fac9de5a375029b2b0c4f8bf5c92ec4f7f8 0.0s done
+#6 exporting manifest list sha256:7fd506cd5db9f8e5eb8b1788fdddcd9059b481ef89af1b99cd09779332d5860b 0.0s done
+#6 naming to docker.io/library/shopping-232__tqukceu__env-main:latest done
+#6 unpacking to docker.io/library/shopping-232__tqukceu__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-232__tqukceu__env-main Built 
+ Network shopping-232__tqukceu__env_default Creating 
+ Volume shopping-232__tqukceu__env_handoff Creating 
+ Network shopping-232__tqukceu__env_default failed to create network shopping-232__tqukceu__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-232__tqukceu__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-274__cf7E3iZ failed: Docker compose command failed for environment shopping-274. Command: docker compose --project-name shopping-274__cf7e3iz__env --project-directory <work>/repo/tasks/shopping-274/environment -f /tmp/tmp9s0n9k01/shopping-274__cf7E3iZ__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-274/environment/docker-compose.yaml -f /tmp/tmp313mn2ei/docker-compose-environment.json -f /tmp/tmp6fi2udmt/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpfvqiaeqj/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-274__cf7e3iz__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:6e0eab2fa893587becf0a71622ee9ab2e9dfce4e313abf428dd4434828f75df8 done
+#6 exporting config sha256:4c30af1840d7321bc25738514da863c5b29f1fcdfbaef2107761bbc5cb1e9f20 done
+#6 exporting attestation manifest sha256:5ef90a9d36c20cf4c67ffef6e98f4f1b522fa13349293c6c364ed927ddc41380 0.0s done
+#6 exporting manifest list sha256:bb3beebaaa1d355b7427a06cf638fc5adc302f67739f05940b223c7ab9ac8809 0.0s done
+#6 naming to docker.io/library/shopping-274__cf7e3iz__env-main:latest done
+#6 unpacking to docker.io/library/shopping-274__cf7e3iz__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-274__cf7e3iz__env-main Built 
+ Network shopping-274__cf7e3iz__env_default Creating 
+ Volume shopping-274__cf7e3iz__env_handoff Creating 
+ Network shopping-274__cf7e3iz__env_default failed to create network shopping-274__cf7e3iz__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-274__cf7e3iz__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-146__X8Ameg6 failed: Docker compose command failed for environment shopping-146. Command: docker compose --project-name shopping-146__x8ameg6__env --project-directory <work>/repo/tasks/shopping-146/environment -f /tmp/tmpbyt0szlx/shopping-146__X8Ameg6__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-146/environment/docker-compose.yaml -f /tmp/tmpwczlliet/docker-compose-environment.json -f /tmp/tmpcsyknbiq/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp71242xvn/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-146__x8ameg6__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:f2ef9d30e65cd0007eeabb05eb3a32348cdb255d7ad87360f7ca9dfbc6f286ce done
+#6 exporting config sha256:994c741fcd174c061b5fde4be8e0798a83baef99bb16023e57076202536ec6cd done
+#6 exporting attestation manifest sha256:d9c010af1b175e27b1320ab388150d9d471182cabc3f113cb6d2d83bd1539aee 0.0s done
+#6 exporting manifest list sha256:fcbacef76247be9dd907d5aaf203be4e5d38aebee0340bd323ad014eb5ffd394 0.0s done
+#6 naming to docker.io/library/shopping-146__x8ameg6__env-main:latest done
+#6 unpacking to docker.io/library/shopping-146__x8ameg6__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-146__x8ameg6__env-main Built 
+ Network shopping-146__x8ameg6__env_default Creating 
+ Volume shopping-146__x8ameg6__env_handoff Creating 
+ Network shopping-146__x8ameg6__env_default failed to create network shopping-146__x8ameg6__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-146__x8ameg6__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-324__c8S7P5e failed: Docker compose command failed for environment shopping-324. Command: docker compose --project-name shopping-324__c8s7p5e__env --project-directory <work>/repo/tasks/shopping-324/environment -f /tmp/tmp6ldm5690/shopping-324__c8S7P5e__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-324/environment/docker-compose.yaml -f /tmp/tmpwv23045s/docker-compose-environment.json -f /tmp/tmpycc_ai4u/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpk0wxdvqo/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-324__c8s7p5e__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:80aa24d55f82cea6f7efe20368a9f46937a8e7251d95615e955b53fdebd3f55a done
+#6 exporting config sha256:e50999d7f91778fc0c788ea9156f8e533bd3f5c8f5035f7ddb057d9e958c48af done
+#6 exporting attestation manifest sha256:56673d960a6a03bc6daeeafd7c9207c8f1c4fa2363f660434be0208ae1d6d22f 0.0s done
+#6 exporting manifest list sha256:41d378a3c743c5598c7b990425101d357984103b1b5a0a73bf29ce1c3ae653b2 0.0s done
+#6 naming to docker.io/library/shopping-324__c8s7p5e__env-main:latest
+#6 naming to docker.io/library/shopping-324__c8s7p5e__env-main:latest done
+#6 unpacking to docker.io/library/shopping-324__c8s7p5e__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-324__c8s7p5e__env-main Built 
+ Network shopping-324__c8s7p5e__env_default Creating 
+ Volume shopping-324__c8s7p5e__env_handoff Creating 
+ Network shopping-324__c8s7p5e__env_default failed to create network shopping-324__c8s7p5e__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-324__c8s7p5e__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-260__BAsSFsb failed: Docker compose command failed for environment shopping-260. Command: docker compose --project-name shopping-260__bassfsb__env --project-directory <work>/repo/tasks/shopping-260/environment -f /tmp/tmpp9uf0dom/shopping-260__BAsSFsb__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-260/environment/docker-compose.yaml -f /tmp/tmpyth6xl88/docker-compose-environment.json -f /tmp/tmp7v1pvaa2/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpaa1yhx9d/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-260__bassfsb__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:60b981e45d23550d283f9fe7aaa907e0670411f92defd292553cfb747a8cd410 done
+#6 exporting config sha256:1887fe576dd69cd945ec33d656e1bcc6d7d81db81fb7d694f0d76cb513b13daa done
+#6 exporting attestation manifest sha256:dc24a82440d8211a46c3567cccd2020df23fda54fff9ec4ab690ee06b9617c5e 0.0s done
+#6 exporting manifest list sha256:a56733c80bfa2c86a96c091976cd354c1568698f891050813fcc31f4c0fe4886 0.0s done
+#6 naming to docker.io/library/shopping-260__bassfsb__env-main:latest done
+#6 unpacking to docker.io/library/shopping-260__bassfsb__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-260__bassfsb__env-main Built 
+ Network shopping-260__bassfsb__env_default Creating 
+ Volume shopping-260__bassfsb__env_handoff Creating 
+ Network shopping-260__bassfsb__env_default failed to create network shopping-260__bassfsb__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-260__bassfsb__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-386__5b5td9B failed: Docker compose command failed for environment shopping-386. Command: docker compose --project-name shopping-386__5b5td9b__env --project-directory <work>/repo/tasks/shopping-386/environment -f /tmp/tmp3zaa8hsa/shopping-386__5b5td9B__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-386/environment/docker-compose.yaml -f /tmp/tmpqh7f5o_z/docker-compose-environment.json -f /tmp/tmpirdg98np/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpi322dbb8/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-386__5b5td9b__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:51c7a25f10fb9014b93b5eba7100bf6ccf13ba26fffca325b5b9352675fea727 done
+#6 exporting config sha256:0f4fbc02ba628cfc1bc306736d3c2b64d58235973ce072fc2e3358e4afee97c2 done
+#6 exporting attestation manifest sha256:52720ffea43b9da27c88ee540eec0a0bb088b47231bf72b58dd537e2b5d4f3e9 0.0s done
+#6 exporting manifest list sha256:ddf51222436d5b09ea1adaa59056c68af97ad3acdfdf65ccede2790dd7b1a4a2 0.0s done
+#6 naming to docker.io/library/shopping-386__5b5td9b__env-main:latest done
+#6 unpacking to docker.io/library/shopping-386__5b5td9b__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-386__5b5td9b__env-main Built 
+ Network shopping-386__5b5td9b__env_default Creating 
+ Volume shopping-386__5b5td9b__env_handoff Creating 
+ Network shopping-386__5b5td9b__env_default failed to create network shopping-386__5b5td9b__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-386__5b5td9b__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-164__YneJSue failed: Docker compose command failed for environment shopping-164. Command: docker compose --project-name shopping-164__ynejsue__env --project-directory <work>/repo/tasks/shopping-164/environment -f /tmp/tmpyxc7tq8i/shopping-164__YneJSue__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-164/environment/docker-compose.yaml -f /tmp/tmp4smn30ck/docker-compose-environment.json -f /tmp/tmp6c5xppga/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmps6n9p7ur/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-164__ynejsue__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:d321112db4b6c5b926b71e2e190c37eed4e980cc9b4fdbee53a78eb90eceb993 done
+#6 exporting config sha256:72bdc54e7ff8383984a91dcb1b604f8be9199718071bd3b0678ce3d3a62eeb71 done
+#6 exporting attestation manifest sha256:04afa740c583937ce78f70ddd8066fbff328a0bfd211280e8907df3a66cdb7d5 0.0s done
+#6 exporting manifest list sha256:b862983fe3d7a54fe9efe6f5549cdad9475f701e656d06cead996828cc481ac2 0.0s done
+#6 naming to docker.io/library/shopping-164__ynejsue__env-main:latest done
+#6 unpacking to docker.io/library/shopping-164__ynejsue__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-164__ynejsue__env-main Built 
+ Network shopping-164__ynejsue__env_default Creating 
+ Volume shopping-164__ynejsue__env_handoff Creating 
+ Network shopping-164__ynejsue__env_default failed to create network shopping-164__ynejsue__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-164__ynejsue__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts
+Not retrying trial because the maximum number of retries has been reached

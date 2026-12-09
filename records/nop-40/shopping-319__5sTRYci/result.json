@@ -1,0 +1,115 @@
+{
+    "id": "5be4e28c-9ebc-46df-8615-b4cf405dddc9",
+    "task_name": "shopping-319",
+    "trial_name": "shopping-319__5sTRYci",
+    "trial_uri": "file://<work>/jobs/nop-40/shopping-319__5sTRYci",
+    "task_id": {
+        "path": "tasks/shopping-319"
+    },
+    "source": "tasks",
+    "task_checksum": "e4ee920ec2a473d73d0c3012f9bed06708f69c4a455db774ba386bd492d11036",
+    "config": {
+        "task": {
+            "path": "tasks/shopping-319",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "shopping-319__5sTRYci",
+        "trials_dir": "<work>/jobs/nop-40",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "aff0fc47-84e9-4950-9734-238029b26fdb",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-09T12:35:47.879942Z",
+    "finished_at": "2026-12-09T12:42:18.226843Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T12:35:47.881895Z",
+        "finished_at": "2026-12-09T12:39:23.846440Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T12:39:23.846463Z",
+        "finished_at": "2026-12-09T12:39:23.846498Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T12:39:23.846550Z",
+        "finished_at": "2026-12-09T12:39:26.154241Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-09T12:39:26.591119Z",
+        "finished_at": "2026-12-09T12:41:16.487919Z"
+    },
+    "step_results": null
+}

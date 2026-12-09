@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/shopping-285",
+        "source": "tasks"
+    },
+    "trial_name": "shopping-285__zzhueTG",
+    "trials_dir": "<work>/jobs/nop-285-retry",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "09390f30-f857-445c-b0d8-dff0973c0459"
+}

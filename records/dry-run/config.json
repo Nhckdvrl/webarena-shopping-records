@@ -1,0 +1,28 @@
+{
+    "job_name": "dry-run",
+    "jobs_dir": "<work>/jobs",
+    "agent_setup_timeout_multiplier": 2.5,
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "penguin_agent:PenguinAgent",
+            "model_name": "penguin-go/deepseek-flash",
+            "kwargs": {
+                "thinking": "medium",
+                "penguin_version": "0.2.21",
+                "run_timeout": "task",
+                "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                "host_penguin_home": "<work>/penguin-home"
+            }
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "shopping-141",
+                "shopping-158"
+            ]
+        }
+    ]
+}

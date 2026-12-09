@@ -1,0 +1,60 @@
+Skipping image OS validation for hb__54f755caea5ab7ab46226b5964d29a43: docker inspect returned 1
+Trial rev-site-never-up__o7Rxsmp failed: Docker compose command failed for environment rev-site-never-up. Command: docker compose --project-name rev-site-never-up__o7rxsmp__env --project-directory <work>/repo/reverse/rev-site-never-up/environment -f /tmp/tmp9qlh80fo/rev-site-never-up__o7Rxsmp__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/reverse/rev-site-never-up/environment/docker-compose.yaml -f /tmp/tmp62n6tg3_/docker-compose-environment.json -f /tmp/tmpa8fd6v90/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpig2x08sa/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image rev-site-never-up__o7rxsmp__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 618B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 104B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:2d0a614fa3eb65405304e5c9bced9f16ac117fafabfa4e530c46530a13bff1f9 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:d3ee67a00aebd8fc59198570fb58f6231de6c1cb265501381533c5c1901cceb3 done
+#6 exporting config sha256:2fe37ff89fb7f4b900ef6ad304deafb80b21f7b4e28774e66a805bde1bf64f44 done
+#6 exporting attestation manifest sha256:cca59cb5fd285df47e4200d071de433e49522f2c73ace0161a319692bbc98468 0.0s done
+#6 exporting manifest list sha256:5f0ef1d458ae49527a897b3f0f48af748e9271c601af2d1985da54b7408a52a5 0.0s done
+#6 naming to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done
+#6 unpacking to docker.io/library/rev-site-never-up__o7rxsmp__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image rev-site-never-up__o7rxsmp__env-main Built 
+ Network rev-site-never-up__o7rxsmp__env_default Creating 
+ Volume rev-site-never-up__o7rxsmp__env_handoff Creating 
+ Volume rev-site-never-up__o7rxsmp__env_handoff Created 
+ Network rev-site-never-up__o7rxsmp__env_default Created 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Creating 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Created 
+ Container rev-site-never-up__o7rxsmp__env-main-1 Creating 
+ Container rev-site-never-up__o7rxsmp__env-main-1 Created 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Creating 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Created 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Starting 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Started 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy 
+ Container rev-site-never-up__o7rxsmp__env-main-1 Starting 
+ Container rev-site-never-up__o7rxsmp__env-main-1 Started 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Starting 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Started 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Waiting 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Waiting 
+ Container rev-site-never-up__o7rxsmp__env-main-1 Waiting 
+ Container rev-site-never-up__o7rxsmp__env-harbor-docker-egress-control-sidecar-1 Healthy 
+ Container rev-site-never-up__o7rxsmp__env-shopping-1 Healthy 
+container rev-site-never-up__o7rxsmp__env-main-1 exited (1)
+. Stderr: None. 
+Collecting main service artifacts

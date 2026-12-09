@@ -1,0 +1,1348 @@
+{
+    "schema_version": 3,
+    "created_at": "2026-12-09T14:29:55.650854Z",
+    "harbor": {
+        "version": "0.23.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 1,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "ModelNotFoundError",
+            "RewardFileEmptyError",
+            "RewardFileNotFoundError",
+            "AgentTimeoutError",
+            "VerifierOutputParseError",
+            "AgentAuthenticationError",
+            "VerifierTimeoutError",
+            "ApiUsageLimitError",
+            "AgentSafetyRefusalError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-270",
+                "type": "local",
+                "digest": "sha256:9fa33f2e99fe39dc5f532c3f739bce9484b2626213330a737fdfe3d7bd8e8abe",
+                "source": "tasks",
+                "path": "tasks/shopping-270"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-147",
+                "type": "local",
+                "digest": "sha256:9176bde7b92a093f067c04ba3e94e4f217998cb6de64e9fbbc8c2f73913e5c72",
+                "source": "tasks",
+                "path": "tasks/shopping-147"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-159",
+                "type": "local",
+                "digest": "sha256:bd06e81507373537450a4333d479ca85fc7c6513c7bbb21301e5415d3ebd73a8",
+                "source": "tasks",
+                "path": "tasks/shopping-159"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-231",
+                "type": "local",
+                "digest": "sha256:cd3bb436f6224cbcb96ad9a06b5f0871026dfd9c70ad8c896f08eff44244ccec",
+                "source": "tasks",
+                "path": "tasks/shopping-231"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-227",
+                "type": "local",
+                "digest": "sha256:9d1b02f4ff0efe14e4ee90e35b10368bcfdf06d486fcd8a8871dcb5ccc660da0",
+                "source": "tasks",
+                "path": "tasks/shopping-227"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-239",
+                "type": "local",
+                "digest": "sha256:aea1f8e0fd14b7fe26a08ae43dee327eb6b3acc042fab8c85a4e79c60fb701bd",
+                "source": "tasks",
+                "path": "tasks/shopping-239"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-284",
+                "type": "local",
+                "digest": "sha256:b3bac9397bd620894a8fa833d14c5f47b0ee9f85a3b7a0998ca6ff2d575facf5",
+                "source": "tasks",
+                "path": "tasks/shopping-284"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-141",
+                "type": "local",
+                "digest": "sha256:af87cc2d7ede74a2f785778b64db1b7263ee58bc3feccd16ae681249784721fe",
+                "source": "tasks",
+                "path": "tasks/shopping-141"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-023",
+                "type": "local",
+                "digest": "sha256:c8f40a07914a6a21a74e621556c3054d05c72f8b51fbaf177c7ecec46367db22",
+                "source": "tasks",
+                "path": "tasks/shopping-023"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-189",
+                "type": "local",
+                "digest": "sha256:794662183d873c0b09afd66825af719d6cf5c50c8dc7090ef06df3cde6106a63",
+                "source": "tasks",
+                "path": "tasks/shopping-189"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-275",
+                "type": "local",
+                "digest": "sha256:1fee43a1e38783eada48504ebefa4d31c0bb32bf800ab3a0902b516bfabb0cb1",
+                "source": "tasks",
+                "path": "tasks/shopping-275"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-279",
+                "type": "local",
+                "digest": "sha256:d85d25da968ced1c127651f8204b0f00a9a07b3fe4041b8700e22bf86c847be2",
+                "source": "tasks",
+                "path": "tasks/shopping-279"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-269",
+                "type": "local",
+                "digest": "sha256:cd4d02d5a672b574833676f5fbb5fe1c2650edad6b56a246739258c1e74b07fd",
+                "source": "tasks",
+                "path": "tasks/shopping-269"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-163",
+                "type": "local",
+                "digest": "sha256:2aa0e818f8423e16171bf53b21049841f443a54bc2504ce47ffd48a24bc8065b",
+                "source": "tasks",
+                "path": "tasks/shopping-163"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-125",
+                "type": "local",
+                "digest": "sha256:0e9ad935366d3deca1de01b964f286a836e741fdbfcd082e13628ab8d0aae228",
+                "source": "tasks",
+                "path": "tasks/shopping-125"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-158",
+                "type": "local",
+                "digest": "sha256:f39f9ecd8ef63ada2c1cde87bdf3f68f12ed39d65ec822864c3abecf9fee7b1c",
+                "source": "tasks",
+                "path": "tasks/shopping-158"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-238",
+                "type": "local",
+                "digest": "sha256:5d11d1cb012bf64b0ec26d501777620d91d6734e6abb97e335bdd9e1ca3d7225",
+                "source": "tasks",
+                "path": "tasks/shopping-238"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-285",
+                "type": "local",
+                "digest": "sha256:287a430d6ffc20d7380471d46794ec2be5d9140e13f8f495d398f06c842a6b88",
+                "source": "tasks",
+                "path": "tasks/shopping-285"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-021",
+                "type": "local",
+                "digest": "sha256:21c24f9bf0656abe164e0ea37d659c79f505fe1bdf7c29855198e3512e2156de",
+                "source": "tasks",
+                "path": "tasks/shopping-021"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-261",
+                "type": "local",
+                "digest": "sha256:fbfef109594d1f4beaea46aef94871ef6c44c8aa46fb4b7dccb97a177d506c3f",
+                "source": "tasks",
+                "path": "tasks/shopping-261"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-188",
+                "type": "local",
+                "digest": "sha256:f33fffb4cc6b73d9cfd51d9a75aac285222898666ea471fd73ae8122b5d1227f",
+                "source": "tasks",
+                "path": "tasks/shopping-188"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-124",
+                "type": "local",
+                "digest": "sha256:5576d6f120db6e0d95f96dec4136bab5edc6d8b9bb0df1df003d5be12fbd9cff",
+                "source": "tasks",
+                "path": "tasks/shopping-124"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-280",
+                "type": "local",
+                "digest": "sha256:9a228d5a8efb3c701a175b267079ab1e45ee5045fbac80f2e47464a5051111b6",
+                "source": "tasks",
+                "path": "tasks/shopping-280"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-226",
+                "type": "local",
+                "digest": "sha256:a5a62302cdabd5005e0fe55f53318bd8914f6fa80578761291da80e260e92055",
+                "source": "tasks",
+                "path": "tasks/shopping-226"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-142",
+                "type": "local",
+                "digest": "sha256:697abc572e2bde0a5ec06c7b80dcec4ea545ebc2f49e6184d4084410649b36b0",
+                "source": "tasks",
+                "path": "tasks/shopping-142"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-232",
+                "type": "local",
+                "digest": "sha256:e32f2c08a665580e009d43458169371bd4d6b46bf18f2d35d9bb07487d1065bd",
+                "source": "tasks",
+                "path": "tasks/shopping-232"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-274",
+                "type": "local",
+                "digest": "sha256:6b64cf1d9527b5db007481a5ef4e0ca5f4e4a60e09ceccb60cc0fb92243fb991",
+                "source": "tasks",
+                "path": "tasks/shopping-274"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-146",
+                "type": "local",
+                "digest": "sha256:eb94fc0bf91e754f37513d64b4afa3584eefb26b0c3aa7d721f2106c86f96add",
+                "source": "tasks",
+                "path": "tasks/shopping-146"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-260",
+                "type": "local",
+                "digest": "sha256:9c9524def067300d13993cd8e94b62fe89a1c751314854a25b59d296eb51c6f6",
+                "source": "tasks",
+                "path": "tasks/shopping-260"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        },
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-164",
+                "type": "local",
+                "digest": "sha256:0f1e836c9a41a8d0c74651f6c62d67e58a69b8de9ae10b0a112b6ca8d01fd7de",
+                "source": "tasks",
+                "path": "tasks/shopping-164"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        }
+    ]
+}

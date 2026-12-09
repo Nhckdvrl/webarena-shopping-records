@@ -1,0 +1,40 @@
+Skipping image OS validation for hb__28ef25b0c8e06588621423eb1dd31b23: docker inspect returned 1
+Trial shopping-163__eirGvfk failed: Docker compose command failed for environment shopping-163. Command: docker compose --project-name shopping-163__eirgvfk__env --project-directory <work>/repo/tasks/shopping-163/environment -f /tmp/tmpdefpce6w/shopping-163__eirGvfk__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-163/environment/docker-compose.yaml -f /tmp/tmpg2nwx6sv/docker-compose-environment.json -f /tmp/tmp5weql4ic/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpfu702yyd/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-163__eirgvfk__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 74B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7
+#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c7a471c33f5a46a50d867d313e943c34cc1555e1508a355ec852602a9f67c5c3 done
+#6 exporting config sha256:688b55b936543a31aa91e8999115a6e65bddca5045e85806f131440593593fe3 done
+#6 exporting attestation manifest sha256:f4223c5b13f58028c91cc0ce2411250365874bc7604debea44b9f7c646768135 0.0s done
+#6 exporting manifest list sha256:127082e97a74f856530fc1431c5dd419ef4b27d2941b4306d9a5b2917b17ea77 0.0s done
+#6 naming to docker.io/library/shopping-163__eirgvfk__env-main:latest done
+#6 unpacking to docker.io/library/shopping-163__eirgvfk__env-main:latest done
+#6 DONE 0.1s
+
+#7 resolving provenance for metadata file
+#7 DONE 0.0s
+ Image shopping-163__eirgvfk__env-main Built 
+ Network shopping-163__eirgvfk__env_default Creating 
+ Volume shopping-163__eirgvfk__env_handoff Creating 
+ Network shopping-163__eirgvfk__env_default failed to create network shopping-163__eirgvfk__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network shopping-163__eirgvfk__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+Collecting main service artifacts

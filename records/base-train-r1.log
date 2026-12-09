@@ -1,0 +1,30 @@
+job base-train-r1 agent penguin tasks shopping-283 shopping-298 shopping-319 shopping-324 shopping-329 shopping-351 shopping-358 shopping-384 shopping-386 shopping-387 start 2026-12-09T21:35:37Z
+  10/10 Mean: 0.500 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:42:41 0:00:00
+tasks • penguin • deepseek-flash
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      8 │          2 │ 0.500 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     3 │
+│ 1.0    │     5 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception                 ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ NonZeroAgentExitCodeError │     2 │
+└───────────────────────────┴───────┘
+
+Job Info
+Total runtime: 42m 41s
+Results written to <work>/jobs/base-train-r1/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/base-train-r1`
+
+job base-train-r1 end 2026-12-09T22:18:29Z seconds 2572
+base-train-r1 done

@@ -1,0 +1,1 @@
+{"task_id": 146, "status": "scored", "valid": true, "score": 0.0, "answer": "16\"x24\" (Color/variant \"Mist 16*24\")", "final_url": null, "error": null, "invalid_reasons": []}

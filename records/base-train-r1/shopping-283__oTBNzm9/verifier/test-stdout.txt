@@ -1,0 +1,1 @@
+{"task_id": 283, "status": "scored", "valid": true, "score": 0.0, "answer": null, "final_url": "http://localhost:7770/catalogsearch/result/index/?p=2&q=xbox", "error": null, "invalid_reasons": []}

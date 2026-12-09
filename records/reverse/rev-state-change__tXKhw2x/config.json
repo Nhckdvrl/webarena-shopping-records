@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "reverse/rev-state-change",
+        "source": "reverse"
+    },
+    "trial_name": "rev-state-change__tXKhw2x",
+    "trials_dir": "<work>/jobs/reverse",
+    "job_id": "11dca964-0bce-467a-aed6-f51ced28af9d"
+}

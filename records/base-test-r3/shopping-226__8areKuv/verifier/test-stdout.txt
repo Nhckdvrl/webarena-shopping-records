@@ -1,0 +1,1 @@
+{"task_id": 226, "status": "scored", "valid": true, "score": 1.0, "answer": "The price range for Amazon Basics products is roughly $5.49 to $375.19.", "final_url": null, "error": null, "invalid_reasons": []}

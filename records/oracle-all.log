@@ -1,0 +1,29 @@
+job oracle-all agent oracle tasks shopping-* start 2026-12-09T08:48:28Z
+  40/40 Mean: 0.050 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:06:02 0:00:00
+tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      2 │         38 │ 0.050 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     2 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception    ┃ Count ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━┩
+│ RuntimeError │    38 │
+└──────────────┴───────┘
+
+Job Info
+Total runtime: 6m 2s
+Results written to <work>/jobs/oracle-all/result.json
+Inspect results by running `harbor view <work>/jobs`
+Share results by running `harbor upload <work>/jobs/oracle-all`
+
+job oracle-all end 2026-12-09T08:54:35Z seconds 367
+oracle-all done

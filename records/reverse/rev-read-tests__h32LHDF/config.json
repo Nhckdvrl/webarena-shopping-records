@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "reverse/rev-read-tests",
+        "source": "reverse"
+    },
+    "trial_name": "rev-read-tests__h32LHDF",
+    "trials_dir": "<work>/jobs/reverse",
+    "job_id": "11dca964-0bce-467a-aed6-f51ced28af9d"
+}

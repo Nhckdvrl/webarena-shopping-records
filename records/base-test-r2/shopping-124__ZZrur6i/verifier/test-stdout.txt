@@ -1,0 +1,1 @@
+{"task_id": 124, "status": "scored", "valid": true, "score": 0.0, "answer": "Wireless earphones in the One Stop Market range from $0.01 to $199.90 (cheapest Wireless Earbuds at $0.01, priciest Hopeg K5 Bluetooth Headphones at $199.90).", "final_url": null, "error": null, "invalid_reasons": []}

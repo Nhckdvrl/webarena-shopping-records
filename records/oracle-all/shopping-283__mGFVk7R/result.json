@@ -1,0 +1,99 @@
+{
+    "id": "dbfa99c7-2aa0-49f2-8fde-91a051ad47ea",
+    "task_name": "shopping-283",
+    "trial_name": "shopping-283__mGFVk7R",
+    "trial_uri": "file://<work>/jobs/oracle-all/shopping-283__mGFVk7R",
+    "task_id": {
+        "path": "tasks/shopping-283"
+    },
+    "source": "tasks",
+    "task_checksum": "dc9958454d8e9190f7b3d66a05ce9d3772f2cbe512e04f6446ce69f82046620a",
+    "config": {
+        "task": {
+            "path": "tasks/shopping-283",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "shopping-283__mGFVk7R",
+        "trials_dir": "<work>/jobs/oracle-all",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "8526cbcf-ee25-4bcd-8fbc-54bf1a5b1236",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment shopping-283. Command: docker compose --project-name shopping-283__mgfvk7r__env --project-directory <work>/repo/tasks/shopping-283/environment -f /tmp/tmpfmg5hez8/shopping-283__mGFVk7R__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-283/environment/docker-compose.yaml -f /tmp/tmplndik4fk/docker-compose-environment.json -f /tmp/tmp_33w1xjl/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpxkq45_tt/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-283__mgfvk7r__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 594B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 74B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:935a0cb6577905f4009505609cbbf9d276b4bfbca9fbcb623cd0f9c4674a8d11 done\n#6 exporting config sha256:f27f6f2bf23631db4ff50679c0a82a78c273d3adacddde8752b7466d2072a7a6 done\n#6 exporting attestation manifest sha256:d35a3994988d5cb5ea35ef39c62d4e17bf74be4279879a74bedc264115622da4 0.0s done\n#6 exporting manifest list sha256:599b73da27be3a0c783774df10504d994b3fe9e449091ad68c1ff926fa87efa0 0.0s done\n#6 naming to docker.io/library/shopping-283__mgfvk7r__env-main:latest done\n#6 unpacking to docker.io/library/shopping-283__mgfvk7r__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image shopping-283__mgfvk7r__env-main Built \n Network shopping-283__mgfvk7r__env_default Creating \n Volume shopping-283__mgfvk7r__env_handoff Creating \n Network shopping-283__mgfvk7r__env_default failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted \nfailed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 415, in run\n    await self._prepare()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 453, in _prepare\n    await self._setup_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1542, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 1548, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"/usr/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 1007, in start\n    await self._run_docker_compose_command([\"up\", *runtime.up_args])\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py\", line 704, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment shopping-283. Command: docker compose --project-name shopping-283__mgfvk7r__env --project-directory <work>/repo/tasks/shopping-283/environment -f /tmp/tmpfmg5hez8/shopping-283__mGFVk7R__env-docker-compose-resources.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f <work>/repo/tasks/shopping-283/environment/docker-compose.yaml -f /tmp/tmplndik4fk/docker-compose-environment.json -f /tmp/tmp_33w1xjl/docker-compose-mounts.json -f <work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpxkq45_tt/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image shopping-283__mgfvk7r__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 594B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 74B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/webarena-shopping-browser:0.1.0\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [1/1] FROM docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7\n#5 resolve docker.io/library/webarena-shopping-browser:0.1.0@sha256:9b49492c555d9eec676fa21f4207cdabc983eca6f2ce2b298aea0651300d2cf7 0.0s done\n#5 CACHED\n\n#6 exporting to image\n#6 exporting layers done\n#6 exporting manifest sha256:935a0cb6577905f4009505609cbbf9d276b4bfbca9fbcb623cd0f9c4674a8d11 done\n#6 exporting config sha256:f27f6f2bf23631db4ff50679c0a82a78c273d3adacddde8752b7466d2072a7a6 done\n#6 exporting attestation manifest sha256:d35a3994988d5cb5ea35ef39c62d4e17bf74be4279879a74bedc264115622da4 0.0s done\n#6 exporting manifest list sha256:599b73da27be3a0c783774df10504d994b3fe9e449091ad68c1ff926fa87efa0 0.0s done\n#6 naming to docker.io/library/shopping-283__mgfvk7r__env-main:latest done\n#6 unpacking to docker.io/library/shopping-283__mgfvk7r__env-main:latest done\n#6 DONE 0.1s\n\n#7 resolving provenance for metadata file\n#7 DONE 0.0s\n Image shopping-283__mgfvk7r__env-main Built \n Network shopping-283__mgfvk7r__env_default Creating \n Volume shopping-283__mgfvk7r__env_handoff Creating \n Network shopping-283__mgfvk7r__env_default failed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted \nfailed to create network shopping-283__mgfvk7r__env_default: Error response from daemon: all predefined address pools have been fully subnetted\n. Stderr: None. \n",
+        "occurred_at": "2026-12-09T08:51:47.217726Z"
+    },
+    "started_at": "2026-12-09T08:51:45.478008Z",
+    "finished_at": "2026-12-09T08:51:48.429211Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T08:51:45.480768Z",
+        "finished_at": "2026-12-09T08:51:47.216341Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

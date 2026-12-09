@@ -1,0 +1,1 @@
+{"task_id": 387, "status": "scored", "valid": true, "score": 1.0, "answer": "MH, Misba009, Amanda, Amazon Customer, Cally, and Bethany Robertson", "final_url": null, "error": null, "invalid_reasons": []}

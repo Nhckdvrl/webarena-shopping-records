@@ -1,0 +1,143 @@
+{
+    "id": "d72626c3-5a9b-453a-8653-21d5ecb74cb2",
+    "task_name": "shopping-227",
+    "trial_name": "shopping-227__dfUeGEZ",
+    "trial_uri": "file://<work>/jobs/base-test-r3/shopping-227__dfUeGEZ",
+    "task_id": {
+        "path": "tasks/shopping-227"
+    },
+    "source": "tasks",
+    "task_checksum": "cf3cee7a7a23e9ecc611e3ff2e19198e69e573e6e14afc0ac4aa7e34e13a1d9c",
+    "config": {
+        "task": {
+            "path": "tasks/shopping-227",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "shopping-227__dfUeGEZ",
+        "trials_dir": "<work>/jobs/base-test-r3",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": 2.5,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "penguin_agent:PenguinAgent",
+            "import_path": null,
+            "model_name": "penguin-go/deepseek-flash",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "thinking": "medium",
+                "penguin_version": "0.2.21",
+                "run_timeout": "task",
+                "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                "host_penguin_home": "<work>/penguin-home"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "f2dc2b95-633c-4148-bce8-d1c4c9d561fd",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "penguin",
+        "version": "0.2.21",
+        "model_info": {
+            "name": "deepseek-flash",
+            "provider": "penguin-go"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": {
+            "penguin_version": "0.2.21",
+            "provider": "penguin-go",
+            "model_id": "deepseek-flash",
+            "thinking": "medium",
+            "run_timeout_sec": 900,
+            "max_turns": null,
+            "time_budget_note": null,
+            "harbor_agent_timeout_sec": 1110.0,
+            "pricing_usd_per_1m": null,
+            "agent_state": "stock",
+            "install": "bundle",
+            "host_redacted_files": 0,
+            "wall_seconds": 0.033,
+            "exit_code": 3,
+            "timed_out": false,
+            "server_ready": false,
+            "status": "server_failed"
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Command failed (exit 3): bash /opt/penguin-bench/run.sh\nstdout: penguin run exited with status 3 (server_failed); last lines of its stderr:\npenguin-server started: http://localhost:42483\nData root: /opt/penguin-bench/home\nSQLite: /opt/penguin-bench/home/web.db\nWeb dist: /opt/penguin-bench/npm/lib/node_modules/@pr ... [507 chars truncated] ...  a Project created before it)\n[plugins] module @penguinharness/task-manager: listed for default_project (preinstalled, once for a Project created before it)\n[plugins] module @penguinharness/agent-state-git: listed for default_project (preinstalled)\n[agent-state-git] git 2.56.1 from bundled linux-x64\n[agent-state] agent-state-git: git 2.56.1 (dugite) records Agent State versions\nPOST /api/auth/login 200 288ms\nPOST /api/auth/login 200 303ms\nPOST /api/builtin-browser/extension/pairings 200 3ms\nPOST /api/builtin-browser/extension/pairings 200 5ms\nPOST /api/builtin-browser/extension/pair 200 138ms\nPOST /api/builtin-browser/extension/pair 200 139ms\nReceived SIGTERM, shutting down…\n{\"ok\":false,\"status\":0,\"elapsed_ms\":32071,\"error\":\"fetch failed\"}\n\nstderr: None",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n    ...<5 lines>...\n    )\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py\", line 554, in _run_agent_phase\n    await asyncio.wait_for(\n    ...<6 lines>...\n    )\n  File \"/usr/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py\", line 186, in wrapper\n    return await fn(self, instruction, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<work>/adapter/agents/penguin_agent/agent.py\", line 772, in run\n    await run\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py\", line 995, in exec_as_agent\n    return await self._exec(\n           ^^^^^^^^^^^^^^^^^\n        environment, command, env=env, cwd=cwd, timeout_sec=timeout_sec\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<work>/uv-tools/harbor/lib/python3.13/site-packages/harbor/agents/installed/base.py\", line 962, in _exec\n    raise self._classify_exec_error(command, result)\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 3): bash /opt/penguin-bench/run.sh\nstdout: penguin run exited with status 3 (server_failed); last lines of its stderr:\npenguin-server started: http://localhost:42483\nData root: /opt/penguin-bench/home\nSQLite: /opt/penguin-bench/home/web.db\nWeb dist: /opt/penguin-bench/npm/lib/node_modules/@pr ... [507 chars truncated] ...  a Project created before it)\n[plugins] module @penguinharness/task-manager: listed for default_project (preinstalled, once for a Project created before it)\n[plugins] module @penguinharness/agent-state-git: listed for default_project (preinstalled)\n[agent-state-git] git 2.56.1 from bundled linux-x64\n[agent-state] agent-state-git: git 2.56.1 (dugite) records Agent State versions\nPOST /api/auth/login 200 288ms\nPOST /api/auth/login 200 303ms\nPOST /api/builtin-browser/extension/pairings 200 3ms\nPOST /api/builtin-browser/extension/pairings 200 5ms\nPOST /api/builtin-browser/extension/pair 200 138ms\nPOST /api/builtin-browser/extension/pair 200 139ms\nReceived SIGTERM, shutting down…\n{\"ok\":false,\"status\":0,\"elapsed_ms\":32071,\"error\":\"fetch failed\"}\n\nstderr: None\n",
+        "occurred_at": "2026-12-09T15:15:24.519429Z"
+    },
+    "started_at": "2026-12-09T15:12:52.744106Z",
+    "finished_at": "2026-12-09T15:16:05.221304Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T15:12:52.746586Z",
+        "finished_at": "2026-12-09T15:14:27.547634Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T15:14:27.547662Z",
+        "finished_at": "2026-12-09T15:14:43.624789Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T15:14:43.624861Z",
+        "finished_at": "2026-12-09T15:15:24.516976Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-09T15:15:25.208972Z",
+        "finished_at": "2026-12-09T15:15:25.959750Z"
+    },
+    "step_results": null
+}

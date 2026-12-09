@@ -1,0 +1,22 @@
+{
+ "trials": 103,
+ "changed": [
+  {
+   "job": "base-test-r3",
+   "trial": "shopping-158__kj6FNN6",
+   "old_violations": 14,
+   "new_violations": [],
+   "other_fields_equal": true,
+   "diff": []
+  },
+  {
+   "job": "base-test-r3-retry",
+   "trial": "shopping-227__5ZoRDni",
+   "old_violations": 1,
+   "new_violations": [],
+   "other_fields_equal": true,
+   "diff": []
+  }
+ ],
+ "with_violations_now": []
+}

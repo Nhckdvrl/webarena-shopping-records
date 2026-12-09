@@ -1,0 +1,1 @@
+{"task_id": 21, "status": "scored", "valid": true, "score": 0.0, "answer": "Catso, Dibbins, Anglebert Dinkherhump, and Michelle Davis (4 reviewers) mention the ear cups being small.", "final_url": null, "error": null, "invalid_reasons": []}

@@ -1,0 +1,73 @@
+{
+    "id": "d20898be-796d-4c56-a7ce-f6f9ea3364f5",
+    "started_at": "2026-12-09T14:29:55.513984",
+    "updated_at": "2026-12-09T21:26:53.145172",
+    "finished_at": "2026-12-09T21:26:53.145172",
+    "n_total_trials": 30,
+    "stats": {
+        "n_completed_trials": 30,
+        "n_errored_trials": 3,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "penguin__deepseek-flash__tasks": {
+                "n_trials": 27,
+                "n_errors": 3,
+                "metrics": [
+                    {
+                        "mean": 0.5333333333333333
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "shopping-270__gAaCBLT",
+                            "shopping-159__Sx9LcFW",
+                            "shopping-227__ModLhH9",
+                            "shopping-239__HhtKbQw",
+                            "shopping-023__NxFFmud",
+                            "shopping-189__xxERiCL",
+                            "shopping-275__qpMyN8h",
+                            "shopping-269__DhkkWER",
+                            "shopping-238__5khyiEw",
+                            "shopping-261__s39Gezk",
+                            "shopping-188__gq2rgDE",
+                            "shopping-226__VmTzgw7",
+                            "shopping-232__WM22fRg",
+                            "shopping-274__jCR2wde",
+                            "shopping-260__SQH77KJ",
+                            "shopping-164__pUvmoL6"
+                        ],
+                        "0.0": [
+                            "shopping-147__NykSsUT",
+                            "shopping-284__rsmqY63",
+                            "shopping-141__GStEX8K",
+                            "shopping-279__Dq28uJL",
+                            "shopping-163__npvv38X",
+                            "shopping-125__rfh7hVq",
+                            "shopping-158__cGBRv3x",
+                            "shopping-285__twhttSG",
+                            "shopping-124__ZZrur6i",
+                            "shopping-142__Fuc6oMv",
+                            "shopping-146__5C7EPuW"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "shopping-231__hCA5ke2",
+                        "shopping-021__gyLWAb4",
+                        "shopping-280__ynbQaKz"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 23650564,
+        "n_cache_tokens": 22924288,
+        "n_output_tokens": 382582,
+        "cost_usd": null
+    }
+}
