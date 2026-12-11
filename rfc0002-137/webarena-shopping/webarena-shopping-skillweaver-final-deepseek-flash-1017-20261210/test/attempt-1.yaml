@@ -8,7 +8,7 @@
   n_input_tokens: 1137374
   n_cache_tokens: 1075072
   n_output_tokens: 9002
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-021/shopping-021__kPvqHmB/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-021/shopping-021__kPvqHmB/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-002-wa23"
@@ -19,7 +19,7 @@
   n_input_tokens: 1040237
   n_cache_tokens: 982272
   n_output_tokens: 7760
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-023/shopping-023__ZvchEGY/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-023/shopping-023__ZvchEGY/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-003-wa124"
@@ -30,7 +30,7 @@
   n_input_tokens: 2150325
   n_cache_tokens: 2062336
   n_output_tokens: 32706
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-124/shopping-124__jPzQT8c/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-124/shopping-124__jPzQT8c/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-004-wa125"
@@ -41,7 +41,7 @@
   n_input_tokens: 2658929
   n_cache_tokens: 2565376
   n_output_tokens: 40485
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-125/shopping-125__ogV2HFS/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-125/shopping-125__ogV2HFS/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-005-wa141"
@@ -52,7 +52,7 @@
   n_input_tokens: 2252310
   n_cache_tokens: 2175872
   n_output_tokens: 32396
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-141/shopping-141__farBSjB/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-141/shopping-141__farBSjB/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-006-wa142"
@@ -63,7 +63,7 @@
   n_input_tokens: 2705717
   n_cache_tokens: 2636288
   n_output_tokens: 51113
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-142/shopping-142__NjXhw73/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-142/shopping-142__NjXhw73/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-007-wa146"
@@ -74,7 +74,7 @@
   n_input_tokens: 1759858
   n_cache_tokens: 1684352
   n_output_tokens: 12690
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-146/shopping-146__AysUwas/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-146/shopping-146__AysUwas/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-008-wa147"
@@ -85,7 +85,7 @@
   n_input_tokens: 2926672
   n_cache_tokens: 2851200
   n_output_tokens: 47262
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-147/shopping-147__UPHFyuh/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-147/shopping-147__UPHFyuh/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-009-wa158"
@@ -96,7 +96,7 @@
   n_input_tokens: 2217730
   n_cache_tokens: 2126848
   n_output_tokens: 20164
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-158/shopping-158__4zx5qUV/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-158/shopping-158__4zx5qUV/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-010-wa159"
@@ -107,7 +107,7 @@
   n_input_tokens: 3355647
   n_cache_tokens: 3245056
   n_output_tokens: 31552
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-159/shopping-159__cmZ58dy/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-159/shopping-159__cmZ58dy/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-011-wa163"
@@ -118,7 +118,7 @@
   n_input_tokens: 985667
   n_cache_tokens: 932864
   n_output_tokens: 5697
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-163/shopping-163__yrhATo7/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-163/shopping-163__yrhATo7/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-012-wa164"
@@ -129,7 +129,7 @@
   n_input_tokens: 696639
   n_cache_tokens: 644864
   n_output_tokens: 3257
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-164/shopping-164__wm9M5eU/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-164/shopping-164__wm9M5eU/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-013-wa188"
@@ -140,7 +140,7 @@
   n_input_tokens: 584912
   n_cache_tokens: 539008
   n_output_tokens: 3183
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-188/shopping-188__qC8oM8Y/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-188/shopping-188__qC8oM8Y/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-014-wa189"
@@ -151,7 +151,7 @@
   n_input_tokens: 997834
   n_cache_tokens: 927232
   n_output_tokens: 3838
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-189/shopping-189__3yAy3Th/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-189/shopping-189__3yAy3Th/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-015-wa226"
@@ -162,7 +162,7 @@
   n_input_tokens: 3716198
   n_cache_tokens: 3632640
   n_output_tokens: 29743
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-226-rerun1/shopping-226__8atMrHn/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-226-rerun1/shopping-226__8atMrHn/agent/penguin/traces"
   error_reason: "the Agent reached the 900 s limit"
 - source:
     - benchmark_id: "webarena-shopping-test"
@@ -174,7 +174,7 @@
   n_input_tokens: 567877
   n_cache_tokens: 501504
   n_output_tokens: 3456
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-227/shopping-227__6isFYFb/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-227/shopping-227__6isFYFb/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-017-wa231"
@@ -185,7 +185,7 @@
   n_input_tokens: 1078688
   n_cache_tokens: 1007616
   n_output_tokens: 2757
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-231/shopping-231__JwEnc59/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-231/shopping-231__JwEnc59/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-018-wa232"
@@ -196,7 +196,7 @@
   n_input_tokens: 747911
   n_cache_tokens: 699520
   n_output_tokens: 3216
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-232/shopping-232__LN2VdTZ/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-232/shopping-232__LN2VdTZ/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-019-wa238"
@@ -207,7 +207,7 @@
   n_input_tokens: 920241
   n_cache_tokens: 849792
   n_output_tokens: 3932
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-238/shopping-238__7uSWCrh/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-238/shopping-238__7uSWCrh/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-020-wa239"
@@ -218,7 +218,7 @@
   n_input_tokens: 745817
   n_cache_tokens: 673920
   n_output_tokens: 2964
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-239/shopping-239__U2f4DDc/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-239/shopping-239__U2f4DDc/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-021-wa260"
@@ -229,7 +229,7 @@
   n_input_tokens: 408478
   n_cache_tokens: 362496
   n_output_tokens: 2231
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-260/shopping-260__Vp8EFQN/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-260/shopping-260__Vp8EFQN/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-022-wa261"
@@ -240,7 +240,7 @@
   n_input_tokens: 865941
   n_cache_tokens: 795648
   n_output_tokens: 2876
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-261/shopping-261__ayfZWqS/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-261/shopping-261__ayfZWqS/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-023-wa269"
@@ -251,7 +251,7 @@
   n_input_tokens: 1123320
   n_cache_tokens: 1063424
   n_output_tokens: 10071
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-269/shopping-269__U9iF78W/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-269/shopping-269__U9iF78W/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-024-wa270"
@@ -262,7 +262,7 @@
   n_input_tokens: 1108023
   n_cache_tokens: 1034112
   n_output_tokens: 5746
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-270/shopping-270__KuJpfTc/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-270/shopping-270__KuJpfTc/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-025-wa274"
@@ -273,7 +273,7 @@
   n_input_tokens: 311074
   n_cache_tokens: 266240
   n_output_tokens: 1435
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-274/shopping-274__CScEbBH/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-274/shopping-274__CScEbBH/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-026-wa275"
@@ -284,7 +284,7 @@
   n_input_tokens: 456371
   n_cache_tokens: 398336
   n_output_tokens: 1954
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-275/shopping-275__toEWo9L/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-275/shopping-275__toEWo9L/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-027-wa279"
@@ -295,7 +295,7 @@
   n_input_tokens: 5917145
   n_cache_tokens: 5806976
   n_output_tokens: 57495
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-279/shopping-279__ZrK8ccB/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-279/shopping-279__ZrK8ccB/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-028-wa280"
@@ -306,7 +306,7 @@
   n_input_tokens: 1583885
   n_cache_tokens: 1498752
   n_output_tokens: 25334
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-280/shopping-280__qa8QJEa/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-280/shopping-280__qa8QJEa/agent/penguin/traces"
 - source:
     - benchmark_id: "webarena-shopping-test"
       task_id: "CASE-029-wa284"
@@ -317,7 +317,7 @@
   n_input_tokens: 5670724
   n_cache_tokens: 5563136
   n_output_tokens: 49270
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-284/shopping-284__uL29qMY/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-284/shopping-284__uL29qMY/agent/penguin/traces"
   error_reason: "the Agent reached the 900 s limit"
 - source:
     - benchmark_id: "webarena-shopping-test"
@@ -329,4 +329,4 @@
   n_input_tokens: 3800614
   n_cache_tokens: 3698176
   n_output_tokens: 33473
-  trace_filepath: "webarena-shopping-records/records/m137/m137-r1-final-shopping-285/shopping-285__GEVHj35/agent/penguin/traces"
+  trace_filepath: "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2/records/m137/m137-r1-final-shopping-285/shopping-285__GEVHj35/agent/penguin/traces"

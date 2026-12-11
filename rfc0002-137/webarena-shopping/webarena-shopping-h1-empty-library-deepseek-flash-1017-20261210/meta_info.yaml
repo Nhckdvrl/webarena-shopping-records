@@ -1,6 +1,6 @@
 experiment_id: "webarena-shopping-h1-empty-library-deepseek-flash-1017-20261210"
 status: "draft"
-submit_time: "2026-12-11T02:39:41Z"
+submit_time: "2026-12-11T02:32:03Z"
 harness_name: "PenguinHarness"
 harness_version: "0.2.21"
 harness_setting:
@@ -23,6 +23,8 @@ references:
   - "https://arxiv.org/abs/2504.07079"
   - "https://github.com/OSU-NLP-Group/SkillWeaver"
   - "https://github.com/Prism-Shadow/penguin-harness-community/issues/137"
+  - "https://github.com/Nhckdvrl/webarena-shopping/tree/d8cd667a2d490c70d15e5b5ebca5a4bfb10a675e"
+  - "https://github.com/Nhckdvrl/webarena-shopping-records/tree/d0cd6b6538476f2b05a87cfcf9f5d9cff5ed6df2"
 author:
   name: "Nhckdvrl"
   homepage: "https://github.com/Nhckdvrl"
