@@ -1,0 +1,52 @@
+penguin-server started: http://localhost:46495
+Data root: /opt/penguin-bench/home
+SQLite: /opt/penguin-bench/home/web.db
+Web dist: /opt/penguin-bench/npm/lib/node_modules/@prismshadow/penguin-cli/node_modules/@prismshadow/penguin-server/web-dist
+[server] harness image copied into /opt/penguin-bench/home (v0.2.21)
+Agent CLI: /opt/penguin-bench/home/bin/penguin -> /opt/penguin-bench/npm/lib/node_modules/@prismshadow/penguin-cli/dist/penguin.js (own-entry)
+[plugins] module @penguinharness/multimodal-tools: listed for default_project (preinstalled, once for a Project created before it)
+[plugins] module @penguinharness/storage: listed for default_project (preinstalled, once for a Project created before it)
+[plugins] module @penguinharness/task-manager: listed for default_project (preinstalled, once for a Project created before it)
+[rsi-workbench] default_project: installed rsi-workbench on default_agent, which had no benchmark workbench (once; removing it later is not undone)
+[plugins] module @penguinharness/agent-state-git: listed for default_project (preinstalled)
+[agent-state-git] git 2.56.1 from bundled linux-x64
+[agent-state] agent-state-git: git 2.56.1 (dugite) records Agent State versions
+GET /api/projects/default_project/usage 200 13ms
+GET /api/projects/default_project/usage 200 27ms
+POST /api/auth/login 200 218ms
+POST /api/auth/login 200 221ms
+POST /api/builtin-browser/extension/pairings 200 2ms
+POST /api/builtin-browser/extension/pairings 200 3ms
+POST /api/builtin-browser/extension/pair 200 46ms
+POST /api/builtin-browser/extension/pair 200 47ms
+POST /api/projects/default_project/agents/default_agent/sessions 201 84ms
+POST /api/projects/default_project/agents/default_agent/sessions 201 86ms
+PATCH /api/sessions/session-2026-12-10-22-25-07-5f43c9b7 200 34ms
+PATCH /api/sessions/session-2026-12-10-22-25-07-5f43c9b7 200 35ms
+GET /api/sessions/session-2026-12-10-22-25-07-5f43c9b7/stream 200 4ms
+GET /api/sessions/session-2026-12-10-22-25-07-5f43c9b7/stream 200 5ms
+POST /api/sessions/session-2026-12-10-22-25-07-5f43c9b7/tasks 202 45ms
+POST /api/sessions/session-2026-12-10-22-25-07-5f43c9b7/tasks 202 46ms
+GET /api/builtin-browser/status 200 2ms
+GET /api/builtin-browser/status 200 3ms
+POST /api/builtin-browser/tabs/active/navigate 200 406ms
+POST /api/builtin-browser/tabs/active/navigate 200 407ms
+POST /api/builtin-browser/tabs/active/exec 200 1133ms
+POST /api/builtin-browser/tabs/active/exec 200 1134ms
+POST /api/builtin-browser/tabs/active/exec 200 1117ms
+POST /api/builtin-browser/tabs/active/exec 200 1118ms
+POST /api/builtin-browser/tabs/active/type 200 5769ms
+POST /api/builtin-browser/tabs/active/type 200 5770ms
+POST /api/builtin-browser/tabs/active/exec 200 1121ms
+POST /api/builtin-browser/tabs/active/exec 200 1122ms
+POST /api/builtin-browser/tabs/active/exec 200 1101ms
+POST /api/builtin-browser/tabs/active/exec 200 1102ms
+POST /api/builtin-browser/tabs/active/exec 200 1128ms
+POST /api/builtin-browser/tabs/active/exec 200 1129ms
+GET /api/builtin-browser/tabs 200 2ms
+GET /api/builtin-browser/tabs 200 3ms
+GET /api/projects/default_project/usage 200 6ms
+GET /api/projects/default_project/usage 200 7ms
+GET /api/projects/default_project/usage 200 6ms
+GET /api/projects/default_project/usage 200 7ms
+Received SIGTERM, shutting down…

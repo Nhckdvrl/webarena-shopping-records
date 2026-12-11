@@ -1,0 +1,1 @@
+{"task_id": 285, "status": "scored", "valid": true, "score": 0.0, "answer": null, "final_url": "http://localhost:7770/video-games.html?p=74", "error": null, "invalid_reasons": []}

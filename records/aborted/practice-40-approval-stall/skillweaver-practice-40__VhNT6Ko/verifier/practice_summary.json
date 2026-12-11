@@ -1,0 +1,16 @@
+{
+ "target_states": [
+  "target-sw_target-agent-state.tar.gz"
+ ],
+ "snapshots": [
+  "v1.tar.gz",
+  "v2.tar.gz"
+ ],
+ "libraries": [
+  "library-sw_target"
+ ],
+ "apis": [
+  "search_products_by_keyword.mjs"
+ ],
+ "iteration_dirs": 4
+}

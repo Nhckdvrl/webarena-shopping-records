@@ -1,0 +1,10 @@
+time: "2026-12-11T02:26:31Z"
+score_mean: 61.11
+score_std: 1.92
+pass@k: 70.0
+n_attempt: 3
+cost: 0.782
+duration_ms: 8883333.3
+n_input_tokens: 57078204
+n_cache_tokens: 54922197
+n_output_tokens: 554880

@@ -1,0 +1,1 @@
+Search the store for "coffee" and order the results from cheapest to most expensive. Keep only products priced at $20.00 or less, open them in price order until you have read three of them, then report those three best-rated products with their title, price, star rating and number of reviews, and say which one is both the cheapest and well rated.

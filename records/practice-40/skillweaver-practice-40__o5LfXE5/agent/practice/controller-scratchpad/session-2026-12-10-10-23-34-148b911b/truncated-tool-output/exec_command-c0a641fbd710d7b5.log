@@ -1,0 +1,252 @@
+=== RES 51 status completed 711
+{"ok":true,"result":{"empty":false,"item_count":3,"items":[{"name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","quantity":1,"variant":"","price":"$0.24","subtotal":"$0.24"},{"name":"Elegant Comfort Premium Quality Heavy Weight Micromink Sherpa-Backing Reversible Down Alternative Micro-Suede 3-Piece Comforter Set, King, Grey","quantity":1,"variant":"Color / Black / Size / Full","price":"$1.01","subtotal":"$1.01"},{"name":"Hirsh Industries 22\" Deep Vertical File Cabinet 2-Drawer Letter Size Black, 17890","quantity":1,"variant":"","price":"$4.74","subtotal":"$4.74"}],"totals":{"subtotal":"$5.99","shipping":"$15.00","order_total":"$20.99"}}}
+
+
+=== RES 57 status completed 4438
+{"ok":true,"result":{"keyword":"tea","sort":"price_low","total_matches":3101,"shown_from":1,"shown_to":12,"amount_text":"Items 1-12 of 3101","next_page":"/catalogsearch/result/index/?p=2&product_list_dir=asc&product_list_order=price&q=tea","products":[{"name":"Hirsh Industries 22\" Deep Vertical File Cabinet 2-Drawer Letter Size Black, 17890","price":"$4.74","address":"http://localhost:7770/hirsh-industries-22-deep-vertical-file-cabinet-2-drawer-letter-size-black-17890.html"},{"name":"Elegant Comfort Premium Quality Heavy Weight Micromink Sherpa-Backing Reversible Down Alternative Micro-Suede 3-Piece Comforter Set, King, Grey","price":"$1.01","address":"http://localhost:7770/elegant-comfort-premium-quality-heavy-weight-micromink-sherpa-backing-reversible-down-alternative-micro-suede-3-piece-comforter-set-king-grey.html"},{"name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","price":"$0.24","address":"http://localhost:7770/kool-aid-unsweetened-caffeine-free-tropical-punch-zero-calories-powdered-drink-mix-1-count-pitcher-packet.html"},{"name":"F_Gotal Women Summer Sundress Boho Plain Midi Dress High Waist Empire Lace Dress Hollow Out 3/4 Sleeve Swing Sundress","price":"$0.48","address":"http://localhost:7770/f-gotal-women-summer-sundress-boho-plain-midi-dress-high-waist-empire-lace-dress-hollow-out-3-4-sleeve-swing-sundress.html"},{"name":"UOFOCO Summer Dress Fashion Womens Mini Dress Sexy Bodycon Short Sleeve Party Business Style Pencil","price":"$0.99","address":"http://localhost:7770/uofoco-summer-dress-fashion-womens-mini-dress-sexy-bodycon-short-sleeve-party-business-style-pencil.html"},{"name":"Save The Bees Candy Tote Bag Sugar Fruit Basket Food Snack Handbag For Halloween Holiday Party","price":"$1.02","address":"http://localhost:7770/save-the-bees-candy-tote-bag-sugar-fruit-basket-food-snack-handbag-for-halloween-holiday-party.html"},{"name":"Honest Tea Organic Fair Trade Half Tea & Half Lemonade Gluten Free, 16.9 fl oz","price":"$1.32","address":"http://localhost:7770/honest-tea-organic-fair-trade-half-tea-half-lemonade-gluten-free-16-9-fl-oz.html"},{"name":"Womens Wedge Sandals Classic Fashion Slippers, Comfortable and Breathable Wear-Resistant Beach Shoes Indoor and Outdoor","price":"$1.35","address":"http://localhost:7770/womens-wedge-sandals-classic-fashion-slippers-comfortable-and-breathable-wear-resistant-beach-shoes-indoor-and-outdoor.html"},{"name":"Fashion Women's Low Top Sneaker Lace-Up Slip On Shoes Classic Casual Shoes for Walking Womens Shoes Wear-Resistant Soft Outdoor Shoes","price":"$1.38","address":"http://localhost:7770/fashion-women-s-low-top-sneaker-lace-up-slip-on-shoes-classic-casual-shoes-for-walking-womens-shoes-wear-resistant-soft-outdoor-shoes.html"},{"name":"Hydrocolloid Acne Patches, Acne Spot Treatment for Blemishes and Zit with Tea Tree Oil, Calendula Oil for Face, Vegan, Cruelty Free Certified","price":"$1.39","address":"http://localhost:7770/hydrocolloid-acne-patches-acne-spot-treatment-for-blemishes-and-zit-with-tea-tree-oil-calendula-oil-for-face-vegan-cruelty-free-certified.html"},{"name":"Monbof Women's Summer Sandals Casual Choes Flat Heel Elegant Roman Sandals Beach Shoes Women's High Tea Wedge Sandal Wedge","price":"$1.59","address":"http://localhost:7770/monbof-women-s-summer-sandals-casual-choes-flat-heel-elegant-roman-sandals-beach-shoes-women-s-high-tea-wedge-sandal-wedge.html"},{"name":"Rose and Ivy Spiced Tea Mix - Traditional Southern Style - 16 Ounce","price":"$1.59","address":"http://localhost:7770/rose-and-ivy-spiced-tea-mix-traditional-southern-style-16-ounce.html"},{"name":"QQCute Bath Bombs Kit Best Family Spa Set, Pack of 18 Bath Fizzies with Natural Ingredients for Moisturizing Dry Skin, Including 3 Organic Dried Flower Petals Bags, Add to Bubble Bath","price":"$1.62","address":"http://localhost:7770/qqcute-bath-bombs-kit-best-family-spa-set-pack-of-18-bath-fizzies-with-natural-ingredients-for-moisturizing-dry-skin-including-3-organic-dried-flower-petals-bags-add-to-bubble-bath.html"},{"name":"Arizona Zero Sugar Lemon Iced Tea Powdered Drink Mix Sticks, 10 ct. Box","price":"$1.73","address":"http://localhost:7770/arizona-zero-sugar-lemon-iced-tea-powdered-drink-mix-sticks-10-ct-box.html"},{"name":"Oatly Barista Edition Oatmilk, 32 Fl Oz","price":"$1.94","address":"http://localhost:7770/oatly-barista-edition-oatmilk-32-fl-oz.html"}]}}
+
+
+=== RES 73 status completed 2988
+status: success   tab: 837451539
+return: {"cart_rows":["Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","Elegant Comfort Premium Quality Heavy Weight Micromink Sherpa-Backing Reversible Down Alternative Micro-Suede 3-Piece Comforter Set, King, Grey","Hirsh Industries 22\" Deep Vertical File Cabinet 2-Drawer Letter Size Black, 17890"],"search_amount":"Items 1-12 of 3101","grid_tiles":12,"candidates":5,"pages":[{"search_tile_name":"Honest Tea Organic Fair Trade Half Tea & Half Lemonade Gluten Free, 16.9 fl oz","tile_price":"$1.32","page_name":"Honest Tea Organic Fair Trade Half Tea & Half Lemonade Gluten Free, 16.9 fl oz","page_price":"$1.32","page_price_value":1.32,"title_has_tea_word":true,"status":200,"has_option_radios":false,"url":"http://localhost:7770/honest-tea-organic-fair-trade-half-tea-half-lemonade-gluten-free-16-9-fl-oz.html"},{"search_tile_name":"Hydrocolloid Acne Patches, Acne Spot Treatment for Blemishes and Zit with Tea Tree Oil, Calendula Oil for Face, Vegan, Cruelty Free Certified","tile_price":"$1.39","page_name":"Hydrocolloid Acne Patches, Acne Spot Treatment for Blemishes and Zit with Tea Tree Oil, Calendula Oil for Face, Vegan, Cruelty Free Certified","page_price":"$1.39","page_price_value":1.39,"title_has_tea_word":true,"status":200,"has_option_radios":true,"url":"http://localhost:7770/hydrocolloid-acne-patches-acne-spot-treatment-for-blemishes-and-zit-with-tea-tree-oil-calendula-oil-for-face-vegan-cruelty-free-certified.html"},{"search_tile_name":"Monbof Women's Summer Sandals Casual Choes Flat Heel Elegant Roman Sandals Beach Shoes Women's High Tea Wedge Sandal Wedge","tile_price":"$1.59","page_name":"Monbof Women's Summer Sandals Casual Choes Flat Heel Elegant Roman Sandals Beach Shoes Women's High Tea Wedge Sandal Wedge","page_price":"$1.59","page_price_value":1.59,"title_has_tea_word":true,"status":200,"has_option_radios":true,"url":"http://localhost:7770/monbof-women-s-summer-sandals-casual-choes-flat-heel-elegant-roman-sandals-beach-shoes-women-s-high-tea-wedge-sandal-wedge.html"},{"search_tile_name":"Rose and Ivy Spiced Tea Mix - Traditional Southern Style - 16 Ounce","tile_price":"$1.59","page_name":"Rose and Ivy Spiced Tea Mix - Traditional Southern Style - 16 Ounce","page_price":"$1.59","page_price_value":1.59,"title_has_tea_word":true,"status":200,"has_option_radios":false,"url":"http://localhost:7770/rose-and-ivy-spiced-tea-mix-traditional-southern-style-16-ounce.html"},{"search_tile_name":"Arizona Zero Sugar Lemon Iced Tea Powdered Drink Mix Sticks, 10 ct. Box","tile_price":"$1.73","page_name":"Arizona Zero Sugar Lemon Iced Tea Powdered Drink Mix Sticks, 10 ct. Box","page_price":"$1.73","page_price_value":1.73,"title_has_tea_word":true,"status":200,"has_option_radios":false,"url":"http://localhost:7770/arizona-zero-sugar-lemon-iced-tea-powdered-drink-mix-sticks-10-ct-box.html"}]}
+diff: 0 elements changed
+note: No visible change on the page.
+
+
+=== RES 88 status completed 1407
+export async function run({ product_names, quantity, variant }) {
+  const names = String(product_names)
+    .split(/[\n;]+/)
+    .map((part) => part.trim())
+    .filter((part) => part.length > 0);
+  if (names.length === 0) throw new Error("product_names lists no product title");
+  const units = quantity === undefined ? 1 : quantity;
+  if (!Number.isInteger(units) || units < 1) {
+    throw new Error(`quantity must be a whole number of at least 1, got ${JSON.stringify(quantity)}`);
+  }
+  const wantedVariant = variant === undefined ? "" : variant;
+  const items = names.map((name) => ({ name: name, quantity: units, variant: wantedVariant }));
+  browser.open("/");
+  const raw = browser.exec(pageScript(items), { timeout: "120s" });
+  const out = typeof raw === "string" ? JSON.parse(raw) : raw;
+  if (out.unresolved !== undefined) {
+    const detail = out.unresolved.map((entry) =>
+      entry.candidates.length > 0
+        ? `${entry.requested} (closest search results: ${entry.candidates.join(" | ")})`
+        : `${entry.requested} (the search returned nothing)`,
+    );
+    throw new Error(`nothing was added, no product matched: ${detail.join("; ")}`);
+  }
+  return { added: out.added, cart: out.cart };
+}
+
+runApi(import.meta.url, meta, run);
+=====
+98:  browser.open("/checkout/cart");
+99:  browser.waitFor(
+103:  const raw = browser.exec(pageScript(name_filter === undefined ? "" : name_filter));
+
+
+=== RES 94 status completed 9013
+    80	  return norm(value).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    81	};
+    82	const load = async function (path) {
+    83	  const response = await fetch(path, { credentials: "include" });
+    84	  const text = await response.text();
+    85	  return { status: response.status, html: text, doc: new DOMParser().parseFromString(text, "text/html") };
+    86	};
+    87	const searchTitles = async function (query) {
+    88	  const page = await load("/catalogsearch/result/?q=" + encodeURIComponent(query));
+    89	  const seen = {};
+    90	  const found = [];
+    91	  const links = page.doc.querySelectorAll("li.product-item .product-item-link");
+    92	  for (let i = 0; i < links.length; i = i + 1) {
+    93	    const href = links[i].getAttribute("href");
+    94	    if (!href || seen[href]) continue;
+    95	    seen[href] = true;
+    96	    found.push({ name: norm(links[i].textContent), href: href });
+    97	  }
+    98	  return found;
+    99	};
+   100	const resolveTitle = async function (name) {
+   101	  const target = keyOf(name);
+   102	  const words = target.split(" ").filter(function (word) { return word.length > 0; });
+   103	  const queries = [name, words.slice(0, 5).join(" "), words.slice(0, 3).join(" ")];
+   104	  const seenHref = {};
+   105	  const candidates = [];
+   106	  const triedQuery = {};
+   107	  let match = null;
+   108	  for (let q = 0; q < queries.length && !match; q = q + 1) {
+   109	    const query = norm(queries[q]);
+   110	    if (!query || triedQuery[query]) continue;
+   111	    triedQuery[query] = true;
+   112	    const found = await searchTitles(query);
+   113	    for (let i = 0; i < found.length; i = i + 1) {
+   114	      if (seenHref[found[i].href]) continue;
+   115	      seenHref[found[i].href] = true;
+   116	      candidates.push(found[i]);
+   117	    }
+   118	    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+   119	      if (keyOf(candidates[i].name) === target) match = candidates[i];
+   120	    }
+   121	    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+   122	      if (keyOf(candidates[i].name).indexOf(target) !== -1) match = candidates[i];
+   123	    }
+   124	  }
+   125	  const names = [];
+   126	  for (let i = 0; i < candidates.length && i < 5; i = i + 1) names.push(candidates[i].name);
+   127	  return { match: match, candidates: names };
+   128	};
+   129	const optionLabel = function (html, value) {
+   130	  const at = html.indexOf('"' + value + '":{"prices"');
+   131	  if (at < 0) return "";
+   132	  const nameAt = html.indexOf('"name":"', at);
+   133	  if (nameAt < 0 || nameAt - at > 400) return "";
+   134	  let i = nameAt + 8;
+   135	  let out = "";
+   136	  while (i < html.length) {
+   137	    const ch = html.charAt(i);
+   138	    if (ch === "\\\\") {
+   139	      out += html.charAt(i + 1);
+   140	      i = i + 2;
+   141	      continue;
+   142	    }
+   143	    if (ch === '"') break;
+   144	    out += ch;
+   145	    i = i + 1;
+   146	  }
+   147	  return norm(out);
+   148	};
+   149	const chooseOptions = function (form, html, variant) {
+   150	  const chosen = [];
+   151	  const wantKey = variant ? keyOf(variant) : "";
+   152	  const order = [];
+   153	  const groups = {};
+   154	  const fields = form.querySelectorAll('select[name^="options["], input[type=radio][name^="options["]');
+   155	  for (let i = 0; i < fields.length; i = i + 1) {
+   156	    const field = fields[i];
+   157	    const name = field.getAttribute("name");
+   158	    if (!groups[name]) {
+   159	      groups[name] = [];
+   160	      order.push(name);
+   161	    }
+   162	    if (field.tagName === "SELECT") {
+   163	      for (let j = 0; j < field.options.length; j = j + 1) {
+   164	        const option = field.options[j];
+   165	        if (!option.value) continue;
+   166	        groups[name].push({ value: option.value, label: norm(option.textContent), checked: option.selected });
+   167	      }
+   168	    } else {
+   169	      const label = optionLabel(html, field.value) || field.value;
+   170	      groups[name].push({ value: field.value, label: label, checked: field.checked });
+   171	    }
+   172	  }
+   173	  for (let i = 0; i < order.length; i = i + 1) {
+   174	    const options = groups[order[i]];
+   175	    let pick = null;
+   176	    if (wantKey) {
+   177	      for (let j = 0; j < options.length; j = j + 1) {
+   178	        if (keyOf(options[j].label) === wantKey || keyOf(options[j].value) === wantKey) {
+   179	          pick = options[j];
+   180	          break;
+   181	        }
+   182	      }
+   183	    }
+   184	    if (!pick) {
+   185	      for (let j = 0; j < options.length; j = j + 1) {
+   186	        if (options[j].checked) {
+   187	          pick = options[j];
+   188	          break;
+   189	        }
+   190	      }
+   191	    }
+   192	    if (!pick && options.length > 0) pick = options[0];
+   193	    if (pick) chosen.push({ name: order[i], value: pick.value, label: pick.label });
+   194	  }
+   195	  return chosen;
+   196	};
+   197	const readCartRows = function (doc) {
+   198	  const rows = [];
+   199	  const trs = doc.querySelectorAll("tr.item-info");
+   200	  for (let i = 0; i < trs.length; i = i + 1) {
+   201	    const tr = trs[i];
+   202	    const nameEl = tr.querySelector(".product-item-name");
+   203	    const qtyEl = tr.querySelector("input.qty");
+   204	    const options = tr.querySelectorAll("dl.item-options dt, dl.item-options dd");
+   205	    const parts = [];
+   206	    for (let j = 0; j < options.length; j = j + 1) {
+   207	      const text = norm(options[j].textContent);
+   208	      if (options[j].tagName === "DT" || parts.length === 0) parts.push(text);
+   209	      else parts.push(parts.pop() + " / " + text);
+   210	    }
+   211	    let priceEl = tr.querySelector(".subtotal .price");
+   212	    if (!priceEl) priceEl = tr.querySelector(".price");
+   213	    rows.push({
+   214	      name: norm(nameEl ? nameEl.textContent : ""),
+   215	      quantity: qtyEl ? Number(qtyEl.value) : null,
+   216	      variant: parts.join(" / "),
+   217	      subtotal: norm(priceEl ? priceEl.textContent : "")
+   218	    });
+   219	  }
+   220	  return rows;
+   221	};
+   222	const addOne = async function (item, target) {
+   223	  const url = new URL(target.href, location.origin);
+   224	  const page = await load(url.pathname + url.search);
+   225	  const form = page.doc.querySelector("form#product_addtocart_form");
+   226	  if (!form) throw new Error("no add-to-cart form on " + url.pathname);
+   227	  const body = new URLSearchParams();
+   228	  const product = form.querySelector('input[name="product"]');
+   229	  const itemField = form.querySelector('input[name="item"]');
+   230	  const formKey = form.querySelector('input[name="form_key"]');
+   231	  body.append("product", product ? product.value : "");
+   232	  if (itemField) body.append("item", itemField.value);
+   233	  body.append("form_key", formKey ? formKey.value : "");
+   234	  body.append("qty", String(item.quantity));
+   235	  const options = chooseOptions(form, page.html, item.variant);
+   236	  const labels = [];
+   237	  for (let i = 0; i < options.length; i = i + 1) {
+   238	    body.append(options[i].name, options[i].value);
+   239	    labels.push(options[i].label || options[i].value);
+   240	  }
+   241	  const action = new URL(form.getAttribute("action"), location.origin);
+   242	  const response = await fetch(action.pathname + action.search, {
+   243	    method: "POST",
+   244	    credentials: "include",
+   245	    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+   246	    body: body.toString()
+   247	  });
+   248	  const text = await response.text();
+   249	  return { status: response.status, variant: labels.join(" / "), length: text.length };
+   250	};
+   251	const resolved = [];
+   252	const unresolved = [];
+   253	for (let i = 0; i < wanted.length; i = i + 1) {
+   254	  const found = await resolveTitle(wanted[i].name);
+   255	  if (found.match) resolved.push({ item: wanted[i], target: found.match });
+   256	  else unresolved.push({ requested: wanted[i].name, candidates: found.candidates });
+   257	}
+   258	if (unresolved.length > 0) return JSON.stringify({ unresolved: unresolved });
+   259	const added = [];
+   260	for (let i = 0; i < resolved.length; i = i + 1) {
+   261	  const entry = resolved[i];
+   262	  const result = await addOne(entry.item, entry.target);
+   263	  added.push({
+   264	    requested: entry.item.name,
+   265	    matched: entry.target.name,
+   266	    quantity: entry.item.quantity,
+   267	    variant: result.variant,
+   268	    status: result.status
+   269	  });
+   270	}
+   271	const cartPage = await load("/checkout/cart");
+   272	return JSON.stringify({ added: added, cart: readCartRows(cartPage.doc) });
+   273	`;
+   274	}
+   275	
+   276	export async function run({ product_names, quantity, variant }) {
+   277	  const names = String(product_names)
+   278	    .split(/[\n;]+/)
+   279	    .map((part) => part.trim())
+[file has 302 lines total; showing 80-279 — call again with offset to continue]
+

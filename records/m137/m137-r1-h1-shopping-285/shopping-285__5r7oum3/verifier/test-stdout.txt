@@ -1,0 +1,1 @@
+{"task_id": 285, "status": "scored", "valid": true, "score": 0.0, "answer": null, "final_url": "http://localhost:7770/catalogsearch/advanced/result/?name=&sku=&description=switch+games+storage&short_description=&price%5Bfrom%5D=&price%5Bto%5D=&price%5Bcurrency%5D=USD", "error": null, "invalid_reasons": []}

@@ -1,0 +1,1 @@
+In the Grocery & Gourmet Food department, order the products from cheapest to most expensive and find the cheapest product that has at least 10 reviews: report its title, its price, its star rating and its number of reviews.

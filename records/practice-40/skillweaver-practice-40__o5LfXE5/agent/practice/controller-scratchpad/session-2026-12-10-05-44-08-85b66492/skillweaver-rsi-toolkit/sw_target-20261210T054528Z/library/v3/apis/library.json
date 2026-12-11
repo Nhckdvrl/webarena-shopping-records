@@ -1,0 +1,25 @@
+{
+  "site": "http://localhost:7770",
+  "apis": {
+    "add_products_to_cart": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    },
+    "read_cart_contents": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": [
+        "iter_1"
+      ]
+    },
+    "remove_cart_items": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    }
+  }
+}

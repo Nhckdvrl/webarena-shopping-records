@@ -1,0 +1,1 @@
+{"task_id": 159, "status": "scored", "valid": true, "score": 1.0, "answer": null, "final_url": "http://localhost:7770/game-card-holder-storage-case-for-nintendo-switch-games-or-ps-vita-game-case-or-sd-memory-cards-black.html", "error": null, "invalid_reasons": []}

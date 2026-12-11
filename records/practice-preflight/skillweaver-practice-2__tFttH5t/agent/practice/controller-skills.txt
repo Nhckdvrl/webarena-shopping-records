@@ -1,0 +1,10 @@
+skills
+skills/browser-automation
+skills/browser-automation/SKILL.md
+skills/browser-automation/icon.svg
+skills/browser-automation/reference
+skills/skillweaver-rsi-toolkit
+skills/skillweaver-rsi-toolkit/SKILL.md
+skills/skillweaver-rsi-toolkit/icon.svg
+skills/skillweaver-rsi-toolkit/references
+skills/skillweaver-rsi-toolkit/scripts

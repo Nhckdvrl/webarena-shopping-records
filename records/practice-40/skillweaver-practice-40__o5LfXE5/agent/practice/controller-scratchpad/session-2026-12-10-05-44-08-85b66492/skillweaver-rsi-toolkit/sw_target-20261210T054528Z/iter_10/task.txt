@@ -1,0 +1,1 @@
+Use the store's Advanced Search to find products whose name contains "coffee" and whose price lies between $10.00 and $20.00, then report each match's title, price and product-page address along with how many matches the result page says there are in total.

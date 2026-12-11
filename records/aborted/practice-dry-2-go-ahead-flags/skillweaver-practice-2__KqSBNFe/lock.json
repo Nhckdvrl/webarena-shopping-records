@@ -1,0 +1,46 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "skillweaver-practice-2",
+        "type": "local",
+        "digest": "sha256:6de981109ec05514a2e551d107532b7d276e6ab5514b4180f5bcaa8c01e23610",
+        "source": "tasks",
+        "path": "practice/tasks/skillweaver-practice-2"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent_setup_timeout_multiplier": 2.5,
+    "agent": {
+        "name": "sw_practice:SkillWeaverPracticeAgent",
+        "model_name": "penguin-go/deepseek-flash",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "thinking": "medium",
+            "penguin_version": "0.2.21",
+            "run_timeout": "task",
+            "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+            "host_penguin_home": "<work>/penguin-home",
+            "plugin_package": "<work>/plugin/skillweaver-rsi-toolkit-0.1.0.tgz",
+            "plugin_sha256": "af5e84e34df9680b559b11a95752c9ba240c610ac6d70e8ffa9d6b9d00e884a4"
+        },
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false,
+        "environment_mode": "shared"
+    }
+}

@@ -1,0 +1,1 @@
+{"task_id": 164, "status": "scored", "valid": true, "score": 1.0, "answer": "\"Dry Uneven color\" (review titled \"Meh\"), plus the delivery complaint \"Those labial never came to me and I would like them again because I paid for them\" (review titled \"Yes\").", "final_url": null, "error": null, "invalid_reasons": []}

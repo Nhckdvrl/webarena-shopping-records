@@ -1,0 +1,1 @@
+Test the API find_cheapest_reviewed_product with the arguments {"department": "Electronics", "min_reviews": 5, "max_products": 12}

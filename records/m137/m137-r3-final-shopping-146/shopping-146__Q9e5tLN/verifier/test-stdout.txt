@@ -1,0 +1,1 @@
+{"task_id": 146, "status": "scored", "valid": true, "score": 0.0, "answer": "16\"x24\" (Mist) — the \"Mist 16*24\" size/colour configuration of the Forest Canvas Wall Art Print framed wall art on order 000000175 dated September 1, 2022", "final_url": null, "error": null, "invalid_reasons": []}

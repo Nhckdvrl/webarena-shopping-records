@@ -1,0 +1,9 @@
+experiment_id: sw_target-20261210T005048Z
+next_iteration: 1
+phase: practice-loop
+state_version: 2
+library_version: 2026.12.10.2
+h1_version: 1
+iterations:
+  0: { decision: explore, task: "search ginger, sort price asc, report name/price/reviews", judge: success, published: [search_products_by_keyword], state_version: 2 }
+notes: no Benchmark; practice only.

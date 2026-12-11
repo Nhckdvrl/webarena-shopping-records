@@ -1,0 +1,16 @@
+{
+  "iteration": 19,
+  "u": 0.14033482387971696,
+  "test_probability": 0.5,
+  "decision": "test",
+  "api": "find_cheapest_products",
+  "utilities": {
+    "add_cheapest_matches_within_budget": 2,
+    "add_products_to_cart": 0,
+    "find_cheapest_products": 5,
+    "read_product_details": 4,
+    "remove_cart_items": 1,
+    "search_products_by_keyword": 0
+  },
+  "has_params": true
+}

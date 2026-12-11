@@ -1,0 +1,1 @@
+Top up my shopping cart to a Subtotal of at least $45.00 without going over $55.00: from the store's cheapest products, add one unit each of the cheapest items that close the gap, at most 3 of them and none costing more than $15.00, then tell me what went in and my cart's Subtotal, Shipping and Order Total afterwards.

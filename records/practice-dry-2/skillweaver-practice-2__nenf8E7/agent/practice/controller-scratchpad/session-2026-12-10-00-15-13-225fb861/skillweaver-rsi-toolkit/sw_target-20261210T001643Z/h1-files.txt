@@ -1,0 +1,12 @@
+    AGENTS.md: 0b6a846dc89e242f2e875ec675152e5a01d251dc736b6b9bfdb511139300f1ee
+    memory/user/MEMORY.md: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    skills/browser-automation/SKILL.md: 28c7235bb4ac3a5ae79ccfd5bd7c5fa8f93af650e0eaacb58e48a683b75a57e0
+    skills/browser-automation/icon.svg: 53e34c71cbbeaa667c067300e261fa5822d302c69609842395b4974c8d6b3118
+    skills/browser-automation/reference/amazon-orders.md: df141efb55ae571958f95dddf4eb2b02ce7adea14f14764460b4a6f1cf93ba37
+    skills/browser-automation/reference/page-recipes.md: 8996942cf22ac3870a37839eb585954ae50190da6a7a838608c3ad84f346696f
+    skills/skillweaver-apis/SKILL.md: 7173b4a7efc30869dce6b7ee628d648f24fa5a4cbb158cc62a10f2a9bd07947f
+    skills/skillweaver-apis/apis/INDEX.md: 1a777306095bb924b840ef396b337f29c6c6dc72b34f8ef82c41f380c14ad104
+    skills/skillweaver-apis/apis/library.json: 17f55f4524400670a712b4913ff71d7915135b2cc65196582ab52c1d1075066e
+    skills/skillweaver-apis/apis/skillweaver-api.mjs: 0eff1f170e3c7f93d74f7e3ac4acec8e73e1f3d4d2b9eeb4f65140e30193935c
+    skills/skillweaver-apis/site.md: 20e91ef2643e301f22550c508967ee75773dceeb971d25715753d4b3dbb74c97
+    system_config.yaml: f61df03736b42d00017f1f510e392e4f38bec54fd018c7c26b8c8d0bb2f25959

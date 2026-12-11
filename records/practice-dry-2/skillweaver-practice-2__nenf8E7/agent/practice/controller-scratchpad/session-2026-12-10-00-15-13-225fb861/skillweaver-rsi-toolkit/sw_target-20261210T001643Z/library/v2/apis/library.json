@@ -1,0 +1,23 @@
+{
+  "site": "http://localhost:7770",
+  "apis": {
+    "add_cheapest_products": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    },
+    "add_product_to_cart": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    },
+    "search_products_by_price": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    }
+  }
+}

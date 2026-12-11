@@ -1,0 +1,23 @@
+{
+    "task": {
+        "path": "practice/tasks/skillweaver-practice-2",
+        "source": "tasks"
+    },
+    "trial_name": "skillweaver-practice-2__nenf8E7",
+    "trials_dir": "<work>/jobs/practice-dry-2",
+    "agent_setup_timeout_multiplier": 2.5,
+    "agent": {
+        "name": "sw_practice:SkillWeaverPracticeAgent",
+        "model_name": "penguin-go/deepseek-flash",
+        "kwargs": {
+            "thinking": "medium",
+            "penguin_version": "0.2.21",
+            "run_timeout": "task",
+            "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+            "host_penguin_home": "<work>/penguin-home",
+            "plugin_package": "<work>/plugin/skillweaver-rsi-toolkit-0.1.0.tgz",
+            "plugin_sha256": "af5e84e34df9680b559b11a95752c9ba240c610ac6d70e8ffa9d6b9d00e884a4"
+        }
+    },
+    "job_id": "e2d73d3d-d841-4ac4-b47e-cc52f23878d9"
+}

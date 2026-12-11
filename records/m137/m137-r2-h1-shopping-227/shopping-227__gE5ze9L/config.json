@@ -1,0 +1,22 @@
+{
+    "task": {
+        "path": "skillweaver/tasks/shopping-227",
+        "source": "tasks"
+    },
+    "trial_name": "shopping-227__gE5ze9L",
+    "trials_dir": "<work>/jobs/m137/m137-r2-h1-shopping-227",
+    "agent_setup_timeout_multiplier": 2.5,
+    "agent": {
+        "name": "penguin_agent:PenguinAgent",
+        "model_name": "penguin-go/deepseek-flash",
+        "kwargs": {
+            "thinking": "medium",
+            "penguin_version": "0.2.21",
+            "run_timeout": "task",
+            "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+            "host_penguin_home": "<work>/penguin-home",
+            "agent_state_tar": "<work>/sw137/h1-v1.tar.gz"
+        }
+    },
+    "job_id": "fe7099a8-43e4-4ef6-8bb4-8d80ce8c3f0e"
+}

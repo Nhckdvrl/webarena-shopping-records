@@ -1,0 +1,2 @@
+status: available · backend: chrome (Chrome 159 on Linux, extension 0.2.21)
+tabs: none

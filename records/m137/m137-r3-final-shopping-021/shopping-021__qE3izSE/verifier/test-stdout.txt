@@ -1,0 +1,1 @@
+{"task_id": 21, "status": "scored", "valid": true, "score": 0.0, "answer": "Dibbins (\"Cup for ears very small\") and Anglebert Dinkherhump (\"These are NOT over the ear cups. I got about half my ear into it…\"); more loosely, Catso and Michelle Davis also call the fit small (small ears / padding over ears).", "final_url": null, "error": null, "invalid_reasons": []}

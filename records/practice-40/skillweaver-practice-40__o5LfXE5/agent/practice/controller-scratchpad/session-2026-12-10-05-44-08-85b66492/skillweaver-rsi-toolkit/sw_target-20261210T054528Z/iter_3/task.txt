@@ -1,0 +1,1 @@
+Test the API read_product_details with the arguments {"product_title": "So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub"}

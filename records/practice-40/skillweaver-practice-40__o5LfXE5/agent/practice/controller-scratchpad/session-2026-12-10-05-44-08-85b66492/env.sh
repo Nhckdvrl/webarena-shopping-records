@@ -1,0 +1,10 @@
+export PROJECT_DIR=/opt/penguin-bench/home/projects/default_project
+export PROJECT_ID=default_project
+export T=$PROJECT_DIR/agents/sw_target
+export STATE=$T/agent_state
+export LIBRARY=$STATE/skills/skillweaver-apis
+export APIS=$LIBRARY/apis
+export SKILL_DIR=$PROJECT_DIR/agents/sw_controller/agent_state/skills/skillweaver-rsi-toolkit
+export TOOL="node $SKILL_DIR/scripts/skillweaver.mjs"
+export OUT=/opt/penguin-bench/home/projects/default_project/agents/sw_controller/scratchpad/session-2026-12-10-05-44-08-85b66492/skillweaver-rsi-toolkit/sw_target-20261210T054528Z
+export SITE=http://localhost:7770

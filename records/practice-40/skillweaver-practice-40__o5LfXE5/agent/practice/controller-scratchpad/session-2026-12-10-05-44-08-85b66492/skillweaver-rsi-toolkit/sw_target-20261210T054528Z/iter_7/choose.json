@@ -1,0 +1,1 @@
+{"iteration": 7, "u": 0.5010930106819935, "test_probability": 0.5, "decision": "explore", "api": null, "utilities": {"add_products_to_cart": 1, "find_cheapest_products": 5, "list_department_products": 5, "remove_cart_items": 1, "search_products_by_keyword": 2}}

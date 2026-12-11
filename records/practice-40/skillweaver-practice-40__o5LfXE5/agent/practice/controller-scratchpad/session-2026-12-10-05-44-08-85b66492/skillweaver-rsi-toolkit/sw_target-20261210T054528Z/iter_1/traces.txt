@@ -1,0 +1,1 @@
+/opt/penguin-bench/home/projects/default_project/agents/sw_target/traces/2026-12-10/session-2026-12-10-06-07-24-9120ed34_001.jsonl

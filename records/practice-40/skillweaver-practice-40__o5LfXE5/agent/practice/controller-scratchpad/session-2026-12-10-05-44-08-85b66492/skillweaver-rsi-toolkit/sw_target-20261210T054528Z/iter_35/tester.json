@@ -1,0 +1,12 @@
+{
+  "step_by_step_reasoning": "The API fills a cart from a keyword search, so its keyword must be a real catalog term; the page I have is the store home page whose Product Showcases list real products (Pre-baked Gingerbread House Kit $19.99, V8 +Energy $14.47, Elmwood Inn Fine Teas $19.36, Belle Of The Ball Sprinkle Mix $23.50, CocoWhip $15.62, and so on), so I take 'energy' as a new keyword that certainly exists on the site — the usage log shows only 'tea' was tried, so this exercises the search with a fresh term. The V8 +Energy title is also a good test of the whole-word, punctuation-and-case-insensitive title key: '+Energy' must normalise to the whole word 'energy'. count 2 keeps the batch small (the walk is charged per product page and per add) while still proving that more than one product goes in and that running_subtotal accumulates; the header badge shows 9 items, so 2 more is a cheap, harmless batch. max_price 20 sits above the $14.47 showcase energy product yet below pricier candidates such as the $23.50 sprinkle mix or $19.99 gingerbread kit, so a tile priced above the ceiling can end the walk with stopped_at; budget 25 is the same order of magnitude as two mid-priced products, so it can bind on the second add and report over_budget rather than silently pass. quantity 1 keeps cost equal to the single product price so the budget arithmetic is easy to check, title_words 'energy' states the title condition explicitly rather than inheriting the keyword, and max_pages 2 is raised from the default-less walk just enough to cover a page where a run of tiles fails the title test, without letting the call wander over the 3 default-less pages.",
+  "args": {
+    "keyword": "energy",
+    "count": 2,
+    "max_price": 20,
+    "budget": 25,
+    "quantity": 1,
+    "title_words": "energy",
+    "max_pages": 2
+  }
+}

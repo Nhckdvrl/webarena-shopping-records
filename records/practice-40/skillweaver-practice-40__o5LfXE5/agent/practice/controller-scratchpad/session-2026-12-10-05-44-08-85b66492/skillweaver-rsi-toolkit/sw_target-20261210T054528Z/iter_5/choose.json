@@ -1,0 +1,1 @@
+{"iteration": 5, "u": 0.9660033223391982, "test_probability": 0.5, "decision": "explore", "reason": "u >= test_probability"}

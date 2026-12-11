@@ -1,0 +1,9 @@
+{
+  "exit_code": 3,
+  "status": "server_failed",
+  "session_id": "-",
+  "timed_out": false,
+  "server_ready": false,
+  "started_at_ms": 1796924428550,
+  "finished_at_ms": 1796924428582
+}

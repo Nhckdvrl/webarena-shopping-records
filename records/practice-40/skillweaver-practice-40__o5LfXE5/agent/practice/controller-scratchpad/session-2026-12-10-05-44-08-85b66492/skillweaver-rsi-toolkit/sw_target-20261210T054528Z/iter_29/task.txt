@@ -1,0 +1,1 @@
+Test the API add_best_rated_featured_products_within_budget with the arguments {"showcase_title": "Product Showcases", "min_rating_percent": 90, "max_price": 20, "budget": 40, "quantity": 2, "max_pages": 1, "check_all": true}

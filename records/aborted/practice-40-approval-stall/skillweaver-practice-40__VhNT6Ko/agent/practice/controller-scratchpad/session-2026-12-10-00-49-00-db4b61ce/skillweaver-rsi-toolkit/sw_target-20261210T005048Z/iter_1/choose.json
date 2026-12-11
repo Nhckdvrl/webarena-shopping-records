@@ -1,0 +1,10 @@
+{
+  "iteration": 1,
+  "u": 0.6516275495659918,
+  "test_probability": 0.5,
+  "decision": "explore",
+  "pick": {
+    "name": null,
+    "utilities": {}
+  }
+}

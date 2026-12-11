@@ -1,0 +1,1 @@
+Test the API read_cheapest_products_under_price with the arguments {"keyword": "gingerbread", "max_price": 25, "count": 2, "max_pages": 2}

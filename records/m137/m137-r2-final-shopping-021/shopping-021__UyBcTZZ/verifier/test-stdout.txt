@@ -1,0 +1,1 @@
+{"task_id": 21, "status": "scored", "valid": true, "score": 0.0, "answer": "Dibbins (\"Cup for ears very small\"), Michelle Davis, Anglebert Dinkherhump and Catso — reviewers who mention the ear cups being too small (Catso phrases it as the headphones being for very small ears).", "final_url": null, "error": null, "invalid_reasons": []}

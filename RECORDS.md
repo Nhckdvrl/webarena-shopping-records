@@ -75,3 +75,54 @@ Model use of the 109 baseline trials: 3,170 requests, 79.1 M tokens, CNY 10.24 a
   16:30 and 21:09 UTC (`summaries/gateway-vs-trials.txt`); before and after, including the dry run,
   the train run and all reruns, the gateway charge matches the trials' cost to the fen. The balance
   belongs to the account, not to the key, and no other process on the server used the gateway.
+
+## SkillWeaver (#137), 2026-12-10 – 2026-12-11
+
+Same server, Harbor, PenguinHarness 0.2.21, PenguinAgent (with the 60 s server-ready wait), model
+`penguin-go/deepseek-flash`, thinking `medium` and `run_timeout=task` as the baseline. Model calls
+2026-12-10 00:12 UTC – 2026-12-11 02:28 UTC. Code: `main` at `5412ab3` (`practice/`, `skillweaver/`;
+the tasks under `practice/tasks/` and `skillweaver/tasks/` are the ones that ran, byte for byte).
+Plugin: `skillweaver-rsi-toolkit` 0.1.0, tarball SHA-256
+`af5e84e34df9680b559b11a95752c9ba240c610ac6d70e8ffa9d6b9d00e884a4`.
+
+```
+records/
+  practice-preflight/    the practice task with a stand-in agent step (no model call)
+  aborted/practice-dry-2-go-ahead-flags/  first 2-iteration dry run: the go-ahead turn was refused
+                         (`penguin run --session` takes no --provider / --model-id)
+  practice-dry-2/        the 2-iteration dry run that worked
+  aborted/practice-40-approval-stall/  first 40-iteration run, stopped by hand at iteration 1 after
+                         a sub-session's command approval waited ~1 h for a client a headless run
+                         does not have; aborted/practice-40-approval-stall.guard.log
+  practice-40/           the 40-iteration practice; agent/practice/ holds the controller's scratchpad
+                         (state.yaml, iter_0..iter_39 with tasks, Judge verdicts, tests), the Target's
+                         library (library-sw_target/) and its State; snapshots are binary and not
+                         here (v1 SHA-256 b9edfbdbe56e770f3c244f06b7f78cb22b25ee9e3a1c0598561f18bda4ef2f02,
+                         v33 SHA-256 84efb24ceb097b1521039fb2b75ffd37b6970e020315eac861271caae23c9a10)
+  practice-40.guard.log, practice-balance.log  the budget guard (own MMSP cost every 5 min) and
+                         the gateway balance (the account is shared, so only logged)
+  m137/                  the measurement: m137-r<run>-<h1|final>-<task>[-rerun1]/, measure.log
+  summaries/m137.md / .json  per-cell scores, run means, the ledger of reruns and re-audits, API
+                         calls per final cell, tokens, cost (MMSP and catalog), Agent time
+rfc0002-137/webarena-shopping/  the two RFC-0002 experiments (H1 and final): meta_info.yaml,
+                         test/attempt-1..3.yaml, test/summary.yaml
+```
+
+| | run 1 | run 2 | run 3 | mean ± SD of the run means |
+|---|---|---|---|---|
+| H1 (v1, empty library) | 0.6000 | 0.5333 | 0.5667 | 0.5667 ± 0.0334 |
+| final (v33, 22 APIs) | 0.6000 | 0.6000 | 0.6333 | 0.6111 ± 0.0192 |
+
+188 attempts for 180 cells. Reruns (`-rerun1`): 6 `evaluation_error` (browser never paired on the
+busy host) and 2 trials Harbor refused to start (its egress-control kernel probe timed out under
+load, so it rejected the allowlisted task; no Agent ran). Re-audited: m137-r3-final-shopping-158
+(raw score 0) and m137-r3-final-shopping-284 (raw score 1) were flagged for `/handoff`, which in both
+Traces occurs only inside PenguinHarness's context-compaction folder
+`<scratchpad>/<session>/handoff/` (5 and 6 times); with the root-only rule of `5412ab3` nothing is
+left and the raw score stands. Paired: final better in 7 cells, worse in 3, same in 80.
+
+Model use (MMSP list price, CNY 1 / 4 / 0.02 per M input / output / cache read): practice 2,986
+requests, 148.1 M tokens, CNY 20.97; measurement H1 2,763 requests, 59.6 M tokens, CNY 8.15; final
+2,732 requests, 172.9 M tokens, CNY 16.42; dry runs and the stopped run CNY 2.87. #137 in all CNY
+48.42 (USD 6.92 at 7 CNY per USD).
+

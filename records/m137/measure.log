@@ -1,0 +1,385 @@
+measure start 2026-12-10T12:29:31Z limit_cny 45 h1 b9edfbdbe56e770f final 84efb24ceb097b15
+start m137-r1-final-shopping-021 2026-12-10T12:29:31Z spent_cny 0.0
+start m137-r2-h1-shopping-021 2026-12-10T12:30:31Z spent_cny 0.0
+start m137-r3-final-shopping-021 2026-12-10T12:31:31Z spent_cny 0.0
+end m137-r1-final-shopping-021 2026-12-10T12:37:23Z
+start m137-r1-h1-shopping-021 2026-12-10T12:37:23Z spent_cny 0.269
+end m137-r2-h1-shopping-021 2026-12-10T12:39:33Z
+start m137-r2-final-shopping-021 2026-12-10T12:39:33Z spent_cny 0.269
+end m137-r3-final-shopping-021 2026-12-10T12:40:34Z
+start m137-r3-h1-shopping-021 2026-12-10T12:40:34Z spent_cny 0.269
+end m137-r1-h1-shopping-021 2026-12-10T12:44:50Z
+start m137-r1-h1-shopping-023 2026-12-10T12:44:51Z spent_cny 0.317
+end m137-r2-final-shopping-021 2026-12-10T12:49:21Z
+start m137-r2-final-shopping-023 2026-12-10T12:49:21Z spent_cny 0.4994
+end m137-r3-h1-shopping-021 2026-12-10T12:49:38Z
+start m137-r3-h1-shopping-023 2026-12-10T12:49:38Z spent_cny 0.4994
+end m137-r1-h1-shopping-023 2026-12-10T12:56:48Z
+start m137-r1-final-shopping-023 2026-12-10T12:56:48Z spent_cny 0.5507
+end m137-r2-final-shopping-023 2026-12-10T13:02:13Z
+start m137-r2-h1-shopping-023 2026-12-10T13:02:13Z spent_cny 0.7499
+end m137-r3-h1-shopping-023 2026-12-10T13:02:14Z
+start m137-r3-final-shopping-023 2026-12-10T13:02:14Z spent_cny 0.7499
+end m137-r1-final-shopping-023 2026-12-10T13:09:42Z
+start m137-r1-final-shopping-124 2026-12-10T13:09:43Z spent_cny 0.8585
+end m137-r3-final-shopping-023 2026-12-10T13:14:52Z
+start m137-r3-final-shopping-124 2026-12-10T13:14:52Z spent_cny 1.0674
+end m137-r2-h1-shopping-023 2026-12-10T13:14:53Z
+start m137-r2-h1-shopping-124 2026-12-10T13:14:53Z spent_cny 1.0674
+end m137-r1-final-shopping-124 2026-12-10T13:22:49Z
+start m137-r1-h1-shopping-124 2026-12-10T13:22:49Z spent_cny 1.3275
+end m137-r2-h1-shopping-124 2026-12-10T13:26:27Z
+start m137-r2-final-shopping-124 2026-12-10T13:26:27Z spent_cny 1.3671
+end m137-r1-h1-shopping-124 2026-12-10T13:31:21Z
+start m137-r1-h1-shopping-125 2026-12-10T13:31:21Z spent_cny 1.6821
+end m137-r3-final-shopping-124 2026-12-10T13:31:27Z
+start m137-r3-h1-shopping-124 2026-12-10T13:31:27Z spent_cny 1.6821
+end m137-r2-final-shopping-124 2026-12-10T13:39:25Z
+start m137-r2-final-shopping-125 2026-12-10T13:39:25Z spent_cny 2.0417
+end m137-r1-h1-shopping-125 2026-12-10T13:42:09Z
+start m137-r1-final-shopping-125 2026-12-10T13:42:09Z spent_cny 2.1116
+end m137-r2-final-shopping-125 2026-12-10T13:44:48Z
+start m137-r2-h1-shopping-125 2026-12-10T13:44:48Z spent_cny 2.1116
+end m137-r3-h1-shopping-124 2026-12-10T13:48:45Z
+start m137-r3-h1-shopping-125 2026-12-10T13:48:45Z spent_cny 2.1116
+end m137-r1-final-shopping-125 2026-12-10T14:01:05Z
+start m137-r1-final-shopping-141 2026-12-10T14:01:05Z spent_cny 2.4184
+end m137-r2-h1-shopping-125 2026-12-10T14:04:28Z
+start m137-r2-h1-shopping-141 2026-12-10T14:04:28Z spent_cny 2.6693
+end m137-r3-h1-shopping-125 2026-12-10T14:07:45Z
+start m137-r3-final-shopping-125 2026-12-10T14:07:45Z spent_cny 2.9014
+end m137-r1-final-shopping-141 2026-12-10T14:11:19Z
+start m137-r1-h1-shopping-141 2026-12-10T14:11:19Z spent_cny 3.1509
+end m137-r2-h1-shopping-141 2026-12-10T14:15:06Z
+start m137-r2-final-shopping-141 2026-12-10T14:15:06Z spent_cny 3.3302
+end m137-r1-h1-shopping-141 2026-12-10T14:22:42Z
+start m137-r1-h1-shopping-142 2026-12-10T14:22:42Z spent_cny 3.7284
+end m137-r3-final-shopping-125 2026-12-10T14:25:07Z
+start m137-r3-final-shopping-141 2026-12-10T14:25:07Z spent_cny 3.9676
+end m137-r2-final-shopping-141 2026-12-10T14:27:05Z
+start m137-r2-final-shopping-142 2026-12-10T14:27:05Z spent_cny 3.9676
+end m137-r1-h1-shopping-142 2026-12-10T14:33:38Z
+start m137-r1-final-shopping-142 2026-12-10T14:33:38Z spent_cny 4.1132
+end m137-r3-final-shopping-141 2026-12-10T14:44:20Z
+start m137-r3-h1-shopping-141 2026-12-10T14:44:20Z spent_cny 5.0685
+end m137-r2-final-shopping-142 2026-12-10T14:46:14Z
+start m137-r2-h1-shopping-142 2026-12-10T14:46:14Z spent_cny 5.0685
+end m137-r3-h1-shopping-141 2026-12-10T14:51:01Z
+start m137-r3-h1-shopping-142 2026-12-10T14:51:01Z spent_cny 5.4712
+end m137-r1-final-shopping-142 2026-12-10T14:52:06Z
+start m137-r1-final-shopping-146 2026-12-10T14:52:06Z spent_cny 5.4712
+end m137-r2-h1-shopping-142 2026-12-10T14:55:20Z
+start m137-r2-h1-shopping-146 2026-12-10T14:55:20Z spent_cny 5.4712
+end m137-r1-final-shopping-146 2026-12-10T15:00:55Z
+start m137-r1-h1-shopping-146 2026-12-10T15:00:55Z spent_cny 5.6312
+end m137-r3-h1-shopping-142 2026-12-10T15:05:07Z
+start m137-r3-final-shopping-142 2026-12-10T15:05:07Z spent_cny 5.8179
+end m137-r2-h1-shopping-146 2026-12-10T15:06:36Z
+start m137-r2-final-shopping-146 2026-12-10T15:06:36Z spent_cny 5.8179
+end m137-r1-h1-shopping-146 2026-12-10T15:10:30Z
+start m137-r1-h1-shopping-147 2026-12-10T15:10:30Z spent_cny 5.8783
+end m137-r2-final-shopping-146 2026-12-10T15:15:11Z
+start m137-r2-final-shopping-147 2026-12-10T15:15:12Z spent_cny 6.0511
+end m137-r2-final-shopping-147 2026-12-10T15:23:32Z
+start m137-r2-h1-shopping-147 2026-12-10T15:23:32Z spent_cny 6.6282
+end m137-r3-final-shopping-142 2026-12-10T15:26:17Z
+start m137-r3-final-shopping-146 2026-12-10T15:26:17Z spent_cny 6.6282
+end m137-r1-h1-shopping-147 2026-12-10T15:30:16Z
+start m137-r1-final-shopping-147 2026-12-10T15:30:16Z spent_cny 6.8323
+end m137-r3-final-shopping-146 2026-12-10T15:33:31Z
+start m137-r3-h1-shopping-146 2026-12-10T15:33:31Z spent_cny 6.9237
+end m137-r2-h1-shopping-147 2026-12-10T15:37:08Z
+start m137-r2-h1-shopping-158 2026-12-10T15:37:08Z spent_cny 7.0431
+end m137-r3-h1-shopping-146 2026-12-10T15:41:00Z
+start m137-r3-h1-shopping-147 2026-12-10T15:41:00Z spent_cny 7.0951
+end m137-r1-final-shopping-147 2026-12-10T15:44:19Z
+start m137-r1-final-shopping-158 2026-12-10T15:44:19Z spent_cny 7.4167
+end m137-r2-h1-shopping-158 2026-12-10T15:50:37Z
+start m137-r2-final-shopping-158 2026-12-10T15:50:37Z spent_cny 7.7112
+end m137-r3-h1-shopping-147 2026-12-10T15:50:38Z
+start m137-r3-final-shopping-147 2026-12-10T15:50:38Z spent_cny 7.7112
+end m137-r1-final-shopping-158 2026-12-10T15:55:25Z
+start m137-r1-h1-shopping-158 2026-12-10T15:55:25Z spent_cny 7.9252
+end m137-r3-final-shopping-147 2026-12-10T15:59:41Z
+start m137-r3-final-shopping-158 2026-12-10T15:59:41Z spent_cny 8.0391
+end m137-r2-final-shopping-158 2026-12-10T16:08:04Z
+start m137-r2-final-shopping-159 2026-12-10T16:08:04Z spent_cny 8.2757
+end m137-r3-final-shopping-158 2026-12-10T16:12:48Z
+start m137-r3-h1-shopping-158 2026-12-10T16:12:48Z spent_cny 8.6633
+end m137-r1-h1-shopping-158 2026-12-10T16:16:07Z
+start m137-r1-h1-shopping-159 2026-12-10T16:16:07Z spent_cny 8.947
+end m137-r2-final-shopping-159 2026-12-10T16:22:09Z
+start m137-r2-h1-shopping-159 2026-12-10T16:22:09Z spent_cny 9.2111
+end m137-r1-h1-shopping-159 2026-12-10T16:27:47Z
+start m137-r1-final-shopping-159 2026-12-10T16:27:47Z spent_cny 9.3774
+end m137-r3-h1-shopping-158 2026-12-10T16:32:26Z
+start m137-r3-h1-shopping-159 2026-12-10T16:32:27Z spent_cny 9.6233
+end m137-r2-h1-shopping-159 2026-12-10T16:39:15Z
+start m137-r2-h1-shopping-163 2026-12-10T16:39:15Z spent_cny 10.0678
+end m137-r1-final-shopping-159 2026-12-10T16:41:51Z
+start m137-r1-final-shopping-163 2026-12-10T16:41:51Z spent_cny 10.0678
+end m137-r3-h1-shopping-159 2026-12-10T16:45:26Z
+start m137-r3-final-shopping-159 2026-12-10T16:45:26Z spent_cny 10.252
+end m137-r2-h1-shopping-163 2026-12-10T16:45:31Z
+start m137-r2-final-shopping-163 2026-12-10T16:45:31Z spent_cny 10.252
+end m137-r1-final-shopping-163 2026-12-10T16:49:56Z
+start m137-r1-h1-shopping-163 2026-12-10T16:49:56Z spent_cny 10.3463
+end m137-r2-final-shopping-163 2026-12-10T16:53:24Z
+start m137-r2-final-shopping-164 2026-12-10T16:53:24Z spent_cny 10.4674
+end m137-r1-h1-shopping-163 2026-12-10T16:56:32Z
+start m137-r1-h1-shopping-164 2026-12-10T16:56:32Z spent_cny 10.4967
+end m137-r2-final-shopping-164 2026-12-10T16:59:45Z
+start m137-r2-h1-shopping-164 2026-12-10T16:59:45Z spent_cny 10.5967
+end m137-r1-h1-shopping-164 2026-12-10T17:03:11Z
+start m137-r1-final-shopping-164 2026-12-10T17:03:11Z spent_cny 10.6247
+end m137-r2-h1-shopping-164 2026-12-10T17:06:30Z
+start m137-r2-h1-shopping-188 2026-12-10T17:06:30Z spent_cny 10.9319
+end m137-r3-final-shopping-159 2026-12-10T17:06:57Z
+start m137-r3-final-shopping-163 2026-12-10T17:06:57Z spent_cny 11.0096
+end m137-r1-final-shopping-164 2026-12-10T17:12:33Z
+start m137-r1-final-shopping-188 2026-12-10T17:12:33Z spent_cny 11.0096
+end m137-r3-final-shopping-163 2026-12-10T17:17:20Z
+start m137-r3-h1-shopping-163 2026-12-10T17:17:20Z spent_cny 11.2245
+end m137-r2-h1-shopping-188 2026-12-10T17:17:22Z
+start m137-r2-final-shopping-188 2026-12-10T17:17:22Z spent_cny 11.2245
+end m137-r1-final-shopping-188 2026-12-10T17:24:01Z
+start m137-r1-h1-shopping-188 2026-12-10T17:24:01Z spent_cny 11.2245
+end m137-r3-h1-shopping-163 2026-12-10T17:29:18Z
+start m137-r3-h1-shopping-164 2026-12-10T17:29:18Z spent_cny 11.3636
+end m137-r2-final-shopping-188 2026-12-10T17:29:18Z
+start m137-r2-final-shopping-189 2026-12-10T17:29:18Z spent_cny 11.3636
+end m137-r1-h1-shopping-188 2026-12-10T17:34:27Z
+start m137-r1-h1-shopping-189 2026-12-10T17:34:27Z spent_cny 11.3636
+end m137-r2-final-shopping-189 2026-12-10T17:37:49Z
+start m137-r2-h1-shopping-189 2026-12-10T17:37:49Z spent_cny 11.3636
+end m137-r3-h1-shopping-164 2026-12-10T17:37:49Z
+start m137-r3-final-shopping-164 2026-12-10T17:37:49Z spent_cny 11.3636
+end m137-r1-h1-shopping-189 2026-12-10T17:42:53Z
+start m137-r1-final-shopping-189 2026-12-10T17:42:53Z spent_cny 11.3636
+end m137-r2-h1-shopping-189 2026-12-10T17:49:54Z
+start m137-r2-h1-shopping-226 2026-12-10T17:49:54Z spent_cny 11.5852
+end m137-r1-final-shopping-189 2026-12-10T17:51:35Z
+start m137-r1-final-shopping-226 2026-12-10T17:51:35Z spent_cny 11.5852
+harbor exit 1 for m137-r1-final-shopping-226
+end m137-r1-final-shopping-226 2026-12-10T17:52:19Z
+start m137-r1-h1-shopping-226 2026-12-10T17:52:19Z spent_cny 11.5852
+end m137-r3-final-shopping-164 2026-12-10T17:55:28Z
+start m137-r3-final-shopping-188 2026-12-10T17:55:28Z spent_cny 11.5852
+end m137-r3-final-shopping-188 2026-12-10T18:02:42Z
+start m137-r3-h1-shopping-188 2026-12-10T18:02:42Z spent_cny 11.7458
+end m137-r2-h1-shopping-226 2026-12-10T18:03:41Z
+start m137-r2-final-shopping-226 2026-12-10T18:03:41Z spent_cny 11.7458
+end m137-r1-h1-shopping-226 2026-12-10T18:08:08Z
+start m137-r1-h1-shopping-227 2026-12-10T18:08:08Z spent_cny 11.956
+end m137-r3-h1-shopping-188 2026-12-10T18:11:29Z
+start m137-r3-h1-shopping-189 2026-12-10T18:11:29Z spent_cny 12.0891
+end m137-r2-final-shopping-226 2026-12-10T18:15:17Z
+start m137-r2-final-shopping-227 2026-12-10T18:15:17Z spent_cny 12.0891
+end m137-r3-h1-shopping-189 2026-12-10T18:20:27Z
+start m137-r3-final-shopping-189 2026-12-10T18:20:27Z spent_cny 12.2194
+end m137-r1-h1-shopping-227 2026-12-10T18:20:34Z
+start m137-r1-final-shopping-227 2026-12-10T18:20:34Z spent_cny 12.2194
+end m137-r2-final-shopping-227 2026-12-10T18:27:07Z
+start m137-r2-h1-shopping-227 2026-12-10T18:27:07Z spent_cny 12.3405
+end m137-r3-final-shopping-189 2026-12-10T18:31:57Z
+start m137-r3-final-shopping-226 2026-12-10T18:31:57Z spent_cny 12.5265
+end m137-r1-final-shopping-227 2026-12-10T18:31:58Z
+start m137-r1-final-shopping-231 2026-12-10T18:31:58Z spent_cny 12.5265
+end m137-r1-final-shopping-231 2026-12-10T18:40:38Z
+start m137-r1-h1-shopping-231 2026-12-10T18:40:38Z spent_cny 12.8363
+end m137-r2-h1-shopping-227 2026-12-10T18:43:04Z
+start m137-r2-h1-shopping-231 2026-12-10T18:43:04Z spent_cny 12.8363
+end m137-r3-final-shopping-226 2026-12-10T18:47:03Z
+start m137-r3-h1-shopping-226 2026-12-10T18:47:03Z spent_cny 13.1617
+end m137-r1-h1-shopping-231 2026-12-10T18:49:30Z
+start m137-r1-h1-shopping-232 2026-12-10T18:49:30Z spent_cny 13.1617
+end m137-r2-h1-shopping-231 2026-12-10T18:53:49Z
+start m137-r2-final-shopping-231 2026-12-10T18:53:49Z spent_cny 13.1617
+end m137-r1-h1-shopping-232 2026-12-10T18:58:05Z
+start m137-r1-final-shopping-232 2026-12-10T18:58:05Z spent_cny 13.279
+end m137-r3-h1-shopping-226 2026-12-10T19:01:56Z
+start m137-r3-h1-shopping-227 2026-12-10T19:01:56Z spent_cny 13.3604
+end m137-r2-final-shopping-231 2026-12-10T19:05:08Z
+start m137-r2-final-shopping-232 2026-12-10T19:05:08Z spent_cny 13.4357
+end m137-r3-h1-shopping-227 2026-12-10T19:08:08Z
+start m137-r3-final-shopping-227 2026-12-10T19:08:08Z spent_cny 13.4357
+end m137-r1-final-shopping-232 2026-12-10T19:11:56Z
+start m137-r1-final-shopping-238 2026-12-10T19:11:56Z spent_cny 13.4357
+end m137-r2-final-shopping-232 2026-12-10T19:16:30Z
+start m137-r2-h1-shopping-232 2026-12-10T19:16:30Z spent_cny 13.5126
+end m137-r3-final-shopping-227 2026-12-10T19:21:02Z
+start m137-r3-final-shopping-231 2026-12-10T19:21:02Z spent_cny 13.8216
+end m137-r1-final-shopping-238 2026-12-10T19:21:03Z
+start m137-r1-h1-shopping-238 2026-12-10T19:21:03Z spent_cny 13.8216
+end m137-r2-h1-shopping-232 2026-12-10T19:27:28Z
+start m137-r2-h1-shopping-238 2026-12-10T19:27:28Z spent_cny 13.8216
+end m137-r3-final-shopping-231 2026-12-10T19:32:29Z
+start m137-r3-h1-shopping-231 2026-12-10T19:32:29Z spent_cny 14.0033
+end m137-r1-h1-shopping-238 2026-12-10T19:32:30Z
+start m137-r1-h1-shopping-239 2026-12-10T19:32:30Z spent_cny 14.0033
+end m137-r2-h1-shopping-238 2026-12-10T19:38:47Z
+start m137-r2-final-shopping-238 2026-12-10T19:38:47Z spent_cny 14.0033
+end m137-r3-h1-shopping-231 2026-12-10T19:43:53Z
+start m137-r3-h1-shopping-232 2026-12-10T19:43:53Z spent_cny 14.1563
+end m137-r1-h1-shopping-239 2026-12-10T19:43:58Z
+start m137-r1-final-shopping-239 2026-12-10T19:43:58Z spent_cny 14.1563
+end m137-r2-final-shopping-238 2026-12-10T19:50:21Z
+start m137-r2-final-shopping-239 2026-12-10T19:50:21Z spent_cny 14.1563
+end m137-r1-final-shopping-239 2026-12-10T19:55:17Z
+start m137-r1-final-shopping-260 2026-12-10T19:55:17Z spent_cny 14.2893
+end m137-r3-h1-shopping-232 2026-12-10T19:55:26Z
+start m137-r3-final-shopping-232 2026-12-10T19:55:26Z spent_cny 14.2893
+end m137-r2-final-shopping-239 2026-12-10T20:02:01Z
+start m137-r2-h1-shopping-239 2026-12-10T20:02:01Z spent_cny 14.441
+end m137-r1-final-shopping-260 2026-12-10T20:06:50Z
+start m137-r1-h1-shopping-260 2026-12-10T20:06:50Z spent_cny 14.5222
+end m137-r3-final-shopping-232 2026-12-10T20:06:51Z
+start m137-r3-final-shopping-238 2026-12-10T20:06:51Z spent_cny 14.5222
+end m137-r2-h1-shopping-239 2026-12-10T20:13:22Z
+start m137-r2-h1-shopping-260 2026-12-10T20:13:22Z spent_cny 14.5804
+end m137-r3-final-shopping-238 2026-12-10T20:18:05Z
+start m137-r3-h1-shopping-238 2026-12-10T20:18:05Z spent_cny 14.6746
+end m137-r1-h1-shopping-260 2026-12-10T20:18:06Z
+start m137-r1-h1-shopping-261 2026-12-10T20:18:06Z spent_cny 14.6746
+end m137-r2-h1-shopping-260 2026-12-10T20:24:27Z
+start m137-r2-final-shopping-260 2026-12-10T20:24:27Z spent_cny 14.6746
+end m137-r3-h1-shopping-238 2026-12-10T20:29:37Z
+start m137-r3-h1-shopping-239 2026-12-10T20:29:37Z spent_cny 14.8126
+end m137-r1-h1-shopping-261 2026-12-10T20:29:38Z
+start m137-r1-final-shopping-261 2026-12-10T20:29:38Z spent_cny 14.8126
+end m137-r2-final-shopping-260 2026-12-10T20:35:59Z
+start m137-r2-final-shopping-261 2026-12-10T20:35:59Z spent_cny 14.8126
+end m137-r1-final-shopping-261 2026-12-10T20:40:55Z
+start m137-r1-final-shopping-269 2026-12-10T20:40:55Z spent_cny 15.0019
+end m137-r3-h1-shopping-239 2026-12-10T20:43:19Z
+start m137-r3-final-shopping-239 2026-12-10T20:43:19Z spent_cny 15.0019
+end m137-r2-final-shopping-261 2026-12-10T20:47:10Z
+start m137-r2-h1-shopping-261 2026-12-10T20:47:10Z spent_cny 15.0019
+end m137-r3-final-shopping-239 2026-12-10T20:52:14Z
+start m137-r3-final-shopping-260 2026-12-10T20:52:15Z spent_cny 15.252
+end m137-r1-final-shopping-269 2026-12-10T20:54:39Z
+start m137-r1-h1-shopping-269 2026-12-10T20:54:39Z spent_cny 15.252
+end m137-r2-h1-shopping-261 2026-12-10T20:58:16Z
+start m137-r2-h1-shopping-269 2026-12-10T20:58:16Z spent_cny 15.252
+end m137-r3-final-shopping-260 2026-12-10T21:03:17Z
+start m137-r3-h1-shopping-260 2026-12-10T21:03:17Z spent_cny 15.3735
+end m137-r1-h1-shopping-269 2026-12-10T21:06:26Z
+start m137-r1-h1-shopping-270 2026-12-10T21:06:26Z spent_cny 15.4018
+end m137-r2-h1-shopping-269 2026-12-10T21:10:40Z
+start m137-r2-final-shopping-269 2026-12-10T21:10:40Z spent_cny 15.4214
+end m137-r3-h1-shopping-260 2026-12-10T21:14:37Z
+start m137-r3-h1-shopping-261 2026-12-10T21:14:37Z spent_cny 15.4627
+end m137-r1-h1-shopping-270 2026-12-10T21:18:47Z
+start m137-r1-final-shopping-270 2026-12-10T21:18:47Z spent_cny 15.6059
+end m137-r2-final-shopping-269 2026-12-10T21:25:30Z
+start m137-r2-final-shopping-270 2026-12-10T21:25:30Z spent_cny 15.624
+end m137-r3-h1-shopping-261 2026-12-10T21:27:22Z
+start m137-r3-final-shopping-261 2026-12-10T21:27:22Z spent_cny 15.7416
+harbor exit 1 for m137-r3-final-shopping-261
+end m137-r3-final-shopping-261 2026-12-10T21:27:59Z
+start m137-r3-final-shopping-269 2026-12-10T21:27:59Z spent_cny 15.7416
+end m137-r1-final-shopping-270 2026-12-10T21:33:43Z
+start m137-r1-final-shopping-274 2026-12-10T21:33:43Z spent_cny 15.851
+end m137-r2-final-shopping-270 2026-12-10T21:37:39Z
+start m137-r2-h1-shopping-270 2026-12-10T21:37:39Z spent_cny 15.9609
+end m137-r3-final-shopping-269 2026-12-10T21:41:41Z
+start m137-r3-h1-shopping-269 2026-12-10T21:41:41Z spent_cny 16.0168
+end m137-r1-final-shopping-274 2026-12-10T21:46:51Z
+start m137-r1-h1-shopping-274 2026-12-10T21:46:51Z spent_cny 16.0503
+end m137-r2-h1-shopping-270 2026-12-10T21:50:24Z
+start m137-r2-h1-shopping-274 2026-12-10T21:50:24Z spent_cny 16.1063
+end m137-r1-h1-shopping-274 2026-12-10T21:53:55Z
+start m137-r1-h1-shopping-275 2026-12-10T21:53:55Z spent_cny 16.1063
+end m137-r3-h1-shopping-269 2026-12-10T21:58:55Z
+start m137-r3-h1-shopping-270 2026-12-10T21:58:55Z spent_cny 16.1254
+end m137-r2-h1-shopping-274 2026-12-10T22:04:42Z
+start m137-r2-final-shopping-274 2026-12-10T22:04:42Z spent_cny 16.1445
+end m137-r1-h1-shopping-275 2026-12-10T22:06:34Z
+start m137-r1-final-shopping-275 2026-12-10T22:06:34Z spent_cny 16.1878
+end m137-r3-h1-shopping-270 2026-12-10T22:12:40Z
+start m137-r3-final-shopping-270 2026-12-10T22:12:40Z spent_cny 16.3263
+end m137-r2-final-shopping-274 2026-12-10T22:17:55Z
+start m137-r2-final-shopping-275 2026-12-10T22:17:55Z spent_cny 16.3263
+end m137-r1-final-shopping-275 2026-12-10T22:18:06Z
+start m137-r1-final-shopping-279 2026-12-10T22:18:06Z spent_cny 16.3263
+end m137-r3-final-shopping-270 2026-12-10T22:25:42Z
+start m137-r3-final-shopping-274 2026-12-10T22:25:42Z spent_cny 16.4399
+end m137-r2-final-shopping-275 2026-12-10T22:30:23Z
+start m137-r2-h1-shopping-275 2026-12-10T22:30:23Z spent_cny 16.5003
+end m137-r3-final-shopping-274 2026-12-10T22:34:56Z
+start m137-r3-h1-shopping-274 2026-12-10T22:34:56Z spent_cny 16.5966
+end m137-r2-h1-shopping-275 2026-12-10T22:38:50Z
+start m137-r2-h1-shopping-279 2026-12-10T22:38:50Z spent_cny 16.5966
+end m137-r3-h1-shopping-274 2026-12-10T22:43:55Z
+start m137-r3-h1-shopping-275 2026-12-10T22:43:55Z spent_cny 17.0718
+end m137-r1-final-shopping-279 2026-12-10T22:44:13Z
+start m137-r1-h1-shopping-279 2026-12-10T22:44:13Z spent_cny 17.0718
+end m137-r3-h1-shopping-275 2026-12-10T22:53:15Z
+start m137-r3-final-shopping-275 2026-12-10T22:53:15Z spent_cny 17.0894
+end m137-r3-final-shopping-275 2026-12-10T22:58:58Z
+start m137-r3-final-shopping-279 2026-12-10T22:58:58Z spent_cny 17.3029
+end m137-r2-h1-shopping-279 2026-12-10T23:01:29Z
+start m137-r2-final-shopping-279 2026-12-10T23:01:29Z spent_cny 17.3029
+end m137-r1-h1-shopping-279 2026-12-10T23:05:45Z
+start m137-r1-h1-shopping-280 2026-12-10T23:05:45Z spent_cny 17.5428
+end m137-r3-final-shopping-279 2026-12-10T23:14:23Z
+start m137-r3-h1-shopping-279 2026-12-10T23:14:23Z spent_cny 17.8719
+end m137-r2-final-shopping-279 2026-12-10T23:17:56Z
+start m137-r2-final-shopping-280 2026-12-10T23:17:56Z spent_cny 18.177
+end m137-r1-h1-shopping-280 2026-12-10T23:21:21Z
+start m137-r1-final-shopping-280 2026-12-10T23:21:21Z spent_cny 18.3705
+end m137-r2-final-shopping-280 2026-12-10T23:29:10Z
+start m137-r2-h1-shopping-280 2026-12-10T23:29:10Z spent_cny 18.9104
+end m137-r1-final-shopping-280 2026-12-10T23:32:13Z
+start m137-r1-final-shopping-284 2026-12-10T23:32:13Z spent_cny 18.9104
+end m137-r3-h1-shopping-279 2026-12-10T23:35:28Z
+start m137-r3-h1-shopping-280 2026-12-10T23:35:28Z spent_cny 19.0515
+end m137-r2-h1-shopping-280 2026-12-10T23:39:13Z
+start m137-r2-h1-shopping-284 2026-12-10T23:39:13Z spent_cny 19.1391
+end m137-r3-h1-shopping-280 2026-12-10T23:45:45Z
+start m137-r3-final-shopping-280 2026-12-10T23:45:45Z spent_cny 19.2972
+end m137-r1-final-shopping-284 2026-12-10T23:52:12Z
+start m137-r1-h1-shopping-284 2026-12-10T23:52:12Z spent_cny 19.7131
+end m137-r3-final-shopping-280 2026-12-10T23:58:26Z
+start m137-r3-final-shopping-284 2026-12-10T23:58:26Z spent_cny 20.3619
+end m137-r2-h1-shopping-284 2026-12-10T23:58:57Z
+start m137-r2-final-shopping-284 2026-12-10T23:58:57Z spent_cny 20.3619
+end m137-r1-h1-shopping-284 2026-12-11T00:12:08Z
+start m137-r1-h1-shopping-285 2026-12-11T00:12:08Z spent_cny 20.5816
+end m137-r3-final-shopping-284 2026-12-11T00:16:43Z
+start m137-r3-h1-shopping-284 2026-12-11T00:16:43Z spent_cny 21.0431
+end m137-r2-final-shopping-284 2026-12-11T00:20:26Z
+start m137-r2-final-shopping-285 2026-12-11T00:20:26Z spent_cny 21.4147
+end m137-r1-h1-shopping-285 2026-12-11T00:32:17Z
+start m137-r1-final-shopping-285 2026-12-11T00:32:17Z spent_cny 21.8833
+end m137-r2-final-shopping-285 2026-12-11T00:35:09Z
+start m137-r2-h1-shopping-285 2026-12-11T00:35:09Z spent_cny 22.3712
+end m137-r3-h1-shopping-284 2026-12-11T00:38:12Z
+start m137-r3-h1-shopping-285 2026-12-11T00:38:12Z spent_cny 22.3712
+end m137-r1-final-shopping-285 2026-12-11T00:46:40Z
+stream r1 done 2026-12-11T00:46:40Z
+end m137-r2-h1-shopping-285 2026-12-11T00:55:03Z
+stream r2 done 2026-12-11T00:55:03Z
+end m137-r3-h1-shopping-285 2026-12-11T00:58:09Z
+start m137-r3-final-shopping-285 2026-12-11T00:58:09Z spent_cny 23.2808
+end m137-r3-final-shopping-285 2026-12-11T01:16:09Z
+stream r3 done 2026-12-11T01:16:09Z
+measure done 2026-12-11T01:16:09Z spent_cny 23.6417
+rerun start 2026-12-11T01:16:51Z
+start m137-r1-final-shopping-226-rerun1 2026-12-11T01:16:59Z spent_cny 23.6417
+end m137-r1-final-shopping-226-rerun1 2026-12-11T01:36:22Z
+start m137-r1-h1-shopping-189-rerun1 2026-12-11T01:36:22Z spent_cny 23.9168
+end m137-r1-h1-shopping-189-rerun1 2026-12-11T01:41:15Z
+start m137-r1-h1-shopping-274-rerun1 2026-12-11T01:41:15Z spent_cny 23.9339
+end m137-r1-h1-shopping-274-rerun1 2026-12-11T01:46:05Z
+start m137-r2-final-shopping-125-rerun1 2026-12-11T01:46:06Z spent_cny 23.9522
+end m137-r2-final-shopping-125-rerun1 2026-12-11T02:05:21Z
+start m137-r2-final-shopping-189-rerun1 2026-12-11T02:05:21Z spent_cny 24.2994
+end m137-r2-final-shopping-189-rerun1 2026-12-11T02:11:32Z
+start m137-r3-final-shopping-261-rerun1 2026-12-11T02:11:32Z spent_cny 24.4161
+end m137-r3-final-shopping-261-rerun1 2026-12-11T02:17:07Z
+start m137-r3-h1-shopping-164-rerun1 2026-12-11T02:17:07Z spent_cny 24.4971
+end m137-r3-h1-shopping-164-rerun1 2026-12-11T02:22:09Z
+start m137-r3-h1-shopping-227-rerun1 2026-12-11T02:22:09Z spent_cny 24.5192
+end m137-r3-h1-shopping-227-rerun1 2026-12-11T02:28:33Z
+rerun done 2026-12-11T02:28:33Z spent_cny 24.5738

@@ -1,0 +1,1 @@
+Test the API rank_featured_products with the arguments {"showcase_title": "Product Showcases", "leaders": 5, "max_pages": 2}

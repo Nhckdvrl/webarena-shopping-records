@@ -1,0 +1,131 @@
+    $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+== princess sprinkle mix
+    $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Sprinkles| Yellow Gold Red Royal Red Rose Icing Flowers Decorating Sprinkles, 8OZ
+    $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Edible Candy Toppers Sprinkles, 2OZ(Sample Size)
+    $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice Cream Decorations Toppings, 12 1.5-Inch Wafer Paper Toppers
+    $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pastel Pink Purple Blue White Gold Metallics Colorful Sprinkles, 2OZ(sample size)
+    $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Candy Sprinkles| Light Hot Pink| Pastel White Colorful Sprinkles, 8OZ
+
+=== 129 TOOL write_file
+{"content": "const terms = ['stove top turkey stuffing','dairy free cocowhip','orange vanilla tea','gingerbread house kit','princess sprinkle mix'];\nconst out = [];\nfunction words(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); }\nfor (const t of terms) {\n  const ws = words(t);\n  const strict = new Map(), loose = new Map();\n  for (let p = 1; p <= 5; p++) {\n    const url = 'http://localhost:7770/catalogsearch/result/?q=' + encodeURIComponent(t) + '&p=' + p;\n    const res = await fetch(url, {credentials:'same-origin'});\n    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');\n    const tiles = [...doc.querySelectorAll('ol.products li.product-item')];\n    if (!tiles.length) break;\n    for (const li of tiles) {\n      const a = li.querySelector('a.product-item-link');\n      if (!a) continue;\n      const name = a.textContent.trim();\n      const low = name.toLowerCase();\n      const toks = words(name);\n      const price = (li.querySelector('.price')||{textContent:''}).textContent.trim();\n      const rec = {price, name};\n      if (ws.every(w => low.includes(w))) loose.set(a.href, rec);\n      if (ws.every(w => toks.some(tk => tk === w || tk.startsWith(w)))) strict.set(a.href, rec);\n    }\n  }\n  out.push({term: t, strict: [...strict.values()], loose: [...loose.values()]});\n}\nreturn JSON.stringify(out);\n", "file_path": "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe4.js"}
+--- 133 OUT
+Created "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe4.js" (27 lines, 1338 bytes).
+=== 135 TOOL exec_command
+{"cmd": "penguin browser exec --file probe4.js --save probe4_out.json --no-monitor --timeout 120 2>&1 | head -3; python3 -c \"\nimport json\nd=json.load(open('probe4_out.json'))\nfor e in d:\n    print('==', e['term'], '| strict', len(e['strict']), '| loose', len(e['loose']))\n    for r in e['strict']: print('   S', r['price'], '|', r['name'][:120])\n    for r in e['loose']: print('   L', r['price'], '|', r['name'][:120])\n\"", "description": "Compare strict word-token and loose substring title matches over five pages"}
+--- 139 OUT
+status: success   tab: 837451538
+return: [{"term":"stove top turkey stuffing","strict":[{"price":"$8.49","name":"Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)"}],"loose":[{"price":"$8.49","name":"Stove … [saved to /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe4_out.json]
+== stove top turkey stuffing | strict 1 | loose 1
+   S $8.49 | Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)
+   L $8.49 | Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)
+== dairy free cocowhip | strict 1 | loose 1
+   S $15.62 | So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub
+   L $15.62 | So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub
+== orange vanilla tea | strict 3 | loose 3
+   S $19.36 | Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch
+   S $18.65 | Kusmi Tea Prince Vladimir - 3.5 oz Loose Tea Tin - Organic Earl Grey Black Tea with Orange - Flavored with Citrus, Cinna
+   S $8.00 | Pipette Daily Nourishing Conditioner | Tear Free Conditioner for Kids | Adds Moisture | 100% Plant-Derived Squalane and 
+   L $19.36 | Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch
+   L $18.65 | Kusmi Tea Prince Vladimir - 3.5 oz Loose Tea Tin - Organic Earl Grey Black Tea with Orange - Flavored with Citrus, Cinna
+   L $8.00 | Pipette Daily Nourishing Conditioner | Tear Free Conditioner for Kids | Adds Moisture | 100% Plant-Derived Squalane and 
+== gingerbread house kit | strict 3 | loose 3
+   S $2.04 | Mini Elf on the Shelf Gingerbread House Kit by Cookies United
+   S $19.99 | Pre-baked Gingerbread House Kit Value Pack, 17 oz., Pack of 2, Total 34 oz.
+   S $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+   L $2.04 | Mini Elf on the Shelf Gingerbread House Kit by Cookies United
+   L $19.99 | Pre-baked Gingerbread House Kit Value Pack, 17 oz., Pack of 2, Total 34 oz.
+   L $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+== princess sprinkle mix | strict 5 | loose 5
+   S $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Spri
+   S $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake 
+   S $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice 
+   S $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pa
+   S $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Can
+   L $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Spri
+   L $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake 
+   L $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice 
+   L $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pa
+   L $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Can
+
+=== 141 TOOL write_file
+{"content": "const terms = ['stove top turkey stuffing','dairy free cocowhip','orange vanilla tea','gingerbread house kit','princess sprinkle mix'];\nconst out = [];\nfunction toks(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); }\nfor (const t of terms) {\n  const ws = toks(t);\n  const prefix = new Map();\n  const sub = new Map();\n  let firstListed = [];\n  for (let p = 1; p <= 6; p++) {\n    const url = 'http://localhost:7770/catalogsearch/result/?q=' + encodeURIComponent(t) + '&p=' + p + '&product_list_limit=36';\n    const res = await fetch(url, {credentials:'same-origin'});\n    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');\n    const tiles = [...doc.querySelectorAll('ol.products li.product-item')];\n    if (!tiles.length) break;\n    for (const li of tiles) {\n      const a = li.querySelector('a.product-item-link');\n      if (!a) continue;\n      const name = a.textContent.trim();\n      const low = name.toLowerCase();\n      const tt = toks(name);\n      const price = (li.querySelector('.price')||{textContent:''}).textContent.trim();\n      if (p === 1 && firstListed.length < 12) firstListed.push({price, name});\n      if (ws.every(w => tt.some(k => k === w || k.startsWith(w)))) prefix.set(a.href, {price, name, href: a.href});\n      if (ws.every(w => low.includes(w))) sub.set(a.href, {price, name, href: a.href});\n    }\n  }\n  out.push({term: t, firstListed, prefix: [...prefix.values()], sub: [...sub.values()]});\n}\nreturn JSON.stringify(out);\n", "file_path": "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe5.js"}
+--- 145 OUT
+Created "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe5.js" (29 lines, 1486 bytes).
+=== 147 TOOL exec_command
+{"cmd": "penguin browser exec --file probe5.js --save probe5_out.json --no-monitor --timeout 180 2>&1 | head -3; python3 -c \"\nimport json\nd=json.load(open('probe5_out.json'))\nfor e in d:\n    print('==', e['term'], '| prefix', len(e['prefix']), '| sub', len(e['sub']))\n    for r in e['prefix']: print('   P', r['price'], '|', r['name'][:130])\n    for r in e['sub']: print('   S', r['price'], '|', r['name'][:130])\n\"", "description": "Compare prefix-token and substring title matching across six pages"}
+--- 151 OUT
+status: success   tab: 837451538
+return: [{"term":"stove top turkey stuffing","firstListed":[{"price":"$8.49","name":"Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)"},{"price":"$57.29","name":"Campbell's… [saved to /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/probe5_out.json]
+== stove top turkey stuffing | prefix 1 | sub 1
+   P $8.49 | Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)
+   S $8.49 | Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)
+== dairy free cocowhip | prefix 1 | sub 1
+   P $15.62 | So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub
+   S $15.62 | So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub
+== orange vanilla tea | prefix 3 | sub 3
+   P $19.36 | Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch
+   P $18.65 | Kusmi Tea Prince Vladimir - 3.5 oz Loose Tea Tin - Organic Earl Grey Black Tea with Orange - Flavored with Citrus, Cinnamon, Berga
+   P $8.00 | Pipette Daily Nourishing Conditioner | Tear Free Conditioner for Kids | Adds Moisture | 100% Plant-Derived Squalane and Quinoa | O
+   S $19.36 | Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch
+   S $18.65 | Kusmi Tea Prince Vladimir - 3.5 oz Loose Tea Tin - Organic Earl Grey Black Tea with Orange - Flavored with Citrus, Cinnamon, Berga
+   S $8.00 | Pipette Daily Nourishing Conditioner | Tear Free Conditioner for Kids | Adds Moisture | 100% Plant-Derived Squalane and Quinoa | O
+== gingerbread house kit | prefix 3 | sub 3
+   P $2.04 | Mini Elf on the Shelf Gingerbread House Kit by Cookies United
+   P $19.99 | Pre-baked Gingerbread House Kit Value Pack, 17 oz., Pack of 2, Total 34 oz.
+   P $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+   S $2.04 | Mini Elf on the Shelf Gingerbread House Kit by Cookies United
+   S $19.99 | Pre-baked Gingerbread House Kit Value Pack, 17 oz., Pack of 2, Total 34 oz.
+   S $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+== princess sprinkle mix | prefix 5 | sub 5
+   P $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Sprinkles| Yel
+   P $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake Cookie Spr
+   P $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice Cream Deco
+   P $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pastel Pink 
+   P $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Candy Sprinkl
+   S $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Sprinkles| Yel
+   S $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake Cookie Spr
+   S $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice Cream Deco
+   S $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pastel Pink 
+   S $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Candy Sprinkl
+
+### 153 assistant TEXT
+Now I'll confirm each item's cheapest genuine title match by walking the price-ascending search results (cheapest first).
+=== 154 TOOL write_file
+{"content": "const terms = ['stove top turkey stuffing','dairy free cocowhip','orange vanilla tea','gingerbread house kit','princess sprinkle mix'];\nfunction toks(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); }\nfunction wordHit(word, t){\n  if (t === word) return true;\n  if (t === word + 's' || t === word + 'es') return true;\n  if (word.length > 3 && (t === word + 'ed' || t === word + 'd')) return true;\n  return false;\n}\nconst out = [];\nfor (const term of terms) {\n  const ws = toks(term);\n  let found = null, pages = 0, seen = 0, cheapestSub = null;\n  for (let p = 1; p <= 8 && !found; p++) {\n    const url = 'http://localhost:7770/catalogsearch/result/?q=' + encodeURIComponent(term) + '&product_list_order=price&product_list_dir=asc&product_list_limit=36&p=' + p;\n    const res = await fetch(url, {credentials:'same-origin'});\n    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');\n    const tiles = [...doc.querySelectorAll('ol.products li.product-item')];\n    if (!tiles.length) break;\n    pages++;\n    for (const li of tiles) {\n      const a = li.querySelector('a.product-item-link');\n      if (!a) continue;\n      seen++;\n      const name = a.textContent.trim();\n      const tt = toks(name);\n      const price = (li.querySelector('.price')||{textContent:''}).textContent.trim();\n      const priceNum = parseFloat(price.replace(/[^0-9.]/g, ''));\n      if (ws.every(w => tt.some(k => wordHit(w, k)))) {\n        if (!found) found = {name, price, priceNum, href: a.href, page: p};\n      } else if (!cheapestSub && ws.every(w => name.toLowerCase().includes(w))) {\n        cheapestSub = {name, price, priceNum, href: a.href, page: p};\n      }\n    }\n    if (!found && cheapestSub) break;\n  }\n  out.push({term, pages, seen, found, cheapestSubstringMatch: cheapestSub});\n}\nreturn JSON.stringify(out);\n", "file_path": "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/scan.js"}
+--- 158 OUT
+Overwrote "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/scan.js" (38 lines, 1832 bytes).
++35/−69 lines vs the previous content (diff too large to show)
+### 160 assistant TEXT
+Now I'll widen the search to all plausible title matches for each item, reading further result pages.
+=== 161 TOOL write_file
+{"content": "const terms = ['stove top turkey stuffing','dairy free cocowhip','orange vanilla tea','gingerbread house kit','princess sprinkle mix'];\nfunction toks(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); }\nconst out = [];\nfor (const term of terms) {\n  const ws = toks(term);\n  const matches = new Map();\n  let pages = 0, tiles = 0, amount = '';\n  for (let p = 1; p <= 12; p++) {\n    const url = 'http://localhost:7770/catalogsearch/result/?q=' + encodeURIComponent(term) + '&p=' + p + '&product_list_limit=36';\n    const res = await fetch(url, {credentials:'same-origin'});\n    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');\n    if (p === 1) amount = (doc.querySelector('.toolbar-amount')||{textContent:''}).textContent.replace(/\\s+/g,' ').trim();\n    const list = [...doc.querySelectorAll('ol.products li.product-item')];\n    if (!list.length) break;\n    pages++;\n    for (const li of list) {\n      const a = li.querySelector('a.product-item-link');\n      if (!a) continue;\n      tiles++;\n      const name = a.textContent.trim();\n      if (!ws.every(w => name.toLowerCase().includes(w))) continue;\n      const price = (li.querySelector('.price')||{textContent:''}).textContent.trim();\n      if (!matches.has(a.href)) matches.set(a.href, {price, priceNum: parseFloat(price.replace(/[^0-9.]/g,'')), name, href: a.href});\n    }\n  }\n  out.push({term, amount, pages, tiles, matches: [...matches.values()].sort((x,y)=>x.priceNum-y.priceNum)});\n}\nreturn JSON.stringify(out);\n", "file_path": "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/scan2.js"}
+--- 165 OUT
+Created "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/scan2.js" (28 lines, 1508 bytes).
+=== 167 TOOL exec_command
+{"cmd": "penguin browser exec --file scan2.js --save scan2_out.json --no-monitor --timeout 300 2>&1 | head -3; python3 -c \"\nimport json\nd=json.load(open('scan2_out.json'))\nfor e in d:\n    print('==', e['term'], '|', e['amount'], '| pages', e['pages'], '| tiles', e['tiles'], '| matches', len(e['matches']))\n    for r in e['matches'][:25]: print('   ', r['price'], '|', r['name'][:130])\n\"", "description": "Collect every title-substring match across relevance pages"}
+--- 171 OUT
+status: success   tab: 837451538
+return: [{"term":"stove top turkey stuffing","amount":"Items 1-36 of 41791","pages":12,"tiles":432,"matches":[{"price":"$8.49","priceNum":8.49,"name":"Stove Top Turkey Stuffing M… [saved to /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_14-20261210T073326Z/scan2_out.json]
+== stove top turkey stuffing | Items 1-36 of 41791 | pages 12 | tiles 432 | matches 1
+    $8.49 | Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)
+== dairy free cocowhip | Items 1-36 of 28002 | pages 12 | tiles 432 | matches 1
+    $15.62 | So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub
+== orange vanilla tea | Items 1-36 of 6568 | pages 12 | tiles 432 | matches 3
+    $8.00 | Pipette Daily Nourishing Conditioner | Tear Free Conditioner for Kids | Adds Moisture | 100% Plant-Derived Squalane and Quinoa | O
+    $18.65 | Kusmi Tea Prince Vladimir - 3.5 oz Loose Tea Tin - Organic Earl Grey Black Tea with Orange - Flavored with Citrus, Cinnamon, Berga
+    $19.36 | Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch
+== gingerbread house kit | Items 1-36 of 11774 | pages 12 | tiles 432 | matches 3
+    $2.04 | Mini Elf on the Shelf Gingerbread House Kit by Cookies United
+    $18.99 | Candy Land Holiday House Gingerbread Cookie Kit, 31 Oz.
+    $19.99 | Pre-baked Gingerbread House Kit Value Pack, 17 oz., Pack of 2, Total 34 oz.
+== princess sprinkle mix | Items 1-36 of 7499 | pages 12 | tiles 432 | matches 5
+    $5.00 | Edible Cupcake Toppers For Arabian Princess| Colorful Candy Sprinkles Mix Baking Edible Cake Cupcake Toppers Cookie Ice Cream Deco
+    $8.00 | Light Pink Decorating Sprinkle Mix| Valentine’s Day Gender Reveal Baby Shower Princess Colorful Sprinkles| Cake Cupcake Cookie Spr
+    $8.00 | Unicorn Sprinkles Mix| Princess Birthday Cake Cupcake Cookie Sprinkles| Ice Cream Candy Decorating Sprinkles Toppers| Pastel Pink 
+    $20.00 | Pink Ombre Sprinkles Mix| Gender Reveal Valentines Baby Shower Princess Day Cake Cupcake Cookie Sprinkles| Ice Cream Candy Sprinkl
+    $23.50 | Belle Of The Ball Princess Sprinkle Mix| Wedding Colorful Sprinkles| Cake Cupcake Cookie Sprinkles| Ice cream Candy Sprinkles| Yel
+
+### 173 assistant TEXT
+I have the five candidate matches. Now I'll clear the leftover cart rows before adding.
+=== 174 TOOL exec_command
+{"cmd": "A=/opt/penguin-bench/home/projects/default_project/agents/sw_target/agent_state/skills/skillweaver-apis/apis; node $A/remove_cart_items.mjs --args '{\"title_text\":\"Q Mixers\"}'; node $A/remove_cart_items.mjs --args '{\"title_text\":\"Tony Chachere\"}'; node $A/remove_cart_items.mjs --args '{\"title_text\":\"Stove Top\"}'", "description": "Remove the leftover cart rows"}

@@ -1,0 +1,12 @@
+{
+  "iteration": 2,
+  "u": 0.9695183983582031,
+  "test_probability": 0.5,
+  "decision": "explore",
+  "pick": {
+    "name": "search_products_by_keyword",
+    "utilities": {
+      "search_products_by_keyword": 2
+    }
+  }
+}

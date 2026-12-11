@@ -1,0 +1,1 @@
+Test the API add_cheapest_keyword_matches_within_budget with the arguments {"keyword": "energy", "count": 2, "max_price": 20, "budget": 25, "quantity": 1, "title_words": "energy", "max_pages": 2}

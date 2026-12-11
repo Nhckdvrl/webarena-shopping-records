@@ -1,0 +1,438 @@
+import { browser, runApi } from "./skillweaver-api.mjs";
+
+export const meta = {
+  name: "add_products_to_cart",
+  description:
+    "Add each named product to the shopping cart at a given quantity, all in one pass over the products, and return the " +
+    "cart as it stands afterwards. Titles are resolved through the store search: an exact title match wins, otherwise the " +
+    "first result whose title contains the whole name is used, so give titles as the search results print them; when a long " +
+    "title finds nothing, it is retried with its first five and then its first three words. Each add " +
+    "posts the product page's own add-to-cart form with its session form key, so the new rows are appended to whatever the " +
+    "cart already holds and no existing row is changed. Unexpected but normal: the add answers with the product page again " +
+    "plus a 'JavaScript seems to be disabled in your browser' notice instead of the cart, and the row is added anyway; judge " +
+    "the outcome by the returned cart, not by that response. When a name matches nothing, nothing is added at all and the " +
+    "call fails with the closest search results, so a half-filled batch cannot happen. A product with a required custom " +
+    "option (for example a Size radio group whose choices are all unselected, such as '12 Ounce (Pack of 1)' and '12 Ounce " +
+    "(Pack of 3)') gets its first listed choice unless `variant` names another; the choice labels are read from the product " +
+    "page's option configuration. Products without options post product, item, form key and quantity alone.",
+  params: {
+    product_names: {
+      type: "string",
+      description:
+        "Titles to add, one per line (a semicolon separates them too), written as the search results and product pages print them.",
+    },
+    quantity: {
+      type: "number",
+      optional: true,
+      description: "Units of each named product; a whole number of at least 1, default 1.",
+    },
+    variant: {
+      type: "string",
+      optional: true,
+      description:
+        "Label of a required custom option to use for every named product that has one, e.g. '12 Ounce (Pack of 1)'; default is that group's first listed choice.",
+    },
+  },
+  returns:
+    "{added: [{requested, matched, quantity, variant, status}], cart: [{name, quantity, variant, subtotal}]} — one `added` " +
+    "entry per product in the order given: `matched` is the product page actually used, `variant` the chosen option label or " +
+    "an empty string, `status` the HTTP status of the add. `cart` holds every line item the cart page shows afterwards in cart " +
+    "order, where a row's `variant` is the page's own label-and-value pair such as 'Size / 12 Ounce (Pack of 1)'.",
+  usage_log: [
+    "iter_0: product_names 'Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)' with variant '12 Ounce (Pack of 1)', " +
+      "\"Tony Chachere's More Spice Creole Seasoning - 14 oz\" and 'Q Mixers Premium Ginger Ale: Real Ingredients & Less Sweet, " +
+      "6.7 Fl Oz (24 Bottles)', quantity 1: all three matched exactly; each add answered 200 with the product page and the " +
+      "JavaScript-disabled notice; the returned cart then listed exactly those three rows at quantity 1, while three unrelated " +
+      "items the cart already held stayed in place.",
+    "iter_0: the store renders a product's Size radio group with no choice preselected, so without `variant` such a product " +
+      "takes the first listed choice; the caller who needs another one names it.",
+  ],
+};
+
+function pageScript(items) {
+  return `
+const wanted = ${JSON.stringify(items)};
+const norm = function (value) {
+  return String(value === null || value === undefined ? "" : value).replace(/\\s+/g, " ").trim();
+};
+const keyOf = function (value) {
+  return norm(value).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+};
+const load = async function (path) {
+  const response = await fetch(path, { credentials: "include" });
+  const text = await response.text();
+  return { status: response.status, html: text, doc: new DOMParser().parseFromString(text, "text/html") };
+};
+const searchTitles = async function (query) {
+  const page = await load("/catalogsearch/result/?q=" + encodeURIComponent(query));
+  const seen = {};
+  const found = [];
+  const links = page.doc.querySelectorAll("li.product-item .product-item-link");
+  for (let i = 0; i < links.length; i = i + 1) {
+    const href = links[i].getAttribute("href");
+    if (!href || seen[href]) continue;
+    seen[href] = true;
+    found.push({ name: norm(links[i].textContent), href: href });
+  }
+  return found;
+};
+const resolveTitle = async function (name) {
+  const target = keyOf(name);
+  const words = target.split(" ").filter(function (word) { return word.length > 0; });
+  const queries = [name, words.slice(0, 5).join(" "), words.slice(0, 3).join(" ")];
+  const seenHref = {};
+  const candidates = [];
+  const triedQuery = {};
+  let match = null;
+  for (let q = 0; q < queries.length && !match; q = q + 1) {
+    const query = norm(queries[q]);
+    if (!query || triedQuery[query]) continue;
+    triedQuery[query] = true;
+    const found = await searchTitles(query);
+    for (let i = 0; i < found.length; i = i + 1) {
+      if (seenHref[found[i].href]) continue;
+      seenHref[found[i].href] = true;
+      candidates.push(found[i]);
+    }
+    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+      if (keyOf(candidates[i].name) === target) match = candidates[i];
+    }
+    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+      if (keyOf(candidates[i].name).indexOf(target) !== -1) match = candidates[i];
+    }
+  }
+  const names = [];
+  for (let i = 0; i < candidates.length && i < 5; i = i + 1) names.push(candidates[i].name);
+  return { match: match, candidates: names };
+};
+const optionLabel = function (html, value) {
+  const at = html.indexOf('"' + value + '":{"prices"');
+  if (at < 0) return "";
+  const nameAt = html.indexOf('"name":"', at);
+  if (nameAt < 0 || nameAt - at > 400) return "";
+  let i = nameAt + 8;
+  let out = "";
+  while (i < html.length) {
+    const ch = html.charAt(i);
+    if (ch === "\\\\") {
+      out += html.charAt(i + 1);
+      i = i + 2;
+      continue;
+    }
+    if (ch === '"') break;
+    out += ch;
+    i = i + 1;
+  }
+  return norm(out);
+};
+const chooseOptions = function (form, html, variant) {
+  const chosen = [];
+  const wantKey = variant ? keyOf(variant) : "";
+  const order = [];
+  const groups = {};
+  const fields = form.querySelectorAll('select[name^="options["], input[type=radio][name^="options["]');
+  for (let i = 0; i < fields.length; i = i + 1) {
+    const field = fields[i];
+    const name = field.getAttribute("name");
+    if (!groups[name]) {
+      groups[name] = [];
+      order.push(name);
+    }
+    if (field.tagName === "SELECT") {
+      for (let j = 0; j < field.options.length; j = j + 1) {
+        const option = field.options[j];
+        if (!option.value) continue;
+        groups[name].push({ value: option.value, label: norm(option.textContent), checked: option.selected });
+      }
+    } else {
+      const label = optionLabel(html, field.value) || field.value;
+      groups[name].push({ value: field.value, label: label, checked: field.checked });
+    }
+  }
+  for (let i = 0; i < order.length; i = i + 1) {
+    const options = groups[order[i]];
+    let pick = null;
+    if (wantKey) {
+      for (let j = 0; j < options.length; j = j + 1) {
+        if (keyOf(options[j].label) === wantKey || keyOf(options[j].value) === wantKey) {
+          pick = options[j];
+          break;
+        }
+      }
+    }
+    if (!pick) {
+      for (let j = 0; j < options.length; j = j + 1) {
+        if (options[j].checked) {
+          pick = options[j];
+          break;
+        }
+      }
+    }
+    if (!pick && options.length > 0) pick = options[0];
+    if (pick) chosen.push({ name: order[i], value: pick.value, label: pick.label });
+  }
+  return chosen;
+};
+const readCartRows = function (doc) {
+  const rows = [];
+  const trs = doc.querySelectorAll("tr.item-info");
+  for (let i = 0; i < trs.length; i = i + 1) {
+    const tr = trs[i];
+    const nameEl = tr.querySelector(".product-item-name");
+    const qtyEl = tr.querySelector("input.qty");
+    const options = tr.querySelectorAll("dl.item-options dt, dl.item-options dd");
+    const parts = [];
+    for (let j = 0; j < options.length; j = j + 1) {
+      const text = norm(options[j].textContent);
+      if (options[j].tagName === "DT" || parts.length === 0) parts.push(text);
+      else parts.push(parts.pop() + " / " + text);
+    }
+    let priceEl = tr.querySelector(".subtotal .price");
+    if (!priceEl) priceEl = tr.querySelector(".price");
+    rows.push({
+      name: norm(nameEl ? nameEl.textContent : ""),
+      quantity: qtyEl ? Number(qtyEl.value) : null,
+      variant: parts.join(" / "),
+      subtotal: norm(priceEl ? priceEl.textContent : "")
+    });
+  }
+  return rows;
+};
+const addOne = async function (item, target) {
+  const url = new URL(target.href, location.origin);
+  const page = await load(url.pathname + url.search);
+  const form = page.doc.querySelector("form#product_addtocart_form");
+  if (!form) throw new Error("no add-to-cart form on " + url.pathname);
+  const body = new URLSearchParams();
+  const product = form.querySelector('input[name="product"]');
+  const itemField = form.querySelector('input[name="item"]');
+  const formKey = form.querySelector('input[name="form_key"]');
+  body.append("product", product ? product.value : "");
+  if (itemField) body.append("item", itemField.value);
+  body.append("form_key", formKey ? formKey.value : "");
+  body.append("qty", String(item.quantity));
+  const options = chooseOptions(form, page.html, item.variant);
+  const labels = [];
+  for (let i = 0; i < options.length; i = i + 1) {
+    body.append(options[i].name, options[i].value);
+    labels.push(options[i].label || options[i].value);
+  }
+  const action = new URL(form.getAttribute("action"), location.origin);
+  const response = await fetch(action.pathname + action.search, {
+    method: "POST",
+    credentials: "include",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: body.toString()
+  });
+  const text = await response.text();
+  return { status: response.status, variant: labels.join(" / "), length: text.length };
+};
+const resolved = [];
+const unresolved = [];
+for (let i = 0; i < wanted.length; i = i + 1) {
+  const found = await resolveTitle(wanted[i].name);
+  if (found.match) resolved.push({ item: wanted[i], target: found.match });
+  else unresolved.push({ requested: wanted[i].name, candidates: found.candidates });
+}
+if (unresolved.length > 0) return JSON.stringify({ unresolved: unresolved });
+const added = [];
+for (let i = 0; i < resolved.length; i = i + 1) {
+  const entry = resolved[i];
+  const result = await addOne(entry.item, entry.target);
+  added.push({
+    requested: entry.item.name,
+    matched: entry.target.name,
+    quantity: entry.item.quantity,
+    variant: result.variant,
+    status: result.status
+  });
+}
+const cartPage = await load("/checkout/cart");
+return JSON.stringify({ added: added, cart: readCartRows(cartPage.doc) });
+`;
+}
+
+export async function run({ product_names, quantity, variant }) {
+  const names = String(product_names)
+    .split(/[\n;]+/)
+    .map((part) => part.trim())
+    .filter((part) => part.length > 0);
+  if (names.length === 0) throw new Error("product_names lists no product title");
+  const units = quantity === undefined ? 1 : quantity;
+  if (!Number.isInteger(units) || units < 1) {
+    throw new Error(`quantity must be a whole number of at least 1, got ${JSON.stringify(quantity)}`);
+  }
+  const wantedVariant = variant === undefined ? "" : variant;
+  const items = names.map((name) => ({ name: name, quantity: units, variant: wantedVariant }));
+  browser.open("/");
+  const raw = browser.exec(pageScript(items), { timeout: "120s" });
+  const out = typeof raw === "string" ? JSON.parse(raw) : raw;
+  if (out.unresolved !== undefined) {
+    const detail = out.unresolved.map((entry) =>
+      entry.candidates.length > 0
+        ? `${entry.requested} (closest search results: ${entry.candidates.join(" | ")})`
+        : `${entry.requested} (the search returned nothing)`,
+    );
+    throw new Error(`nothing was added, no product matched: ${detail.join("; ")}`);
+  }
+  return { added: out.added, cart: out.cart };
+}
+
+runApi(import.meta.url, meta, run);
+=====
+import { browser, runApi } from "./skillweaver-api.mjs";
+
+// The store reads the order from the query string: product_list_order=price on its own lists the most expensive
+// product first, and it is product_list_dir=asc that reverses it to the cheapest first.
+const SORT_QUERIES = {
+  relevance: "",
+  price_low: "&product_list_order=price&product_list_dir=asc",
+  price_high: "&product_list_order=price",
+  name: "&product_list_order=name",
+};
+
+export const meta = {
+  name: "search_products_by_keyword",
+  description:
+    "Search the catalog for a keyword and return the products of the first result page in the order the store lists " +
+    "them, with each product's title, price and product-page address. `sort` picks the order. Unexpected but normal: " +
+    "a keyword match is not confined to product titles — a search for 'tea' reported 'Items 1-12 of 3101' and its " +
+    "cheapest page held a summer sundress, a dress, a tote bag and a pair of wedge sandals whose titles never show the " +
+    "word — so a price-ordered list can begin with products from unrelated departments, and the results are reported " +
+    "as the store lists them rather than filtered by the keyword. The price order runs cheapest first only with " +
+    "product_list_dir=asc; product_list_order=price alone lists the most expensive first, and relevance order is not " +
+    "price order (the same 'tea' search began at $69.00 by relevance, at $4,930.00 with price alone and at $0.48 with " +
+    "price plus the ascending direction). One product can be listed by two tiles on a page, so results are de-duplicated " +
+    "by address, keeping the first. Only the first page is read; `next_page` holds the path of the store's own " +
+    "next-page link when the toolbar offers one.",
+  params: {
+    keyword: {
+      type: "string",
+      description: "Words to search for, as a shopper would type them into the header search box.",
+    },
+    sort: {
+      type: "string",
+      optional: true,
+      description:
+        "One of 'relevance' (the default, no order parameter), 'price_low', 'price_high' or 'name'. 'price_low' sends " +
+        "product_list_order=price with product_list_dir=asc, 'price_high' sends product_list_order=price alone, which " +
+        "the store treats as most expensive first, and 'name' sends product_list_order=name.",
+    },
+  },
+  returns:
+    "{keyword, sort, total_matches, shown_from, shown_to, amount_text, next_page, products: [{name, price, address}]} — " +
+    "total_matches is the whole match count the toolbar states (3101 for 'tea') and shown_from/shown_to the range of the " +
+    "current page; amount_text is the toolbar sentence both were read from; next_page is a site-relative path to the " +
+    "following result page, or an empty string when there is none; `price` is the currency string the tile shows " +
+    "('$0.48') and `address` the product page's absolute URL. `products` is empty when nothing matched.",
+  usage_log: [
+    "iter_2: keyword 'tea' with sort 'price_low' listed 12 products on a list of 3,101 matches ('Items 1-12 of 3101'), " +
+      "in non-decreasing price order from $0.48 and $0.99 to $1.02 and $1.32; the tile prices and titles matched the " +
+      "search page the caller was looking at.",
+    "iter_2: the same search with sort 'relevance' began at $69.00, $11.80 and $32.98; with sort 'price_high' it began " +
+      "at $4,930.00, $4,639.67 and $4,400.00 — so product_list_order=price alone is the descending direction and " +
+      "'price_low' needs product_list_dir=asc. Each of the three orders still reported 'Items 1-12 of 3101'.",
+    "iter_2: the match is not a title filter — the 'tea' search's cheapest page held a sundress, a dress, a candy tote " +
+      "bag, wedge sandals and sneakers while 'Honest Tea Organic Fair Trade Half Tea & Half Lemonade' sat fourth at " +
+      "$1.32, so a price-ordered head of the list holds products from other departments.",
+    "iter_7: keyword 'coffee' with sort 'price_low' returned ok:true and reported 'Items 1-12 of 4871' with the " +
+      "twelve tiles running $0.01, $0.19, $0.39, $0.79, $1.03, $1.05, $1.06, $1.11 twice, $1.15, $1.48 and $1.52 — " +
+      "the full page arrived with the first tile already the cheapest match, so one call was enough for a " +
+      "'three cheapest' question and no next page was needed; `next_page` held " +
+      "'/catalogsearch/result/index/?p=2&product_list_dir=asc&product_list_order=price&q=coffee', carrying both order " +
+      "parameters on as documented.",
+    "iter_7: the 'coffee' head held a women's top, leggings, a toothpaste powder and a lipstick, so the cheapest " +
+      "matches of a keyword need not be products of that kind; a small `shown_to` (12) against a large " +
+      "`total_matches` (4871) does not mean only twelve matched, only that the page shows twelve.",
+  ],
+};
+
+function listScript() {
+  return `
+const norm = function (value) {
+  return String(value === null || value === undefined ? "" : value).replace(/\\s+/g, " ").trim();
+};
+const toNumber = function (text) {
+  const value = Number(String(text).replace(/,/g, ""));
+  return isNaN(value) ? null : value;
+};
+const items = [];
+const seen = {};
+const tiles = document.querySelectorAll("li.product-item");
+for (let i = 0; i < tiles.length; i = i + 1) {
+  const tile = tiles[i];
+  let link = tile.querySelector("a.product-item-link");
+  if (!link) link = tile.querySelector(".product-item-name a");
+  if (!link) link = tile.querySelector("a");
+  if (!link) continue;
+  const name = norm(link.textContent);
+  const address = link.href;
+  if (!name || !address || seen[address]) continue;
+  seen[address] = true;
+  const priceEl = tile.querySelector(".price");
+  items.push({ name: name, price: norm(priceEl ? priceEl.textContent : ""), address: address });
+}
+const amountEl = document.querySelector(".toolbar-amount") || document.querySelector(".toolbar");
+const amountText = norm(amountEl ? amountEl.textContent : "");
+let shownFrom = null;
+let shownTo = null;
+let totalMatches = null;
+const range = /(\\d[\\d,]*)\\s*[\\-\\u2013]\\s*(\\d[\\d,]*)\\s+of\\s+(\\d[\\d,]*)/i.exec(amountText);
+if (range) {
+  shownFrom = toNumber(range[1]);
+  shownTo = toNumber(range[2]);
+  totalMatches = toNumber(range[3]);
+} else {
+  const single = /(\\d[\\d,]*)\\s+Items?/i.exec(amountText);
+  if (single) {
+    totalMatches = toNumber(single[1]);
+    shownFrom = totalMatches > 0 ? 1 : 0;
+    shownTo = totalMatches;
+  }
+}
+let nextPage = "";
+const nextEl = document.querySelector(".pages a.action.next");
+if (nextEl) {
+  const href = new URL(nextEl.href);
+  nextPage = href.pathname + href.search;
+}
+return JSON.stringify({
+  total_matches: totalMatches,
+  shown_from: shownFrom,
+  shown_to: shownTo,
+  amount_text: amountText,
+  next_page: nextPage,
+  items: items
+});
+`;
+}
+
+export async function run({ keyword, sort }) {
+  const wanted = String(keyword === undefined ? "" : keyword).replace(/\s+/g, " ").trim();
+  if (wanted === "") throw new Error("keyword is required.");
+  const order = sort === undefined ? "relevance" : String(sort).replace(/\s+/g, " ").trim().toLowerCase();
+  if (!Object.prototype.hasOwnProperty.call(SORT_QUERIES, order)) {
+    throw new Error(
+      "Unknown sort '" + sort + "'; use one of " + Object.keys(SORT_QUERIES).join(", ") + ".",
+    );
+  }
+  browser.open("/catalogsearch/result/?q=" + encodeURIComponent(wanted) + SORT_QUERIES[order]);
+  browser.waitFor(
+    "document.querySelector('li.product-item') || /Search results for|no results/i.test(document.body.textContent)",
+    { timeoutMs: 15_000 },
+  );
+  const raw = browser.exec(listScript());
+  const page = typeof raw === "string" ? JSON.parse(raw) : raw;
+  return {
+    keyword: wanted,
+    sort: order,
+    total_matches: page.total_matches,
+    shown_from: page.shown_from,
+    shown_to: page.shown_to,
+    amount_text: page.amount_text,
+    next_page: page.next_page,
+    products: page.items,
+  };
+}
+
+runApi(import.meta.url, meta, run);

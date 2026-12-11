@@ -1,0 +1,5 @@
+ITERATION 34, ATTEMPT 1 — VOID (controller error, not a Target failure).
+Cause: I wrote OUT/iter_34/choose.json and saved the Proposer's reply only after launching, so run_cell.sh read a missing/empty task.txt and wrote a README whose "Task:" line was blank.
+Session: session-2026-12-10-11-22-11-db36aafe (workspace iter_34-20261210T112211Z).
+Evidence: the Target reported the empty Task line, checked the browser session read-only (cart 9 items, Subtotal $45.01 / Shipping $45.00 / Order Total $90.01), saved final.png, and refused to invent a task. Trace `{"calls":13,"other_hosts":[],"local_hosts":[],"problems":[]}`, library unchanged, state-diff `changed: []`.
+No site change, no library change, no role output used. Nothing published. The attempt is voided and the iteration re-run with the task text saved (task.txt written before the relaunch).

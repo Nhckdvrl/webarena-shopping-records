@@ -1,0 +1,1 @@
+{"task_id": 125, "status": "scored", "valid": true, "score": 0.0, "answer": "$1.46 – $179.99 (cheapest AKwell Anti Teeth-Grinding Dental Guard $1.46; dearest Custom Dental Night Guard for Teeth Grinding by Pro Teeth Guard $179.99)", "final_url": null, "error": null, "invalid_reasons": []}

@@ -1,0 +1,2 @@
+Models:
+* penguin-go  deepseek-flash  vision=Y  client_type=mmsp  api_key=<configured>  base_url=https://go.penguin.ooo/api/v1

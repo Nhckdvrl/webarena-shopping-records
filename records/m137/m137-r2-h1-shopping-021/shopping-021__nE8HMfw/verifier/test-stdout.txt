@@ -1,0 +1,1 @@
+{"task_id": 21, "status": "scored", "valid": true, "score": 0.0, "answer": "Dibbins, Anglebert Dinkherhump, Catso, Michelle Davis", "final_url": null, "error": null, "invalid_reasons": []}

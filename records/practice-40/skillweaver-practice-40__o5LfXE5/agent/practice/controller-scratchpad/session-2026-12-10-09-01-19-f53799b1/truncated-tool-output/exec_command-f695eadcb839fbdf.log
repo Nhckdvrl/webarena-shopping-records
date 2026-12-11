@@ -1,0 +1,165 @@
+### 29 OUT
+     1	---
+     2	name: skillweaver-apis
+     3	description: A skill library of tested API scripts for one website, learned by practising on it - read its index before your first action on a task on that website.
+     4	version: 2026.12.10.22
+     5	---
+     6	
+     7	# Skill library
+     8	
+     9	`apis/INDEX.md` beside this file lists API scripts that automate tasks on the website it names, each with its parameters, what it returns, how often it was tested and a usage log; `site.md` describes the website's features. Before your first action on a task on that website, read both in full and decide, step by step, which APIs could help with the task. Call an API from the shell as `node <absolute path of this directory>/apis/<name>.mjs --args '<JSON object of its parameters>'`; it drives the agent browser and prints one JSON line. Check its result against what the page shows; when it fails or no API fits, do the task with your ordinary browser tools. An API is a shortcut, not a guarantee: prefer the tested ones, and keep the output the task asks for. Never change this Skill, its files or anything else in your Agent State.
+### 31 CALL exec_command
+{"description": "Inspect the remove_cart_items API script and the browser CLI help", "cmd": "cd /opt/penguin-bench/home/projects/default_project/agents/sw_target/agent_state/skills/skillweaver-apis/apis && ls && sed -n 1,200p remove_cart_items.mjs"}
+### 35 OUT
+INDEX.md
+add_cheapest_department_products_within_budget.mjs
+add_cheapest_matches_within_budget.mjs
+add_products_to_cart.mjs
+find_cheapest_products.mjs
+find_cheapest_reviewed_product.mjs
+library.json
+list_department_products.mjs
+rank_featured_products.mjs
+read_cart_contents.mjs
+read_cheapest_products_under_price.mjs
+read_product_details.mjs
+remove_cart_items.mjs
+search_products_by_keyword.mjs
+search_products_by_name_and_price.mjs
+skillweaver-api.mjs
+update_cart_item_quantity.mjs
+import { browser, runApi } from "./skillweaver-api.mjs";
+
+export const meta = {
+  name: "remove_cart_items",
+  description:
+    "Delete shopping-cart line items whose title contains a piece of text, matching without regard to case, and return the " +
+    "cart afterwards. Useful to leave the cart holding only certain products when it already held others. Only items whose " +
+    "title matches are removed; everything else stays untouched. Unexpected but normal: the delete answers with a fresh cart " +
+    "page whose message area still shows the earlier 'You added …' notices, so a removal is confirmed by the returned cart " +
+    "no longer listing the titles, not by the message text. Calling it with text that matches nothing changes nothing and " +
+    "returns the cart unchanged, reporting zero removals.",
+  params: {
+    title_text: {
+      type: "string",
+      description: "Text a line item's title must contain to be removed, for example a brand name; every match is removed.",
+    },
+  },
+  returns:
+    "{removed: [{name, quantity}], cart: [{name, quantity, variant, subtotal}]} — the items actually deleted, then every " +
+    "line item the cart page shows afterwards in cart order.",
+  usage_log: [
+    "iter_0: the cart held three unrelated items (a table lamp, a coat rack, a lingerie bodysuit) beside the three products " +
+      "just added; removing them by title text left exactly the three wanted rows at quantity 1, and each delete answered 200 " +
+      "with the row gone from the re-read cart.",
+  ],
+};
+
+function pageScript(titleText) {
+  return `
+const wantKey = ${JSON.stringify(String(titleText))}.toLowerCase();
+const norm = function (value) {
+  return String(value === null || value === undefined ? "" : value).replace(/\\s+/g, " ").trim();
+};
+const load = async function (path) {
+  const response = await fetch(path, { credentials: "include" });
+  const text = await response.text();
+  return { status: response.status, html: text, doc: new DOMParser().parseFromString(text, "text/html") };
+};
+const readRows = function (doc) {
+  const rows = [];
+  const trs = doc.querySelectorAll("tr.item-info");
+  for (let i = 0; i < trs.length; i = i + 1) {
+    const tr = trs[i];
+    const nameEl = tr.querySelector(".product-item-name");
+    const qtyEl = tr.querySelector("input.qty");
+    let idField = tr.querySelector('input[name^="cart["]');
+    let id = "";
+    const nameAttr = idField ? idField.getAttribute("name") : "";
+    if (nameAttr) {
+      const found = nameAttr.match(
+### 37 CALL exec_command
+{"cmd": "cd /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z && penguin browser --help", "description": "Check the penguin browser CLI options"}
+### 41 OUT
+Usage: penguin browser [options] [command]
+
+Drive the agent browser: status, tabs, page actions, screenshots, CDP
+
+Options:
+  -h, --help                  display help for command
+
+Commands:
+  status [options]            Whether the agent browser is available, which
+                              backend it is, and its tabs
+  tabs [options]              List the open tabs (* marks the active one)
+  open [options] <url>        Open a URL in the active tab (in a new one when
+                              none is open), or in a new tab with --new-tab
+  switch [options] <tab-id>   Make a tab the active one
+  close [options] [tab-id]    Close a tab (default: the active one)
+  scan [options]              Read the page as simplified HTML (or plain text
+                              with --text), after the tab list; hidden list
+                              items show as a [FAKE ELEMENT] hint
+  exec [options] [script]     Run JavaScript in the page; prints its return
+                              value, the elements that changed, transient
+                              messages and new tabs
+  click [options] [selector]  Click an element by CSS selector, or a point with
+                              --at, with trusted mouse events
+  type [options] <text>       Type text into the focused element (or
+                              --selector), optionally pressing Enter afterwards
+  screenshot [options]        Save a PNG screenshot of the tab
+  cdp [options] <method>      Send a raw Chrome DevTools Protocol command to the
+                              tab
+  resize [options] [size]     Give the tab a fixed page size (the page really is
+                              that size; the Browser panel scales it to fit),
+                              fit it to the panel again with --fit, or print its
+                              size with neither
+  import [options]            Import cookies (sign-ins) and history from a
+                              browser installed on this machine (neither flag:
+                              both)
+  history [options] [query]   Search the built-in browser's history (most
+                              visited first, then most recent)
+  help [command]              display help for command
+
+### 43 CALL exec_command
+{"cmd": "cd /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z && node /opt/penguin-bench/home/projects/default_project/agents/sw_target/agent_state/skills/skillweaver-apis/apis/read_cart_contents.mjs --args '{}'", "description": "Read the current cart contents with the SkillWeaver API", "yield_time_ms": 180000}
+### 47 OUT
+{"ok":true,"result":{"empty":false,"item_count":12,"items":[{"name":"Mini Elf on the Shelf Gingerbread House Kit by Cookies United","quantity":1,"variant":"","price":"$2.04","subtotal":"$2.04"},{"name":"Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)","quantity":1,"variant":"Size / 12 Ounce (Pack of 1)","price":"$8.49","subtotal":"$8.49"},{"name":"So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub","quantity":1,"variant":"","price":"$15.62","subtotal":"$15.62"},{"name":"Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch","quantity":1,"variant":"","price":"$19.36","subtotal":"$19.36"},{"name":"Gibobby Womens Running Shoes,Walking Shoes Slip-on Lightweight Sneakers Work Mesh Casual Running Jogging Shoes","quantity":1,"variant":"Color / Black / Size / 7","price":"$0.01","subtotal":"$0.01"},{"name":"StarKist AmazonFresh Tuna Creations Ginger Sesame - 2.6 Oz Pouch, 2.6 Oz","quantity":1,"variant":"","price":"$0.05","subtotal":"$0.05"},{"name":"Sandals Women Dressy Summer, Womens Platform Sandals Flip Flops Zipper Open Toe Slip On Gladiator Wedge Strappy Sandals","quantity":1,"variant":"Color / A-1 Black / Size / 6.5-7","price":"$0.11","subtotal":"$0.11"},{"name":"Double-Sided Wooden Comb Massage Comb Anti Static Fine And Coarse Teeth For Hair Mustaches","quantity":1,"variant":"","price":"$0.12","subtotal":"$0.12"},{"name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","quantity":1,"variant":"","price":"$0.24","subtotal":"$0.24"},{"name":"Sugoi 80X100 Mini Portable Monocular Handheld Telescope BAK4 Prism FMC, Waterproof Shockproof Scope for Birds Animals Watching Hunting Camping Travelling Scenery","quantity":2,"variant":"","price":"$0.01","subtotal":"$0.02"},{"name":"Wireless Earbuds Mics Call Noise Canceling & Wireless Charging Case,Bluetooth 5.0 Headset Wireless Earphones Mini Earbuds Stereo Headphones (White)","quantity":2,"variant":"Color / Black","price":"$0.01","subtotal":"$0.02"},{"name":"Bluetooth Speake Portable Waterproof Premium Rose Gold 3D Mini Speaker with Portable Waterproof Case Mic,A14 (Pink)","quantity":2,"variant":"Color / Blue","price":"$0.01","subtotal":"$0.02"}],"totals":{"subtotal":"$46.10","shipping":"$75.00","order_total":"$121.10"}}}
+
+### 49 CALL exec_command
+{"cmd": "cd /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z && penguin browser status; penguin browser exec --help", "description": "Check browser availability and exec usage"}
+### 53 OUT
+status: available · backend: chrome (Chrome 159 on Linux, extension 0.2.21)
+tabs: *837451538 Shopping Cart
+Usage: penguin browser exec [options] [script]
+
+Run JavaScript in the page; prints its return value, the elements that changed,
+transient messages and new tabs
+
+Arguments:
+  script                JavaScript, run as the body of an async function: end
+                        with `return <value>`. "-" reads it from stdin
+
+Options:
+  --file <file>         Read the script from this file
+  --save <file>         Write the whole return value to this file and print only
+                        its start
+  --no-monitor          Skip change tracking: faster, for scripts that only read
+  --timeout <duration>  Script time limit: 30s, 2m or bare seconds (default 15s)
+  --accept-dialogs      Accept the page's confirm, prompt and leave-page dialogs
+                        too (alerts always are; without this the others are
+                        dismissed)
+  --tab <id>            Tab id, or "active" (default)
+  --json                Print raw JSON instead of the rendered output
+  --server <url>        Server URL to connect to (defaults to PENGUIN_API_URL,
+                        then the local running server, then auto-start)
+  -h, --help            display help for command
+
+### 55 CALL write_file
+{"file_path": "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z/clear_cart.js", "content": "const load = async function (path) {\n  const response = await fetch(path, { credentials: \"include\" });\n  const text = await response.text();\n  return { status: response.status, html: text, doc: new DOMParser().parseFromString(text, \"text/html\") };\n};\nconst norm = function (value) {\n  return String(value === null || value === undefined ? \"\" : value).replace(/\\s+/g, \" \").trim();\n};\nconst readRows = function (doc) {\n  const rows = [];\n  const trs = doc.querySelectorAll(\"tr.item-info\");\n  for (let i = 0; i < trs.length; i = i + 1) {\n    const tr = trs[i];\n    const nameEl = tr.querySelector(\".product-item-name\");\n    const qtyEl = tr.querySelector(\"input.qty\");\n    let id = \"\";\n    const idField = tr.querySelector('input[name^=\"cart[\"]');\n    const nameAttr = idField ? idField.getAttribute(\"name\") : \"\";\n    if (nameAttr) {\n      const found = nameAttr.match(/cart\\[(\\d+)\\]/);\n      if (found) id = found[1];\n    }\n    let priceEl = tr.querySelector(\".subtotal .price\");\n    if (!priceEl) priceEl = tr.querySelector(\".price\");\n    rows.push({\n      id: id,\n      name: norm(nameEl ? nameEl.textContent : \"\"),\n      quantity: qtyEl ? Number(qtyEl.value) : null,\n      subtotal: norm(priceEl ? priceEl.textContent : \"\"),\n    });\n  }\n  return rows;\n};\n\nconst first = await load(\"/checkout/cart\");\nconst formKeyEl = first.doc.querySelector('input[name=\"form_key\"]');\nconst formKey = formKeyEl ? formKeyEl.value : \"\";\nconst before = readRows(first.doc);\n\nconst removed = [];\nconst failures = [];\nfor (let i = 0; i < before.length; i = i + 1) {\n  const row = before[i];\n  if (!row.id) {\n    failures.push({ name: row.name, reason: \"no cart id\" });\n    continue;\n  }\n  const body = new URLSearchParams();\n  body.append(\"form_key\", formKey);\n  body.append(\"id\", row.id);\n  body.append(\"cart[\" + row.id + \"][qty]\", \"0\");\n  const response = await fetch(\"/checkout/cart/delete\", {\n    method: \"POST\",\n    credentials: \"include\",\n    headers: { \"Content-Type\": \"application/x-www-form-urlencoded\" },\n    body: body.toString(),\n  });\n  const text = await response.text();\n  const after = readRows(new DOMParser().parseFromString(text, \"text/html\"));\n  let still = false;\n  for (let j = 0; j < after.length; j = j + 1) {\n    if (after[j].id === row.id) still = true;\n  }\n  if (still) failures.push({ name: row.name, reason: \"still present after delete\", status: response.status });\n  else removed.push({ name: row.name, quantity: row.quantity });\n}\n\nconst finalPage = await load(\"/checkout/cart\");\nconst left = readRows(finalPage.doc);\nconst totalsRows = [];\nconst trs = finalPage.doc.querySelectorAll(\"#cart-totals tr\");\nfor (let i = 0; i < trs.length; i = i + 1) {\n  totalsRows.push(norm(trs[i].textContent));\n}\n\nre
+### 59 OUT
+Created "/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z/clear_cart.js" (85 lines, 2950 bytes).
+### 61 CALL exec_command
+{"cmd": "cd /opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter_22-20261210T085840Z && penguin browser exec --file clear_cart.js --timeout 120s", "description": "Delete every cart line item via the cart page's delete route", "yield_time_ms": 180000}
+### 65 OUT
+status: success   tab: 837451538
+return: {"removed_count":12,"removed":[{"name":"Mini Elf on the Shelf Gingerbread House Kit by Cookies United","quantity":1},{"name":"Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)","quantity":1},{"name":"So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub","quantity":1},{"name":"Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch","quantity":1},{"name":"Gibobby Womens Running Shoes,Walking Shoes Slip-on Lightweight Sneakers Work Mesh Casual Running Jogging Shoes","quantity":1},{"name":"StarKist AmazonFresh Tuna Creations Ginger Sesame - 2.6 Oz Pouch, 2.6 Oz","quantity":1},{"name":"Sandals Women Dressy Summer, Womens Platform Sandals Flip Flops Zipper Open Toe Slip On Gladiator Wedge Strappy Sandals","quantity":1},{"name":"Double-Sided Wooden Comb Massage Comb Anti Static Fine And Coarse Teeth For Hair Mustaches","quantity":1},{"name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","quantity":1},{"name":"Sugoi 80X100 Mini Portable Monocular Handheld Telescope BAK4 Prism FMC, Waterproof Shockproof Scope for Birds Animals Watching Hunting Camping Travelling Scenery","quantity":2},{"name":"Wireless Earbuds Mics Call Noise Canceling & Wireless Charging Case,Bluetooth 5.0 Headset Wireless Earphones Mini Earbuds Stereo Headphones (White)","quantity":2},{"name":"Bluetooth Speake Portable Waterproof Premium Rose Gold 3D Mini Speaker with Portable Waterproof Case Mic,A14 (Pink)","quantity":2}],"before_count":12,"before":[{"id":"567","name":"Mini Elf on the Shelf Gingerbread House Kit by Cookies United","quantity":1,"subtotal":"$2.04"},{"id":"569","name":"Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)","quantity":1,"subtotal":"$8.49"},{"id":"570","name":"So Delicious Dairy Free CocoWhip Light, Vegan, Non-GMO Project Verified, 9 oz. Tub","quantity":1,"subtotal":"$15.62"},{"id":"574","name":"Elmwood Inn Fine Teas, Orange Vanilla Caffeine-free Fruit Infusion, 16-Ounce Pouch","quantity":1,"subtotal":"$19.36"},{"id":"575","name":"Gibobby Womens Running Shoes,Walking Shoes Slip-on Lightweight Sneakers Work Mesh Casual Running Jogging Shoes","quantity":1,"subtotal":"$0.01"},{"id":"576","name":"StarKist AmazonFresh Tuna Creations Ginger Sesame - 2.6 Oz Pouch, 2.6 Oz","quantity":1,"subtotal":"$0.05"},{"id":"577","name":"Sandals Women Dressy Summer, Womens Platform Sandals Flip Flops Zipper Open Toe Slip On Gladiator Wedge Strappy Sandals","quantity":1,"subtotal":"$0.11"},{"id":"578","name":"Double-Sided Wooden Comb Massage Comb Anti Static Fine And Coarse Teeth For Hair Mustaches","quantity":1,"subtotal":"$0.12"},{"id":"579","name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","quantity":1,"subtotal":"$0.24"},{"id":"580","name":"Sugoi 80X100 Mini Portable Monocular Handheld Telescope BAK4 Prism FMC, Waterproof Shockproof Scope for Birds

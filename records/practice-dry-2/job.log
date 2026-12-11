@@ -1,0 +1,24 @@
+Skipping image OS validation for hb__8ee7567166cb0a1ba2d006f7712181ce: docker inspect returned 1
+Running command: mkdir -p /opt && rm -rf /opt/penguin-bench
+Command outputs captured
+Running command: tar -xzf /opt/penguin-bench-bundle.tar.gz -C /opt --no-same-owner && rm -f /opt/penguin-bench-bundle.tar.gz && chmod 755 /opt/penguin-bench && /opt/penguin-bench/bin/penguin --version
+Command outputs captured
+Running command: mkdir -p /opt/penguin-bench/bin && chmod 755 /opt/penguin-bench
+Command outputs captured
+Running command: chmod 755 /opt/penguin-bench/node_install.sh /opt/penguin-bench/run.sh && chmod 644 /opt/penguin-bench/helper.mjs /opt/penguin-bench/deadline.mjs
+Command outputs captured
+Running command: id -u && id -g
+Command outputs captured
+Running command: rm -rf /opt/penguin-bench/home && mkdir -p /opt/penguin-bench/home/projects/default_project && ln -s projects/default_project /opt/penguin-bench/home/default_project
+Command outputs captured
+Running command: chown -R 0:0 /opt/penguin-bench/home && chmod 700 /opt/penguin-bench/home && chmod 600 /opt/penguin-bench/home/projects/default_project/.project_config.toml
+Command outputs captured
+Running command: mkdir -p /logs/agent && /opt/penguin-bench/bin/penguin config model list --root /opt/penguin-bench/home --project-id default_project | sed -E 's/api_key=[*][^ ]*/api_key=<configured>/' > /logs/agent/penguin-model-list.txt && printf '%s\n' '{"package": "@prismshadow/penguin-cli", "penguin_version": "0.2.21", "node_version": "24.18.0", "prefix": "/opt/penguin-bench", "data_root": "/opt/penguin-bench/home", "project_id": "default_project", "agent_id": "default_agent", "agent_state": "stock", "install": "bundle", "bundle_sha256": "da9d2198824261815d00491ebeffb5984badd92c03d08243c36306c86a679cec", "model_config": {"shape": "groups", "host_config": "providers", "client_type": "mmsp", "sources": {"base_url": "model", "client_type": "model", "api_key": "model"}}}' > /logs/agent/penguin-install.json
+Command outputs captured
+Running command: rm -rf /opt/penguin-bench/plugin && mkdir -p /opt/penguin-bench/plugin /logs/agent/practice && tar -xzf /opt/penguin-bench/plugin.tgz -C /opt/penguin-bench/plugin --no-same-owner && chmod -R a+rX /opt/penguin-bench/plugin && chmod 755 /opt/penguin-bench/practice.sh && printf '%s\n' 'af5e84e34df9680b559b11a95752c9ba240c610ac6d70e8ffa9d6b9d00e884a4  skillweaver-rsi-toolkit-0.1.0.tgz' > /logs/agent/practice/plugin-sha256.txt
+Command outputs captured
+Running command: chmod 644 /opt/penguin-bench/instruction.md /opt/penguin-bench/go-ahead.md
+Command outputs captured
+Running command: bash /opt/penguin-bench/practice.sh
+Command outputs captured
+Collecting main service artifacts

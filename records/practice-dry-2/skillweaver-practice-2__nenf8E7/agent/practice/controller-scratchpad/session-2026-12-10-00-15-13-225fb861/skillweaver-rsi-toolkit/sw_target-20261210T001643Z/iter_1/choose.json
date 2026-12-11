@@ -1,0 +1,8 @@
+{
+  "iteration": 1,
+  "u": 0.8014749927475658,
+  "test_probability": 0.5,
+  "pick_test": {"name":"add_cheapest_products","utilities":{"add_cheapest_products":7,"add_product_to_cart":6,"search_products_by_price":2}},
+  "choice": "explore",
+  "reason": "u >= test_probability, so this iteration explores even though untested APIs exist; the Proposer runs."
+}

@@ -1,0 +1,86 @@
+penguin-server started: http://localhost:43095
+Data root: /opt/penguin-bench/home
+SQLite: /opt/penguin-bench/home/web.db
+Web dist: /opt/penguin-bench/npm/lib/node_modules/@prismshadow/penguin-cli/node_modules/@prismshadow/penguin-server/web-dist
+[server] harness image copied into /opt/penguin-bench/home (v0.2.21)
+Agent CLI: /opt/penguin-bench/home/bin/penguin -> /opt/penguin-bench/npm/lib/node_modules/@prismshadow/penguin-cli/dist/penguin.js (own-entry)
+[plugins] module @penguinharness/multimodal-tools: listed for default_project (preinstalled, once for a Project created before it)
+[plugins] module @penguinharness/storage: listed for default_project (preinstalled, once for a Project created before it)
+[plugins] module @penguinharness/task-manager: listed for default_project (preinstalled, once for a Project created before it)
+[rsi-workbench] default_project: installed rsi-workbench on default_agent, which had no benchmark workbench (once; removing it later is not undone)
+[plugins] module @penguinharness/agent-state-git: listed for default_project (preinstalled)
+[agent-state-git] git 2.56.1 from bundled linux-x64
+[agent-state] agent-state-git: git 2.56.1 (dugite) records Agent State versions
+POST /api/auth/login 200 48ms
+POST /api/auth/login 200 63ms
+POST /api/builtin-browser/extension/pairings 200 3ms
+POST /api/builtin-browser/extension/pairings 200 5ms
+POST /api/builtin-browser/extension/pair 200 6ms
+POST /api/builtin-browser/extension/pair 200 7ms
+GET /api/projects/default_project/usage 200 17ms
+GET /api/projects/default_project/usage 200 18ms
+POST /api/projects/default_project/agents/default_agent/sessions 201 124ms
+POST /api/projects/default_project/agents/default_agent/sessions 201 125ms
+PATCH /api/sessions/session-2026-12-10-15-36-18-1ad41307 200 43ms
+PATCH /api/sessions/session-2026-12-10-15-36-18-1ad41307 200 44ms
+GET /api/sessions/session-2026-12-10-15-36-18-1ad41307/stream 200 4ms
+GET /api/sessions/session-2026-12-10-15-36-18-1ad41307/stream 200 5ms
+POST /api/sessions/session-2026-12-10-15-36-18-1ad41307/tasks 202 95ms
+POST /api/sessions/session-2026-12-10-15-36-18-1ad41307/tasks 202 96ms
+GET /api/builtin-browser/status 200 2ms
+GET /api/builtin-browser/status 200 3ms
+POST /api/builtin-browser/tabs/active/navigate 200 350ms
+POST /api/builtin-browser/tabs/active/navigate 200 351ms
+POST /api/builtin-browser/tabs/active/navigate 200 1623ms
+POST /api/builtin-browser/tabs/active/navigate 200 1624ms
+POST /api/builtin-browser/tabs/active/exec 200 1092ms
+POST /api/builtin-browser/tabs/active/exec 200 1093ms
+POST /api/builtin-browser/tabs/active/exec 200 1081ms
+POST /api/builtin-browser/tabs/active/exec 200 1082ms
+POST /api/builtin-browser/tabs/active/navigate 200 1369ms
+POST /api/builtin-browser/tabs/active/navigate 200 1370ms
+POST /api/builtin-browser/tabs/active/exec 200 1099ms
+POST /api/builtin-browser/tabs/active/exec 200 1100ms
+POST /api/builtin-browser/tabs/active/navigate 200 1114ms
+POST /api/builtin-browser/tabs/active/navigate 200 1115ms
+POST /api/builtin-browser/tabs/active/exec 200 1077ms
+POST /api/builtin-browser/tabs/active/exec 200 1078ms
+POST /api/builtin-browser/tabs/active/navigate 200 939ms
+POST /api/builtin-browser/tabs/active/navigate 200 939ms
+POST /api/builtin-browser/tabs/active/exec 200 1073ms
+POST /api/builtin-browser/tabs/active/exec 200 1074ms
+POST /api/builtin-browser/tabs/active/navigate 200 1133ms
+POST /api/builtin-browser/tabs/active/navigate 200 1133ms
+POST /api/builtin-browser/tabs/active/exec 200 1081ms
+POST /api/builtin-browser/tabs/active/exec 200 1082ms
+POST /api/builtin-browser/tabs/active/exec 200 1081ms
+POST /api/builtin-browser/tabs/active/exec 200 1082ms
+POST /api/builtin-browser/tabs/active/navigate 200 1040ms
+POST /api/builtin-browser/tabs/active/navigate 200 1041ms
+POST /api/builtin-browser/tabs/active/exec 200 1097ms
+POST /api/builtin-browser/tabs/active/exec 200 1098ms
+POST /api/builtin-browser/tabs/active/navigate 200 15003ms
+POST /api/builtin-browser/tabs/active/navigate 200 15003ms
+POST /api/builtin-browser/tabs/active/exec 200 9103ms
+POST /api/builtin-browser/tabs/active/exec 200 9104ms
+POST /api/builtin-browser/tabs/active/exec 200 1086ms
+POST /api/builtin-browser/tabs/active/exec 200 1087ms
+POST /api/builtin-browser/tabs/active/navigate 200 6948ms
+POST /api/builtin-browser/tabs/active/navigate 200 6949ms
+POST /api/builtin-browser/tabs/active/exec 200 1080ms
+POST /api/builtin-browser/tabs/active/exec 200 1080ms
+POST /api/builtin-browser/tabs/active/exec 200 1077ms
+POST /api/builtin-browser/tabs/active/exec 200 1078ms
+POST /api/builtin-browser/tabs/active/exec 200 1088ms
+POST /api/builtin-browser/tabs/active/exec 200 1088ms
+POST /api/builtin-browser/tabs/active/navigate 200 947ms
+POST /api/builtin-browser/tabs/active/navigate 200 948ms
+POST /api/builtin-browser/tabs/active/exec 200 1078ms
+POST /api/builtin-browser/tabs/active/exec 200 1079ms
+DELETE /api/builtin-browser/tabs/232347795 204 15ms
+DELETE /api/builtin-browser/tabs/232347795 204 17ms
+GET /api/projects/default_project/usage 200 7ms
+GET /api/projects/default_project/usage 200 8ms
+GET /api/projects/default_project/usage 200 6ms
+GET /api/projects/default_project/usage 200 6ms
+Received SIGTERM, shutting down…

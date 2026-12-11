@@ -1,0 +1,1 @@
+{"task_id": 23, "status": "scored", "valid": true, "score": 1.0, "answer": "Rachel (\"It is super clear and fingerprint resistant.\") and T. Gannon (\"it does seem to resist fingerprints and stay cleaner.\")", "final_url": null, "error": null, "invalid_reasons": []}

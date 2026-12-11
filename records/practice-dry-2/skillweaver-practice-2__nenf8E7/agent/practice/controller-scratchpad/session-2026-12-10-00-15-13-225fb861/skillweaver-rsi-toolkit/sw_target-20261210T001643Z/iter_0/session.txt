@@ -1,0 +1,2 @@
+session-2026-12-10-00-18-26-7c04eba6
+ws=/opt/penguin-bench/home/projects/default_project/agents/sw_target/workspaces/iter0-20261210T0018Z

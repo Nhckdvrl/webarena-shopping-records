@@ -1,0 +1,1 @@
+{"task_id": 227, "status": "scored", "valid": true, "score": 1.0, "answer": "$9.99 ($9.99 – $9.99; EYZUTAK has a single product in the store)", "final_url": null, "error": null, "invalid_reasons": []}

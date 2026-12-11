@@ -1,0 +1,147 @@
+{
+  "site": "http://localhost:7770",
+  "apis": {
+    "add_products_to_cart": {
+      "version": 2,
+      "created": "iter_0",
+      "updated": "iter_14",
+      "tests": []
+    },
+    "read_cart_contents": {
+      "version": 2,
+      "created": "iter_0",
+      "updated": "iter_22",
+      "tests": []
+    },
+    "remove_cart_items": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    },
+    "search_products_by_keyword": {
+      "version": 4,
+      "created": "iter_2",
+      "updated": "iter_31",
+      "tests": []
+    },
+    "read_product_details": {
+      "version": 2,
+      "created": "iter_2",
+      "updated": "iter_7",
+      "tests": []
+    },
+    "find_cheapest_products": {
+      "version": 1,
+      "created": "iter_2",
+      "updated": "iter_2",
+      "tests": [
+        "iter_19"
+      ]
+    },
+    "list_department_products": {
+      "version": 1,
+      "created": "iter_4",
+      "updated": "iter_4",
+      "tests": [
+        "iter_8"
+      ]
+    },
+    "find_cheapest_reviewed_product": {
+      "version": 2,
+      "created": "iter_5",
+      "updated": "iter_17",
+      "tests": [
+        "iter_18"
+      ]
+    },
+    "read_cheapest_products_under_price": {
+      "version": 1,
+      "created": "iter_7",
+      "updated": "iter_7",
+      "tests": [
+        "iter_9"
+      ]
+    },
+    "search_products_by_name_and_price": {
+      "version": 2,
+      "created": "iter_10",
+      "updated": "iter_25",
+      "tests": []
+    },
+    "update_cart_item_quantity": {
+      "version": 1,
+      "created": "iter_11",
+      "updated": "iter_11",
+      "tests": [
+        "iter_12"
+      ]
+    },
+    "rank_featured_products": {
+      "version": 2,
+      "created": "iter_13",
+      "updated": "iter_24",
+      "tests": []
+    },
+    "add_cheapest_matches_within_budget": {
+      "version": 1,
+      "created": "iter_14",
+      "updated": "iter_14",
+      "tests": []
+    },
+    "add_cheapest_department_products_within_budget": {
+      "version": 1,
+      "created": "iter_20",
+      "updated": "iter_20",
+      "tests": []
+    },
+    "empty_shopping_cart": {
+      "version": 1,
+      "created": "iter_22",
+      "updated": "iter_22",
+      "tests": []
+    },
+    "add_best_rated_featured_products_within_budget": {
+      "version": 1,
+      "created": "iter_24",
+      "updated": "iter_24",
+      "tests": [
+        "iter_29"
+      ]
+    },
+    "read_cheapest_products_from_advanced_search": {
+      "version": 1,
+      "created": "iter_25",
+      "updated": "iter_25",
+      "tests": []
+    },
+    "add_cheapest_rated_products_by_department": {
+      "version": 1,
+      "created": "iter_30",
+      "updated": "iter_30",
+      "tests": [
+        "iter_36"
+      ]
+    },
+    "add_cheapest_keyword_matches_within_budget": {
+      "version": 1,
+      "created": "iter_31",
+      "updated": "iter_31",
+      "tests": [
+        "iter_35"
+      ]
+    },
+    "top_up_cart_to_subtotal": {
+      "version": 1,
+      "created": "iter_32",
+      "updated": "iter_32",
+      "tests": []
+    },
+    "add_best_rated_listed_items_within_budget": {
+      "version": 1,
+      "created": "iter_37",
+      "updated": "iter_37",
+      "tests": []
+    }
+  }
+}

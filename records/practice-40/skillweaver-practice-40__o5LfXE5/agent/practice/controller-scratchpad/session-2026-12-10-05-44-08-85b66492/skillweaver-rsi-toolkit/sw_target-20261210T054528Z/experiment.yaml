@@ -1,0 +1,36 @@
+method: SkillWeaver
+paper: "SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills"
+arxiv_url: https://arxiv.org/abs/2504.07079
+github_url: https://github.com/OSU-NLP-Group/SkillWeaver
+source_revision: f2a63d65d0f6ff46ac30e817cede8797f8f25b97
+settings: { iterations: 40, test_probability: 0.5, live_site: false, max_actions: 10, return_home: every iteration }
+site_url: http://localhost:7770
+test_agent_id: sw_target
+benchmark_id: null
+benchmark_dir: null
+runs: null
+runtime: { provider: penguin-go, model_id: deepseek-flash, thinking_level: medium }
+roles_model: { provider: penguin-go, model_id: deepseek-flash }
+h1:
+  version: 1
+  sha256:
+    AGENTS.md: 0b6a846dc89e242f2e875ec675152e5a01d251dc736b6b9bfdb511139300f1ee
+    system_config.yaml: f61df03736b42d00017f1f510e392e4f38bec54fd018c7c26b8c8d0bb2f25959
+    skills/skillweaver-apis/SKILL.md: 7173b4a7efc30869dce6b7ee628d648f24fa5a4cbb158cc62a10f2a9bd07947f
+    skills/skillweaver-apis/site.md: 20e91ef2643e301f22550c508967ee75773dceeb971d25715753d4b3dbb74c97
+    skills/skillweaver-apis/apis/library.json: 17f55f4524400670a712b4913ff71d7915135b2cc65196582ab52c1d1075066e
+    skills/skillweaver-apis/apis/INDEX.md: 1a777306095bb924b840ef396b337f29c6c6dc72b34f8ef82c41f380c14ad104
+    skills/skillweaver-apis/apis/skillweaver-api.mjs: 0eff1f170e3c7f93d74f7e3ac4acec8e73e1f3d4d2b9eeb4f65140e30193935c
+  snapshot: snapshots/v1.tar.gz
+  snapshot_matches_state: true
+dimensions:
+  artifact: skill library (executable API scripts + site knowledge)
+  source: self-proposed practice on the website, no task data
+  feedback: success Judge on each practice attempt; API execution for tests
+  updater: API Synthesiser (procedural) and site-knowledge rewrite (semantic)
+  frequency: per successful practice attempt
+  topology: sequential exploration, one Target, one browser
+  selection: code verification and testing; the final library is kept
+  mode: online exploration
+  scope: the skillweaver-apis Skill
+adaptations: []

@@ -1,0 +1,6 @@
+practice-dry start 2026-12-10T00:07:19Z balance_cny 243.1949206
+practice-dry rerun start 2026-12-10T00:12:47Z balance_cny 243.12599072
+practice-dry rerun end 2026-12-10T00:44:53Z balance_cny 241.42488188
+practice-40 start 2026-12-10T00:46:34Z balance_cny 241.42488188
+practice-40 stopped by hand 2026-12-10T01:53:05Z: sub-session approvals stalled; restart with command policy off
+practice-40 restart 2026-12-10T05:41:42Z (command policy off, CLI stdin closed)

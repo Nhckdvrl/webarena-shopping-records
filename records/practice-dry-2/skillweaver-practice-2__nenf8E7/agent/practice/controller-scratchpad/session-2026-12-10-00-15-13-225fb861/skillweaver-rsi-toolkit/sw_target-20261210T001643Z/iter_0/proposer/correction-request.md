@@ -1,0 +1,1 @@
+Your reply must be exactly one JSON object and nothing else: no prose, no Markdown code fences. Resend the same answer as that single JSON object, with the fields "step_by_step_reasoning" and "proposed_skill".

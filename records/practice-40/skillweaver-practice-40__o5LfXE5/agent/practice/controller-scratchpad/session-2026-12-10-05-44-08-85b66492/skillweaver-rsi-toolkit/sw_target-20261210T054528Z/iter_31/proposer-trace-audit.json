@@ -1,0 +1,1 @@
+{"note":"Role Traces are not cell Traces: the Proposer is required to read SKILL_DIR and the State's library, so trace-audit is only meaningful on the cell Trace (run_cell.sh output). The first run with --forbid flags reported only those expected reads; no host was contacted.","audited":false}

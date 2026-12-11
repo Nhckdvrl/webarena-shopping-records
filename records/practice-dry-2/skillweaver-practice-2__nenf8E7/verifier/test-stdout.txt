@@ -1,0 +1,1 @@
+{"target_states": ["target-sw_target-agent-state.tar.gz"], "snapshots": ["v1.tar.gz", "v2.tar.gz", "v3.tar.gz"], "libraries": ["library-sw_target"], "apis": ["add_cheapest_products.mjs", "add_product_to_cart.mjs", "search_products_by_price.mjs"], "iteration_dirs": 2}

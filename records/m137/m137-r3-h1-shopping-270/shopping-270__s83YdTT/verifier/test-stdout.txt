@@ -1,0 +1,1 @@
+{"task_id": 270, "status": "scored", "valid": true, "score": 1.0, "answer": null, "final_url": "http://localhost:7770/clothing-shoes-jewelry/men/shoes.html?price=0-30&product_list_order=price", "error": null, "invalid_reasons": []}

@@ -1,0 +1,1 @@
+{"task_id": 227, "status": "scored", "valid": true, "score": 1.0, "answer": "$9.99 (only one EYZUTAK product exists, so the price range is $9.99 only)", "final_url": null, "error": null, "invalid_reasons": []}

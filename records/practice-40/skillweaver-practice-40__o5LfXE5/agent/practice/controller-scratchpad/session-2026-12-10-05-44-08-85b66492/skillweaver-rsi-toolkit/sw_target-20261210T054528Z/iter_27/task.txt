@@ -1,0 +1,1 @@
+Test the API add_cheapest_department_products_within_budget with the arguments {"department": "Electronics", "count": 4, "max_price": 20, "budget": 30, "quantity": 2, "max_pages": 3}

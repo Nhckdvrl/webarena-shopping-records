@@ -1,0 +1,1 @@
+{"task_id": 124, "status": "scored", "valid": true, "score": 0.0, "answer": "$0.01 – $199.90", "final_url": null, "error": null, "invalid_reasons": []}

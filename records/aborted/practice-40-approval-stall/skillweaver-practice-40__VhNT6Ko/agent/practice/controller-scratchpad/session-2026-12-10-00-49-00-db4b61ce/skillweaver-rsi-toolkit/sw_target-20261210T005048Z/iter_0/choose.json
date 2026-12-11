@@ -1,0 +1,6 @@
+iteration: 0
+u: 0.2889684059091717
+test_probability: 0.5
+decision: explore
+reason: u < 0.5, but pick-test named no API (the library is empty)
+task: null

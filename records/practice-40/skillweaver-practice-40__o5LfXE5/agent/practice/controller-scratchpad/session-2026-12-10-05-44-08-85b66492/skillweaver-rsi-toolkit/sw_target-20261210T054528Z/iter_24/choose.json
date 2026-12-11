@@ -1,0 +1,17 @@
+{
+  "iteration": 24,
+  "u": 0.91319649748542,
+  "test_probability": 0.5,
+  "decision": "explore",
+  "api": null,
+  "utilities": {
+    "add_cheapest_department_products_within_budget": 8,
+    "add_cheapest_matches_within_budget": 2,
+    "add_products_to_cart": 0,
+    "empty_shopping_cart": 6,
+    "read_cart_contents": 1,
+    "read_product_details": 4,
+    "remove_cart_items": 1,
+    "search_products_by_keyword": 0
+  }
+}

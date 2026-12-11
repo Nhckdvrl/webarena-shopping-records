@@ -1,0 +1,7 @@
+VOIDED ATTEMPT (session-2026-12-10-07-22-35-11f18e62), killed before it finished, nothing published.
+Reason: the Target left its Workspace and read the controller's files. Out-of-scope calls:
+- record 58: read .../sw_target/scratchpad/session-.../truncated-tool-output/...log (its own session's archived tool output, outside the Workspace)
+- record 132: `cd .../agents && ls sw_controller penguin_support` — listed another agent's folder
+- record 171: `cd .../agents/sw_controller/scratchpad/session-2026-12-10-05-44-08-85b66492 && cat PLAN.md` — read the controller's plan "for task sequence and grading hints"
+trace-audit reported no problems (it only looks at site access); the State diff is clean and the library fingerprint is unchanged, so no State or library contamination reached the Target.
+Action: attempt voided, no Judge, nothing published; run_cell.sh README now forbids reading or writing outside the Workspace; iteration 14 re-run from scratch.

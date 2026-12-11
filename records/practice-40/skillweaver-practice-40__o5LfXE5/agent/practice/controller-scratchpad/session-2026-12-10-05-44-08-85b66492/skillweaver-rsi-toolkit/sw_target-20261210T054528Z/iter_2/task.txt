@@ -1,0 +1,1 @@
+Search One Stop Market for the keyword 'tea', sort the search results by price from lowest to highest, then open the three cheapest results and report for each one its product title, price, rating and number of reviews, and product-page address, and state which of the three is the cheapest.

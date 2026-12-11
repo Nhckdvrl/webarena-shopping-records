@@ -1,0 +1,12 @@
+./AGENTS.md
+./memory/user/MEMORY.md
+./skills/browser-automation/SKILL.md
+./skills/browser-automation/icon.svg
+./skills/browser-automation/reference/amazon-orders.md
+./skills/browser-automation/reference/page-recipes.md
+./skills/skillweaver-apis/SKILL.md
+./skills/skillweaver-apis/apis/INDEX.md
+./skills/skillweaver-apis/apis/library.json
+./skills/skillweaver-apis/apis/skillweaver-api.mjs
+./skills/skillweaver-apis/site.md
+./system_config.yaml

@@ -1,0 +1,95 @@
+{
+  "site": "http://localhost:7770",
+  "apis": {
+    "add_products_to_cart": {
+      "version": 2,
+      "created": "iter_0",
+      "updated": "iter_14",
+      "tests": []
+    },
+    "read_cart_contents": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": [
+        "iter_1"
+      ]
+    },
+    "remove_cart_items": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    },
+    "search_products_by_keyword": {
+      "version": 3,
+      "created": "iter_2",
+      "updated": "iter_14",
+      "tests": []
+    },
+    "read_product_details": {
+      "version": 2,
+      "created": "iter_2",
+      "updated": "iter_7",
+      "tests": []
+    },
+    "find_cheapest_products": {
+      "version": 1,
+      "created": "iter_2",
+      "updated": "iter_2",
+      "tests": []
+    },
+    "list_department_products": {
+      "version": 1,
+      "created": "iter_4",
+      "updated": "iter_4",
+      "tests": [
+        "iter_8"
+      ]
+    },
+    "find_cheapest_reviewed_product": {
+      "version": 1,
+      "created": "iter_5",
+      "updated": "iter_5",
+      "tests": [
+        "iter_6"
+      ]
+    },
+    "read_cheapest_products_under_price": {
+      "version": 1,
+      "created": "iter_7",
+      "updated": "iter_7",
+      "tests": [
+        "iter_9"
+      ]
+    },
+    "search_products_by_name_and_price": {
+      "version": 1,
+      "created": "iter_10",
+      "updated": "iter_10",
+      "tests": []
+    },
+    "update_cart_item_quantity": {
+      "version": 1,
+      "created": "iter_11",
+      "updated": "iter_11",
+      "tests": [
+        "iter_12"
+      ]
+    },
+    "rank_featured_products": {
+      "version": 1,
+      "created": "iter_13",
+      "updated": "iter_13",
+      "tests": [
+        "iter_15"
+      ]
+    },
+    "add_cheapest_matches_within_budget": {
+      "version": 1,
+      "created": "iter_14",
+      "updated": "iter_14",
+      "tests": []
+    }
+  }
+}

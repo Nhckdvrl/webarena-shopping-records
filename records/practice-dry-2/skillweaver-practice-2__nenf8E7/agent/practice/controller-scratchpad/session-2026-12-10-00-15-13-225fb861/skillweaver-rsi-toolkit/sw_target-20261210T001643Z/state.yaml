@@ -1,0 +1,40 @@
+experiment: sw_target-20261210T001643Z
+next_iteration: 2
+phase: frozen
+h1_version: 1
+state_version: 3
+library_version: 2026.12.10.3
+library_fingerprint: 853983cdd5aced386f5a1bafbad34f2ac97d17c1325cbf069a7a692365353f10
+state_fingerprint: de305fbcadbb4bf2ae6b5c8677122e403ff7b06d453ed6aa4227579caf5fbad2
+snapshots: [v1, v2, v3]
+iterations:
+  - n: 0
+    u: 0.9477553565688601
+    choice: explore
+    proposal: "Search the store for 'stuffing', filter the results to a maximum price of $15, sort them by price from low to high, and add the two cheapest matching products to the shopping cart."
+    session: session-2026-12-10-00-18-26-7c04eba6
+    workspace: agents/sw_target/workspaces/iter0-20261210T0018Z
+    judge: {success: true}
+    published_apis: [add_cheapest_products, add_product_to_cart, search_products_by_price]
+    site_md: true
+    state_version: 2
+    library_version: 2026.12.10.2
+    notes: "Proposer reply needed one format correction (Markdown fences). Cell clean: state-diff empty, library untouched, trace-audit no other hosts."
+  - n: 1
+    u: 0.8014749927475658
+    choice: explore
+    proposal: "Search the store for 'stuffing' narrowed to the Grocery & Gourmet Food category, sorted cheapest first, and list every matching product in that category with its name and price, keeping only products priced at $15 or less."
+    session: session-2026-12-10-00-32-09-4e89a99c
+    workspace: agents/sw_target/workspaces/iter1-20261210T0032Z
+    judge: {success: true}
+    published_apis: [search_products_by_price]
+    api_versions: {search_products_by_price: 2}
+    site_md: true
+    state_version: 3
+    library_version: 2026.12.10.3
+    notes: "u >= 0.5 so explore, although pick-test offered add_cheapest_products (utility 7). Proposer reply needed one format correction (Markdown fences). Cell clean: state-diff empty, library untouched, trace-audit no other hosts. Synthesiser's first candidate failed the code check (first browser call used a computed path); the same Synthesiser was asked once with the problem text and the corrected file passed check. No API was executed anywhere this iteration: all three remain untested."
+freeze:
+  benchmark: none
+  measured: false
+  runs: 0
+  note: "Practice only: no Benchmark was provided, so no H1/final measurement was taken and no Benchmark score exists for this run."

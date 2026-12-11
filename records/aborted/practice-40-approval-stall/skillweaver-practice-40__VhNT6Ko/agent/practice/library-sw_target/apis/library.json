@@ -1,0 +1,11 @@
+{
+  "site": "http://localhost:7770",
+  "apis": {
+    "search_products_by_keyword": {
+      "version": 1,
+      "created": "iter_0",
+      "updated": "iter_0",
+      "tests": []
+    }
+  }
+}

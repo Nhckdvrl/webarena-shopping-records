@@ -1,0 +1,1 @@
+{"task_id": 227, "status": "scored", "valid": true, "score": 1.0, "answer": "$9.99 (EYZUTAK has only one product in the store, the Electroplated Magnetic Ring Holder Case at $9.99)", "final_url": null, "error": null, "invalid_reasons": []}

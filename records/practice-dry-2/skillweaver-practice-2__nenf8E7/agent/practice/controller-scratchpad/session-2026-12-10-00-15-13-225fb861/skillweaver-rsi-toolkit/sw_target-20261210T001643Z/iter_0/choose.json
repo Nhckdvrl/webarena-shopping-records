@@ -1,0 +1,11 @@
+{
+  "iteration": 0,
+  "u": 0.9477553565688601,
+  "test_probability": 0.5,
+  "pick_test": {
+    "name": null,
+    "utilities": {}
+  },
+  "choice": "explore",
+  "reason": "u >= test_probability and the library is empty, so this iteration explores: the Proposer runs."
+}

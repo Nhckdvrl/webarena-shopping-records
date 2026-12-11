@@ -1,0 +1,1 @@
+Test the API add_cheapest_department_products_within_budget with the arguments {"department": "Home & Kitchen", "count": 3, "max_price": 10, "budget": 20, "quantity": 1, "max_pages": 3}

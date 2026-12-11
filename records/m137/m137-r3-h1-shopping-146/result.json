@@ -1,0 +1,39 @@
+{
+    "id": "815bed65-87cd-4b73-9f01-be9ce6b14b29",
+    "started_at": "2026-12-10T15:33:32.426333",
+    "updated_at": "2026-12-10T15:40:56.713461",
+    "finished_at": "2026-12-10T15:40:56.713461",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "penguin__deepseek-flash__tasks": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "shopping-146__Ud4Q2e9"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 409996,
+        "n_cache_tokens": 393600,
+        "n_output_tokens": 6935,
+        "cost_usd": null
+    }
+}

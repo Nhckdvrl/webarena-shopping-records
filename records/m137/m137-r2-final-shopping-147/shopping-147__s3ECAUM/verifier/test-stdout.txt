@@ -1,0 +1,1 @@
+{"task_id": 147, "status": "scored", "valid": true, "score": 0.0, "answer": "18 x 24 (18\" x 24\" poster frame, size 1-PACK — no other size option)", "final_url": null, "error": null, "invalid_reasons": []}

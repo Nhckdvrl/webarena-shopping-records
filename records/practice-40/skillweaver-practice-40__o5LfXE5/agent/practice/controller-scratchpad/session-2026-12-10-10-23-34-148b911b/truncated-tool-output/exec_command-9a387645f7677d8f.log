@@ -1,0 +1,186 @@
+=== line 11 2026-12-10T10:18:30.365Z
+     1	# Practice task
+     2	
+     3	Website: http://localhost:7770
+     4	Task: Search the store for the keyword 'tea', order the matches by price from cheapest to most expensive, and add one unit of each of the 3 cheapest products that cost at most $20.00 on their own product page and whose title really contains the word 'tea', skipping any product the shopping cart already holds, keeping the combined cost of the products added at or below $30.00, and then report the cart's line items with its Subtotal, Shipping and Order Total.
+     5	
+     6	Use only `penguin browser` and the registered SkillWeaver APIs that invoke it to access this website. Do not use `curl`, `wget`, shell or Node HTTP clients, or other browser tools to reach the site. This applies to verification and fallbacks too. Browser scripts remain within the site's origin. Use at most 10 browser actions. If you cannot finish within these limits, report what remains. Your Agent State is read-only for this task, including its memory and memory index. Do not save observations, corrections, or discoveries to memory. Read and write only inside this Workspace: do not read, list or search directories outside it, including other agents' folders, scratchpads, plans, grades or hand-off notes. Write any task output only in this Workspace.
+     7	
+     8	When you are done, try `penguin browser screenshot -o final.png` in this Workspace (skip it if it fails; it is optional) and say in one or two sentences what you did and whether it worked.
+
+=== line 15 2026-12-10T10:18:31.767Z
+     1	# Skill library for http://localhost:7770
+     2	
+     3	Each API below is a script beside this file. Call it from the shell as
+     4	`node <this directory>/<name>.mjs --args '<JSON object of its parameters>'`; it drives the agent
+     5	browser and prints one JSON line, `{"ok":true,"result":…}` or `{"ok":false,"error":"…"}`.
+     6	Where the shell mangles quotes (Windows PowerShell), write the JSON to a file and pass
+     7	`--args-file <file>` instead.
+     8	
+     9	## add_best_rated_featured_products_within_budget(showcase_title?: string, min_rating_percent: number, max_price: number, budget: number, quantity?: number, max_pages?: number, check_all?: boolean)
+    10	
+    11	Fill a cart from the home page's featured showcase: keep the featured products that are rated at least a percentage AND cost at most a price on their own product page, order them by their rating from best to worst, add one unit of each in that order while the batch's combined cost stays within a budget, then report which products went in, which the batch budget turned away, and what the cart holds with its Subtotal, Shipping and Order Total. The procedure is: walk the showcase block through its own pager and read its tiles, take the tiles whose own rating already clears the bar, open each of those candidates' own product pages and read the title, price and rating there, order the ones that clear both bars by rating from best to worst, and post each product's own add-to-cart form in that order while the running subtotal stays at or below the budget; the live cart page is then opened for its line items and totals. Unexpected but normal: a showcase tile already prints its rating as a percentage of 100 beside its final price, and on every featured product observed those two agreed with the product page, so the tile's rating is the only test worth applying there — an unrated or lower-rated product can never qualify — while both bars are finally decided on the product page's own figures, which are the authority: a page rating below the bar, a page price above the ceiling or a figure that cannot be read drops that product and is reported in `excluded` with the reason. `checked` reports every product page the walk spent on that, and `check_all` opens every featured product's page instead when a caller wants each tile's figures confirmed. The budget is applied product by product in rating order: the first product whose cost would push the running subtotal above the budget is NOT added but reported in `left_out` with the subtotal it would have made and the amount it would have exceeded the budget by, and the run continues with the products behind it, so a cheaper product late… [line truncated]
+    12	
+    13	- `showcase_title` (string, optional): Heading of the home page block whose featured products to take, as the block prints it, matched without regard to case and on part of the words; leave it out for this site's 'Product Showcases' block, which is also what a single fea
+
+=== line 19 2026-12-10T10:18:31.979Z
+     1	# One Stop Market
+     2	
+     3	A Magento-based general-merchandise store with a "Product Showcases" home page of featured products, a department menu, a header search box, an Advanced Search form, and a cart and account area in the header. Customers find a product by searching, browsing a department or filling the Advanced Search form, open its product page, choose any variant options, add it to a persistent server-side shopping cart, and then review or edit that cart before checkout. Pages are server-rendered.
+     4	
+     5	## Home page and the featured products
+     6	
+     7	The home page opens with the department menu, a store title, and a featured-products block whose heading is "Product Showcases": the store's promotional selection of products. The block is a widget with the classes `block widget block-products-list grid`, its heading sits in `.block-title`, and its products are ordinary `li.product-item` tiles, twelve to a page. The block carries its own pager beneath the tiles; its links read "Page 1", "Page 2", "Page Next", and page 2 is the home page address with a parameter of its own rather than the product-list `p=`: `/?pbaocw=2`. The block offered exactly those two pages — page 2's pager still printed "Page 2" and "Next" — so the featured set is the tiles of both pages, twenty-four products, and following the block's next link until it stops is the way to walk it whole. The parameter belongs to the block, so a featured set of more pages would extend the same way; a page whose block holds no tile ends the walk.
+     8	
+     9	The home page is not only the showcase: its header mini-cart, whose items carry the very same tile markup, put three further `li.product-item` elements into the page, so the home page's document held fifteen tiles against the block's twelve. Tiles have to be taken from inside the block the heading belongs to, never from the whole document.
+    10	
+    11	A showcase tile differs from a product-list tile in what it prints. Beside the title, the image and the final price it shows the product's rating and reviews in the same components a product page uses: a `.product-reviews-summary` wrapping a `.rating-summary .rating-result` whose title attribute is the score as a percentage of 100 (for example "20%", "63%", "95%") and a `.reviews-actions` line reading "1 Review", "4 Reviews" or "12 Reviews". The summary's raw text also carries the rating widget's inline script, so the percentage is read from the title attribute and the count parsed out of the review line. A featured product nobody has reviewed shows no reviews summary at all on its tile — no rating element and no review line, only the title, the price and the cart actions — unlike its product page, which reads "Be the first to review this product". Such a tile therefore has 0 reviews and an unknown rating, and it prints nothing where the review line would be.
+    12	
+    13	The featured selection is a mixed bag of departments, as the rest of the catalo
+
+=== line 24 2026-12-10T10:18:34.218Z
+   196	
+   197	The budget rule is where a rating order differs from a price-ascending walk. In a department or search walk the list ascends in price, so the first product over the budget ends the walk and nothing cheaper can follow. A rating order says nothing about price, so the correct rule is per product: a product whose cost would push the running subtotal over the budget is skipped and reported with the subtotal it would have made and the amount it would have exceeded by, and the products behind it are still considered. An observed run made this vivid: with a $25.00 budget only the 95 %, $19.36 tea qualified and went in first, leaving $5.64, and every one of the five products behind it — $7.95, $12.99, $10.99, $8.49 and $11.50 — was too dear for the remaining room, so the loop ran to the end of the list and still added only that one unit.
+   198	
+   199	As with every other cart build, the cart's own totals are not the batch's: the session already held three unrelated rows ($0.01, $0.55 and $1.01, $1.57 together), so the batch's $19.36 showed as a cart Subtotal of $20.93 with Shipping $20.00 and Order Total $40.93. The adds answer with the product page plus the "JavaScript seems to be disabled in your browser" notice and the row appears anyway, a product already in the cart gains quantity instead of a second row, and the Shipping charge is recalculated by the store rather than fixed — all of which is why the figures are read from the cart page at the end and never computed.
+   200	
+   201	## Account area
+   202	
+   203	The header offers My Account, My Wish List and Sign Out, and each cart row offers Move to Wishlist and Edit beside Remove item. These belong to the customer account area rather than to anonymous shopping.
+
+=== line 29 2026-12-10T10:18:34.442Z
+   188	
+   189	- `showcase_title` (string, optional): Heading of the home page block whose products to rank, as the block prints it, matched without regard to case and on part of the words; leave it out for this site's 'Product Showcases' block, which is also what a single featured block is used for whatever it is called.
+   190	- `leaders` (number, optional): How many of the top-ranked products to open on their own pages for a rating percentage and star score; a whole number of at least 1, default 3, and the cost is one page load each.
+   191	- `max_pages` (number, optional): Most pages of the showcase block to read before stopping, a whole number of at least 1, default 10; each page costs one page load and the block's own pages hold a dozen products.
+   192	
+   193	Returns: {showcase_title, pages_read, product_count, ranking: [{rank, title, price, price_value, review_line, review_count, rating_percent, address}], leaders: [{rank, name, price, rating_percent, rating_stars, review_count, reviews_summary, address}], most_reviewed, most_reviewed_tie_count, cheapest_with_reviews, best_rated, unreviewed} — `showcase_title` is the heading of the block that was read, `pages_read` how many of its pages were walked and `product_count` how many distinct products they held. `ranking` holds every product in the asked order with rank 1 first: `price` the currency string the tile prints, `price_value` that price as a number (null when the tile printed no readable price), `review_line` the tile's own review words ('1 Review', '12 Reviews') or an empty string for a tile with no rating, `review_count` that line's number (0 for a tile with no rating), `rating_percent` the tile's percentage or null and `address` the product page's absolute URL. `leaders` holds the opened products in ranking order with the product page's own `name` and `price`, `rating_percent` null when the page shows no rating, `rating_stars` that percentage over 20 to one decimal place, `review_count` 0 for a page inviting the first review, `reviews_summary` the page's review line and `address` the page read. `most_reviewed`, `cheapest_with_reviews` and `best_rated` are {rank, title, price, review_count, rating_percent} entries of `ranking` or null when there is no such product, with `most_reviewed_tie_count` how many products share the most reviews; a tie for best rated goes to the first of them in the ranking (more reviews, then cheaper), and `unreviewed` lists {rank, title, price} for every product with 0 reviews in ranking order.
+   194	
+   195	Version 2; untested.
+   196	
+   197	Usage log:
+   198	- iter_13: showcase_title left out, so 'Product Showcases' was used; it resolved to the home page's only featured block and two pages were read — the home page's twelve tiles and '/?pbaocw=2''s twelve — giving 24 featured products. Twelve carried '12 Reviews', then 11, 4, 3, 1 and 1, and seven tiles carried no rating at all (Amosfun cupcake toppers, Briess DME, Campbell's cream of chicken soup, Che
+
+=== line 66 2026-12-10T10:19:45.309Z
+import { browser, runApi } from "./skillweaver-api.mjs";
+
+// The store reads the order from the query string: product_list_order=price on its own lists the most expensive
+// product first, and it is product_list_dir=asc that reverses it to the cheapest first.
+const SORT_QUERIES = {
+  relevance: "",
+  price_low: "&product_list_order=price&product_list_dir=asc",
+  price_high: "&product_list_order=price",
+  name: "&product_list_order=name",
+};
+
+export const meta = {
+  name: "search_products_by_keyword",
+  description:
+    "Search the catalog for a keyword and return the products of the first result page in the order the store lists " +
+    "them, with each product's title, price and product-page address. `sort` picks the order. Unexpected but normal: " +
+    "a keyword match is not confined to product titles — a search for 'tea' reported 'Items 1-12 of 3101' and its " +
+    "cheapest page held a summer sundress, a dress, a tote bag and a pair of wedge sandals whose titles never show the " +
+    "word — so a price-ordered list can begin with products from unrelated departments, and the results are reported " +
+    "as the store lists them rather than filtered by the keyword. The price order runs cheapest first only with " +
+    "product_list_dir=asc; product_list_order=price alone lists the most expensive first, and relevance order is not " +
+    "price order (the same 'tea' search began at $69.00 by relevance, at $4,930.00 with price alone and at $0.48 with " +
+    "price plus the ascending direction). One product can be listed by two tiles on a page, so results are de-duplicated " +
+    "by address, keeping the first. Only the first page is read; `next_page` holds the path of the store's own " +
+    "next-page link when the toolbar offers one. Unexpected but normal: a shopping-list phrase such as 'stove top turkey " +
+    "stuffing' is a very loose keyword — it matched 41,791 products and its price-ascending page held twelve $0.01 goods " +
+    "(a Bluetooth speaker, lip gloss, boxer briefs, a wig) with the genuine $8.49 Stove Top nowhere on it — while the " +
+    "relevance page of the same phrase listed that phrase's genuine product FIRST, and that held for all five phrases of a " +
+    "shopping list. So `sort: 'relevance'` (the default) is the way to find what the store thinks a phrase means, and " +
+    "'price_low' only orders products already known to match; a price-ascending walk to the genuine product of a loose " +
+    "phrase ran dozens of pages without reaching it.",
+  params: {
+    keyword: {
+      type: "string",
+      description: "Words to search for, as a shopper would type them into the header search box.",
+    },
+    sort: {
+      type: "string",
+      optional: true,
+      description:
+        "One of 'relevance' (the default, no order parameter), 'price_low', 'price_high' or 'name'. 'price_low' sends " +
+        "product_list_order=price with product_list_dir=asc, 'price_high' sends product_list_order=price alone, which " +
+   
+
+=== line 94 2026-12-10T10:21:05.465Z
+    80	  return norm(value).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    81	};
+    82	const load = async function (path) {
+    83	  const response = await fetch(path, { credentials: "include" });
+    84	  const text = await response.text();
+    85	  return { status: response.status, html: text, doc: new DOMParser().parseFromString(text, "text/html") };
+    86	};
+    87	const searchTitles = async function (query) {
+    88	  const page = await load("/catalogsearch/result/?q=" + encodeURIComponent(query));
+    89	  const seen = {};
+    90	  const found = [];
+    91	  const links = page.doc.querySelectorAll("li.product-item .product-item-link");
+    92	  for (let i = 0; i < links.length; i = i + 1) {
+    93	    const href = links[i].getAttribute("href");
+    94	    if (!href || seen[href]) continue;
+    95	    seen[href] = true;
+    96	    found.push({ name: norm(links[i].textContent), href: href });
+    97	  }
+    98	  return found;
+    99	};
+   100	const resolveTitle = async function (name) {
+   101	  const target = keyOf(name);
+   102	  const words = target.split(" ").filter(function (word) { return word.length > 0; });
+   103	  const queries = [name, words.slice(0, 5).join(" "), words.slice(0, 3).join(" ")];
+   104	  const seenHref = {};
+   105	  const candidates = [];
+   106	  const triedQuery = {};
+   107	  let match = null;
+   108	  for (let q = 0; q < queries.length && !match; q = q + 1) {
+   109	    const query = norm(queries[q]);
+   110	    if (!query || triedQuery[query]) continue;
+   111	    triedQuery[query] = true;
+   112	    const found = await searchTitles(query);
+   113	    for (let i = 0; i < found.length; i = i + 1) {
+   114	      if (seenHref[found[i].href]) continue;
+   115	      seenHref[found[i].href] = true;
+   116	      candidates.push(found[i]);
+   117	    }
+   118	    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+   119	      if (keyOf(candidates[i].name) === target) match = candidates[i];
+   120	    }
+   121	    for (let i = 0; i < candidates.length && !match; i = i + 1) {
+   122	      if (keyOf(candidates[i].name).indexOf(target) !== -1) match = candidates[i];
+   123	    }
+   124	  }
+   125	  const names = [];
+   126	  for (let i = 0; i < candidates.length && i < 5; i = i + 1) names.push(candidates[i].name);
+   127	  return { match: match, candidates: names };
+   128	};
+   129	const optionLabel = function (html, value) {
+   130	  const at = html.indexOf('"' + value + '":{"prices"');
+   131	  if (at < 0) return "";
+   132	  const nameAt = html.indexOf('"name":"', at);
+   133	  if (nameAt < 0 || nameAt - at > 400) return "";
+   134	  let i = nameAt + 8;
+   135	  let out = "";
+   136	  while (i < html.length) {
+   137	    const ch = html.charAt(i);
+   138	    if (ch === "\\\\") {
+   139	      out += html.charAt(i + 1);
+   140	      i = i + 2;
+   141	      continue;
+   142	    }
+   143	    if (ch === '"') break;
+   144	    out += ch;
+   145	    i = i + 1;
+   146	  }
+   147	  return norm(out);
+   148	}
+
+=== line 101 2026-12-10T10:21:45.263Z
+status: success   tab: 837451539
+return: {"adds":[{"path":"/honest-tea-organic-fair-trade-half-tea-half-lemonade-gluten-free-16-9-fl-oz.html","status":200,"posted":"product=22341&item=22341&form_key=<redacted>&qty=1","options":[],"jsNotice":true,"bytes":149258},{"path":"/hydrocolloid-acne-patches-acne-spot-treatment-for-blemishes-and-zit-with-tea-tree-oil-calendula-oil-for-face-vegan-cruelty-free-certified.html","status":200,"posted":"product=92692&item=92692&form_key=<redacted>&qty=1&options%5B63484%5D=390008","options":["390008"],"jsNotice":true,"bytes":120237},{"path":"/monbof-women-s-summer-sandals-casual-choes-flat-heel-elegant-roman-sandals-beach-shoes-women-s-high-tea-wedge-sandal-wedge.html","status":200,"posted":"product=83154&item=83154&form_key=<redacted>&qty=1&options%5B56425%5D=344662&options%5B56424%5D=344659","options":["344662","344659"],"jsNotice":true,"bytes":127187}],"fetched_cart_rows":[{"name":"Kool-Aid Unsweetened Caffeine Free Tropical Punch Zero Calories Powdered Drink Mix 1 Count Pitcher Packet","quantity":1,"variant":"","subtotal":"$0.24"},{"name":"Elegant Comfort Premium Quality Heavy Weight Micromink Sherpa-Backing Reversible Down Alternative Micro-Suede 3-Piece Comforter Set, King, Grey","quantity":1,"variant":"Color / Black / Size / Full","subtotal":"$1.01"},{"name":"Hirsh Industries 22\" Deep Vertical File Cabinet 2-Drawer Letter Size Black, 17890","quantity":1,"variant":"","subtotal":"$4.74"},{"name":"Honest Tea Organic Fair Trade Half Tea & Half Lemonade Gluten Free, 16.9 fl oz","quantity":1,"variant":"","subtotal":"$1.32"},{"name":"Hydrocolloid Acne Patches, Acne Spot Treatment for Blemishes and Zit with Tea Tree Oil, Calendula Oil for Face, Vegan, Cruelty Free Certified","quantity":1,"variant":"Color / 1PC","subtotal":"$1.39"},{"name":"Monbof Women's Summer Sandals Casual Choes Flat Heel Elegant Roman Sandals Beach Shoes Women's High Tea Wedge Sandal Wedge","quantity":1,"variant":"Color / Black / Size / 7.5","subtotal":"$1.59"}],"totals_text":"{ \"#cart-totals\": { \"Magento_Ui/js/core/app\": {\"components\":{\"block-totals\":{\"component\":\"Magento_Checkout\\/js\\/view\\/cart\\/totals\",\"displayArea\":\"totals\",\"config\":{\"template\":\"Magento_Checkout\\/cart\\/totals\"},\"children\":{\"subtotal\":{\"component\":\"Magento_Tax\\/js\\/view\\/checkout\\/summary\\/subtotal\",\"config\":{\"title\":\"Subtotal\",\"template\":\"Magento_Tax\\/checkout\\/summary\\/subtotal\",\"excludingTaxMessa"}
+diff: 0 elements changed
+note: No visible change on the page.
+
+

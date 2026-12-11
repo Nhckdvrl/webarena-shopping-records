@@ -1,0 +1,11 @@
+# One Stop Market
+## Catalog search
+## Ordering the search results
+## Department browsing
+## Product pages
+## Ratings and reviews
+## Reviews and the product lists
+## Shopping cart
+## Adding to the cart
+## Changing and removing cart items
+## Account area

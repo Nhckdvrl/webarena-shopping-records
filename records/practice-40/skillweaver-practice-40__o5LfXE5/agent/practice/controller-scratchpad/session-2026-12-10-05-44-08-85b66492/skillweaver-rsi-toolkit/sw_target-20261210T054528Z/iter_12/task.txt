@@ -1,0 +1,1 @@
+Test the API update_cart_item_quantity with the arguments {"product_title": "Stove Top Turkey Stuffing Mix (12 oz Boxes, Pack of 2)", "quantity": 2}

@@ -1,0 +1,73 @@
+{
+    "schema_version": 3,
+    "created_at": "2026-12-10T18:27:08.676160Z",
+    "harbor": {
+        "version": "0.23.0",
+        "is_editable": false
+    },
+    "n_concurrent_trials": 1,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "ModelNotFoundError",
+            "RewardFileEmptyError",
+            "VerifierTimeoutError",
+            "AgentAuthenticationError",
+            "VerifierOutputParseError",
+            "AgentSafetyRefusalError",
+            "RewardFileNotFoundError",
+            "AgentTimeoutError",
+            "ApiUsageLimitError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "schema_version": 2,
+            "task": {
+                "name": "shopping-227",
+                "type": "local",
+                "digest": "sha256:572a283dfd8a4ee8ffef5fbdcfb599f13e91f782e19b603b60c30e9e3dca9045",
+                "source": "tasks",
+                "path": "skillweaver/tasks/shopping-227"
+            },
+            "install_only": false,
+            "timeout_multiplier": 1.0,
+            "agent_setup_timeout_multiplier": 2.5,
+            "agent": {
+                "name": "penguin_agent:PenguinAgent",
+                "model_name": "penguin-go/deepseek-flash",
+                "skills": [],
+                "resume_trajectory": false,
+                "extra_allowed_hosts": [],
+                "kwargs": {
+                    "thinking": "medium",
+                    "penguin_version": "0.2.21",
+                    "run_timeout": "task",
+                    "install_bundle": "<work>/bundles/penguin-cli-0.2.21-node-24.18.0-linux-x86_64.tar.gz",
+                    "host_penguin_home": "<work>/penguin-home",
+                    "agent_state_tar": "<work>/sw137/h1-v1.tar.gz"
+                },
+                "mcp_servers": []
+            },
+            "bridge_inputs": {},
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": false,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "extra_docker_compose": [],
+                "kwargs": {},
+                "extra_allowed_hosts": []
+            },
+            "verifier": {
+                "disable": false,
+                "environment_mode": "shared"
+            }
+        }
+    ]
+}

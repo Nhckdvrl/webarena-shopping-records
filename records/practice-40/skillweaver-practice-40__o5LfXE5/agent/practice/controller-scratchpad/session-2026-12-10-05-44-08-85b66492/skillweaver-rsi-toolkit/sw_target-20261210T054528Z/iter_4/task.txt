@@ -1,0 +1,1 @@
+Browse the Electronics department on One Stop Market, sort its products by price from lowest to highest, and report the twelve products on the first results page, each with its title and its price.
