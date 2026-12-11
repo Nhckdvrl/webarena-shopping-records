@@ -80,7 +80,7 @@ Model use of the 109 baseline trials: 3,170 requests, 79.1 M tokens, CNY 10.24 a
 
 Same server, Harbor, PenguinHarness 0.2.21, PenguinAgent (with the 60 s server-ready wait), model
 `penguin-go/deepseek-flash`, thinking `medium` and `run_timeout=task` as the baseline. Model calls
-2026-12-10 00:12 UTC – 2026-12-11 02:28 UTC. Code: `main` at `5412ab3` (`practice/`, `skillweaver/`;
+2026-12-10 00:12 UTC – 2026-12-11 02:28 UTC. Code: `main` at `5412ab3` (the RFC-0002 files from `a0875fc`) (`practice/`, `skillweaver/`;
 the tasks under `practice/tasks/` and `skillweaver/tasks/` are the ones that ran, byte for byte).
 Plugin: `skillweaver-rsi-toolkit` 0.1.0, tarball SHA-256
 `af5e84e34df9680b559b11a95752c9ba240c610ac6d70e8ffa9d6b9d00e884a4`.

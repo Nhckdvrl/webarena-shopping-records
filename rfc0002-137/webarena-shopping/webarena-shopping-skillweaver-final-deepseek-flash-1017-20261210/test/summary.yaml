@@ -1,4 +1,6 @@
-time: "2026-12-11T02:26:31Z"
+time: "2026-12-11T02:15:00Z"
+summary: "Final: the frozen library after 40 practice iterations on a fresh store with no task data (snapshot v33: 22 APIs and site notes). Practice: 2,986 requests, 148.1 M tokens, USD 3.00 at the MMSP list price."
+summary_zh: "final：在新商店上、不用任何题目练习 40 轮后冻结的库（快照 v33：22 个 API 和站点笔记）。练习：2,986 次请求，1.481 亿 token，按 MMSP 标价 3.00 美元。"
 score_mean: 61.11
 score_std: 1.92
 pass@k: 70.0
