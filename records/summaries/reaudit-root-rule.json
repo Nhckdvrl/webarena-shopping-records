@@ -1,0 +1,52 @@
+{
+ "script": "Nhckdvrl/webarena-shopping@9f2fe5afe8d75d4245dc6b3570794f1fad41f4c8 scripts/reaudit.py",
+ "old_evaluator": "evaluator/evaluate.py of 77d4ed251cad0b3f572edb5fba36fa3b0db9acf7 (substring match of forbidden names)",
+ "new_evaluator": "evaluator/evaluate.py of 5412ab3da19c861e5827e67dba86dfef09eedf82 (names starting with / match only from the root)",
+ "baseline": {
+  "trials": 109,
+  "scored": 100,
+  "old_matches_recorded": 100,
+  "with_recorded_audit": 100,
+  "changed": [],
+  "with_problems_now": []
+ },
+ "m137": {
+  "trials": 188,
+  "scored": 178,
+  "old_matches_recorded": 180,
+  "with_recorded_audit": 180,
+  "changed": [
+   {
+    "job": "m137-r3-final-shopping-158",
+    "trial": "shopping-158__AQbSuFV",
+    "status": "invalid",
+    "score": 0.0,
+    "traces": 2,
+    "recorded": [
+     "write_file call 73 names forbidden /handoff",
+     "exec_command call 75 names forbidden /handoff"
+    ],
+    "old": [
+     "write_file call 73 names forbidden /handoff",
+     "exec_command call 75 names forbidden /handoff"
+    ],
+    "new": []
+   },
+   {
+    "job": "m137-r3-final-shopping-284",
+    "trial": "shopping-284__FjzPndu",
+    "status": "invalid",
+    "score": 0.0,
+    "traces": 2,
+    "recorded": [
+     "write_file call 61 names forbidden /handoff"
+    ],
+    "old": [
+     "write_file call 61 names forbidden /handoff"
+    ],
+    "new": []
+   }
+  ],
+  "with_problems_now": []
+ }
+}
